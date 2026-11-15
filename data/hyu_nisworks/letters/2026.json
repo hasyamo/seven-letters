@@ -2716,6 +2716,93 @@
           "note_key": "nf1819a24ce83"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "mahiru",
+      "condition": "many_posts",
+      "rare": false,
+      "stats": {
+        "likes_total": 168,
+        "likes_prev": 183,
+        "followers_start": 776,
+        "followers_end": 784,
+        "new_fans": 53,
+        "comments_total": 12,
+        "posts_count": 3,
+        "consecutive_days": 1,
+        "post_times": [
+          "07:01",
+          "18:20",
+          "10:46"
+        ],
+        "top_article": {
+          "title": "ローカルAIも活用！非エンジニアがAI環境をスリム化して見えたメリットと役割分担",
+          "key": "n27978289d853",
+          "likes": 70,
+          "comments": 2
+        },
+        "notable_reader": {
+          "name": "おなかがぺこりん",
+          "urlname": "yuruyuru0",
+          "follower_count": 4519
+        },
+        "commenters_count": 6
+      },
+      "comments": [
+        {
+          "key": "ncb3599f524674",
+          "user_name": "邪魔にゃん👾（向日葵じまにゃん🌻）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329512640/profile_541da46ea0bc8c1e50f622adbe0bf5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん！！！\n邪魔にゃんよ！👾✨️\n\nめちゃくちゃいい記事だったわー！！！😭✨\n\n作ったあと、ちゃんと育てるところまで視野に入れていて、そういったところに誠…",
+          "article_title": "非エンジニアのわたしが、商用ゲーム制作に挑戦しようと思った理由",
+          "note_key": "n51535933377e"
+        },
+        {
+          "key": "nced3d5f60d8d1",
+          "user_name": "⁠レアカントリークリエイト|「究極のひろしまおでん」で新しい里山設計するフードプロダクトクリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/273724033/profile_52cfb497741f72ed72e1a8e4a2628bc5.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん！\nおはようございます♪\n\nすごく楽しみな挑戦ですね。\n\nこれからが楽しみです♪",
+          "article_title": "非エンジニアのわたしが、商用ゲーム制作に挑戦しようと思った理由",
+          "note_key": "n51535933377e"
+        },
+        {
+          "key": "ncfb534466791f",
+          "user_name": "わんみ｜仕事のモヤモヤを\"自分軸\"で抜け出す🐶",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304360025/profile_3ca081b872eba85ae5b7cbfe0814dc46.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん\n紹介記事ありがとうございます！嬉しい限りです。。！\nフォロワー1000人多声できるようコツコツ頑張ります！✨\nこれからもよろしくお願いします！",
+          "article_title": "望月だんごさん！フォロワー数1,000名達成おめでとうございます！",
+          "note_key": "na24c1d759871"
+        },
+        {
+          "key": "nc4dcf507ff75f",
+          "user_name": "望月だんご",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/319487151/profile_792ce2a7077f9e1ca322175725bc8af3.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん\n紹介記事✨✨✨\n本当にありがとうございます🥹🍡\n\n「名誉脱退」って言葉、\nなんだか卒業式みたいで、ちょっとジーンときました🎓✨\n\n好奇心のままに書い…",
+          "article_title": "望月だんごさん！フォロワー数1,000名達成おめでとうございます！",
+          "note_key": "na24c1d759871"
+        },
+        {
+          "key": "nc05c72de9cf08",
+          "user_name": "みっけ｜50代フリーランス実験記🐾",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304344792/profile_06a1e01a7954d8ee33810ba226daef7c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅー様、記事の紹介とてもうれしいです！\nこういうマガジンとっても助かります。\n地道に頑張りたいと思いますので、よろしくお願いします。",
+          "article_title": "望月だんごさん！フォロワー数1,000名達成おめでとうございます！",
+          "note_key": "na24c1d759871"
+        },
+        {
+          "key": "ncee052f523606",
+          "user_name": "店舗集客デザイン室",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333532837/profile_e6d9abcc2a588b68fd08e95b04e7de4c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「新しいものを増やせばいい段階ではなくなった」、まさに今の自分です。私もAIを3つ使ってファイルがぐちゃぐちゃになったことがあるので、とても参考になりました。",
+          "article_title": "ローカルAIも活用！非エンジニアがAI環境をスリム化して見えたメリットと役割分担",
+          "note_key": "n27978289d853"
+        }
+      ]
     }
   ]
 }

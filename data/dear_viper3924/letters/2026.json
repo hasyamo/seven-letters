@@ -9122,6 +9122,309 @@
           "note_key": "nd7ce4c2db9d9"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "rinka",
+      "condition": "consistent_time",
+      "rare": false,
+      "stats": {
+        "likes_total": 242,
+        "likes_prev": 243,
+        "followers_start": 1263,
+        "followers_end": 1267,
+        "new_fans": 42,
+        "comments_total": 109,
+        "posts_count": 3,
+        "consecutive_days": 1,
+        "post_times": [
+          "21:00",
+          "21:30",
+          "21:00"
+        ],
+        "top_article": {
+          "title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年｜ありがとう｜作品販売｜可能性｜挑戦",
+          "key": "nbd44c07fd2a9",
+          "likes": 69,
+          "comments": 34
+        },
+        "notable_reader": {
+          "name": "まなつ/イタリアでバカンス中🇮🇹",
+          "urlname": "tosshutsu_m",
+          "follower_count": 10655
+        },
+        "commenters_count": 25
+      },
+      "comments": [
+        {
+          "key": "nc2a0284264652",
+          "user_name": "長坂　珠子　│ケアマネ×後見人×投資家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/299138903/profile_dec7fdcdfffbd7cf0b0d4eba0561cd8c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃん様\n　相談します！　長坂",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "nc812e0a480953",
+          "user_name": "遊流亭（ゆるてい）よたろう",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/311629058/profile_fd6df90080550b054f2295d406758867.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、相談します。よろしくお願いします♡",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "nca6597bb24a6e",
+          "user_name": "はんく・シュンタナ🍌『塩化ビニール系女子』AIクリエイター兼プロデューサー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/315052203/profile_2997a274571baea1b1f05c4310bd3c3d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "普段からDM使ってるからな、あえて相談はないよ、伊佐子さんや。",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "nc0bf0bfed8985",
+          "user_name": "ゆきだるま",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/308449275/profile_cf045cb43b952184189fbfae158f3f64.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "相談します😊",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "nc14d79c137d35",
+          "user_name": "ヒトタラヲ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/259338086/profile_643e3dbfec7dcc7023d279f9ed9dc5f3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おもしろいこと考えるなぁ…\nさすが、ふらちゃんですね😳\n\nnoteで文化祭って、誰も思いつかなかった。\nいくつもの企画を同時に開催してしまう。\n最後に貼ってある…",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "ncc79ff36c1261",
+          "user_name": "🌀 みーちゃんの脳内探検記 〜高次脳機能障害とチャッピーと〜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330822248/profile_3fcd94eb7b76027c6705b804b6483bab.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、開店おめでとうございます🎉🎉\n\n「アンタ、ズバリ言うわよ！」の看板、まぶしすぎます🤣✨\n100円で母ちゃんの本音がもらえるなんて、文化祭の模擬店にして…",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "ncd028cf04f7f8",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、ありがとうございました🥰\n\n最初に「悩み」と寄りそってくださった後に、ズバリ！と具体的な対策を提案してくださり、行くべき方向が見えました😄\n後は、実行…",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "ncf0d6dadd95a7",
+          "user_name": "🐾コロッケノスケウス☕️｜GECKO CAFE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336115305/profile_6433cfde1957b10bc0938bd6b5f30e01.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらさん、ありがとうございましま🙇\n\n是非‼️ズバリ‼️❣️‼️\n\n実践してみます😭🤭🤣\n\nやはり交流こそ意味のある事なのですね。",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "ncafa3e71e7a08",
+          "user_name": "🐾コロッケノスケウス☕️｜GECKO CAFE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336115305/profile_6433cfde1957b10bc0938bd6b5f30e01.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらさん、おはようございます☺️\n\n相談します!\n\n看板の圧に負けて、猫がふらっと入店しました🤣 ふらさん、ズバリお願いします🐾",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "nc658c7a9ed1de",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "相談します",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "ncff9c3760dd46",
+          "user_name": "よしまさ@自学館",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/160705029/profile_73a3d4e4bb7498a66ae699bcc447ee12.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「相談します！」",
+          "article_title": "アンタ、ズバリ言うわよ！",
+          "note_key": "nf83974f17d03"
+        },
+        {
+          "key": "nc527ad25ae4c1",
+          "user_name": "あいさん💗Iカウンセリングルーム セラピスト／ 臨床心理士×公認心理師｜支援歴16年・2,000名超",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/291954704/profile_fc1fbb946656267139e1f6e56d7d68ed.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃんさん、こんにちは🥰💗\nコメントをお届けするのが遅くなってしまってごめんなさい🙏💦\n\nまなつちゃんへの素敵なお祝い記事を読ませていただけて、とっても嬉しい…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nc203fe9d8dfbc",
+          "user_name": "すみれ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/295374920/profile_ea78de5d312c1951cda19a3add26553f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、めだま、出てる！出てる！笑\n\n彼女のパワーはほんとにエンジンになりますよね！まなつさんからの応援を受け取り、しっかりと自分の足で先に進む母ちゃんがすて…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nccfba04a4d2ba",
+          "user_name": "🐾コロッケノスケウス☕️｜GECKO CAFE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336115305/profile_6433cfde1957b10bc0938bd6b5f30e01.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらさん、おはようございます☺️\n\nもらったエールをその場で終わらせず、ちゃんと次の一歩に変えているところが、さすが母ちゃんです🔥 \n\nいつかのドヤ顔報告、猫も…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nc433af85ae989",
+          "user_name": "🌀 みーちゃんの脳内探検記 〜高次脳機能障害とチャッピーと〜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330822248/profile_3fcd94eb7b76027c6705b804b6483bab.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃーん✨\n\n「おい、そこのあんた！」から始まる、まなつちゃんへのお祝い、母ちゃん節が全開で最高でした🤣💐\n\n300円記事の企画から、まなつ塾のモニター、そし…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "ncd3b86b805970",
+          "user_name": "華子",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/258028335/profile_2bb70ccccce23ac8888763e8a9d26ee2.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらちゃん、おはよう♪\n今回はまなつさんのお祝い記事だね。\nまなつさんパワー、絶大だよね。\n私もそれを糧に頑張ってるわ♪\n",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nceb4aa6aeda66",
+          "user_name": "猿の桃研究所｜説明書を読まないAI検証",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/307761498/profile_1c3d1b965a3b4c6a46d1cbb45b80d8b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「一度もらったエールが、その場だけで終わらずに、今の活動にもつながっている」という部分がとても素敵です。誰かの言葉や応援って、その瞬間に嬉しいだけでなく、時間が…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "ncd129335bdad9",
+          "user_name": "ルー＝シャーナ（ルーシャーナ）|心の響きを紡ぐ人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330508885/profile_d1a932c7c2ac9a3da18bb3d0dd810cc5.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "フラちゃ〜ん\n\nまなっちゃんへのお祝い記事、読ませていただきました〜！💞\n\nやっぱりきっかけはタラヲさんの企画からだったんですね〜！🤭\n\nまなっちゃんがフラちゃ…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nc8b6d61dce5f0",
+          "user_name": "まなつ/突出マイノリティ列伝",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334268396/profile_5baafd00e7b2b45a54ebdc1c8b84558d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、ステキなお祝いの記事を本当にありがとう！\n\nあの時の母ちゃんへのアドバイスの記事はめちゃめちゃウケて、\n\nその後「私にも、アドバイスして！」と言われる…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "ncd14c2d3e1d29",
+          "user_name": "あずなぶーる｜国際結婚ママの本音と考察💐家事よりnoteが好き♡♡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332309814/profile_18dabc2813ce4bc62d3a9a161a939256.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらちゃん！\n\n今スキ制限入って押せないんだけど、\nわたしはまなっちゃん同様ふらちゃんにも感謝していて。\n\nふらちゃんのあの記事は本当に画期的だった。まなっちゃ…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nc0d04ee5e849b",
+          "user_name": "noteと遊ぶ あん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336607141/profile_41c526edbd2c9410b781bef700b7a476.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "かーちゃん✨\n\nいいですね、\nお名前が変わったときのインパクトありましたよねー💞\nホント、まなっちゃん、愛がいっぱいだよね😊",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nc58aa8f302b5b",
+          "user_name": "ミライダネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/293841458/profile_d534e9f6cf1cf7847eb50f4124a89d92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん✨\n\n母ちゃんへのまなつさんのアドバイス記事、つい先日読ませてもらったばかりでした🤭\n\n母ちゃんの強みを活かせる具体的な提案❣️\n\nそのアドバイスを受け…",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "nc619d97730729",
+          "user_name": "営業fafa | note業界No.1営業マン",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/231018078/profile_b3bbbe00a8972338d5f563a39e002d1b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃん！\n\nまなつさんのアドバイスが今もなお生きてるんですね✨\n\n人との出会いって本当すごい😍👍\n\n私もいまだにまなつさんと毎月麻雀やってます😁",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "ncf420e3c673d0",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🤩💪🔥✨✨",
+          "article_title": "まなつちゃんのエールで、母ちゃんは今もゴソゴソしている🤣│1周年",
+          "note_key": "nbd44c07fd2a9"
+        },
+        {
+          "key": "ncac9e678086d2",
+          "user_name": "キロ｜映画好き会社員",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253679260/profile_59cda1b31b88c8e819d4a6a075d6a597.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「ゴリゴリ鳴る棒」は鉛筆のひと言としてひどすぎます😂\n\n定規が丁寧な言葉で返すほど、棒の悲しさが増していきました。最後の「中にいるんですけど？」まで読んだら、う…",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "ncad1beea5941d",
+          "user_name": "🐾コロッケノスケウス☕️｜GECKO CAFE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336115305/profile_6433cfde1957b10bc0938bd6b5f30e01.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらさん、今晩は🐱\n\n読みながら、家の柱やソファにもいつか家出されるのではと、猫は急に爪とぎを控えたくなりました🤣 \n\nユーモアたっぷりなのに、最後にはちゃんと…",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "nc574944b1ffb7",
+          "user_name": "柚木 ひなた｜ゆる継続日記",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300890328/profile_9809206df5024b271e48956b9afff6f8.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「こっちは花を咲かせに来たんじゃありません！」という赤鉛筆の訴えがツボでした🤣 削りカスがお花みたいになるから、つい削ってしまう気持ちも分かるけれど、赤鉛筆とし…",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "nc22f9c0a71c7f",
+          "user_name": "碧乃さくら",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336601263/profile_b1d1b90773d33934fb2be3716ecd45ae.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "最初、「え！どうしたの⁈」ってびっくりしたけれど、どんどんお話にのめり込みました✨\n\nみんな、それぞれの役目を果たしたいって気持ちを持ってるところが素敵🥰❤️",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "nc72f20c64a59c",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん\n\n文房具の擬人化イラストがかわいい…🥰\n物語も、なんだかすごく和みました。\n\nちょっとペンケースの中の子たちを、\nお手入れしてあげたくなり…",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "ncdb82ce0e643f",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん\n\nなんか、母ちゃんらしいというか、\nほのぼの～😄\nなごみました。\nいろんなことが、文房具あるあるでした😉\n消しゴム、ちぎりますよねー😂",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "ncab505735ad60",
+          "user_name": "てぼっこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297270197/profile_5866d94cf85f984c3549f9c8d429b640.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、こんばんは😊\n文芸部ブースご参加ありがとうございます✨\n\nイラスト可愛い💕\nストーリーはきゅっとなります🥹\n「もったいないおばけ」を思い出…",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "nc3e915911871d",
+          "user_name": "ミライダネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/293841458/profile_d534e9f6cf1cf7847eb50f4124a89d92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん✨\n\nいつもの母ちゃんの記事と違って、なんか新鮮ですね〜🤭\n\nイラストもかわいい💕\n",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        },
+        {
+          "key": "nc0128715e31e4",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🥹☺️☺️👍",
+          "article_title": "放課後、忘れ物に捨てられかけた。【文化祭・文芸部】│文房具│家出│ショートストーリー│擬人化│ユーモア",
+          "note_key": "n92c0511762a6"
+        }
+      ]
     }
   ]
 }

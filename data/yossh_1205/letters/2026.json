@@ -10467,6 +10467,233 @@
           "note_key": "ndbc8b8275043"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "tsukiko",
+      "condition": "consecutive",
+      "rare": false,
+      "stats": {
+        "likes_total": 786,
+        "likes_prev": 927,
+        "followers_start": 1512,
+        "followers_end": 1512,
+        "new_fans": 56,
+        "comments_total": 48,
+        "posts_count": 7,
+        "consecutive_days": 7,
+        "post_times": [
+          "22:55",
+          "23:25",
+          "17:42",
+          "19:25",
+          "19:28",
+          "22:55",
+          "22:49"
+        ],
+        "top_article": {
+          "title": "余裕を感じるのもいいもんだ。",
+          "key": "n79a9d5ca08c0",
+          "likes": 131,
+          "comments": 2
+        },
+        "notable_reader": {
+          "name": "ほしの遥華",
+          "urlname": "hoshinoharuka33",
+          "follower_count": 10134
+        },
+        "commenters_count": 15
+      },
+      "comments": [
+        {
+          "key": "nc6f2a6b5fbbda",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\nですです😆\nそれでいいと思います😊\n\n後じゃないとわからないこともたくさん…",
+          "article_title": "説明は後付けでいいんだよ。",
+          "note_key": "n1a2d8943a782"
+        },
+        {
+          "key": "nc8ab2bb8ff492",
+          "user_name": "志乃",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/314583535/profile_3050c269f8e54d362808cdf76d5e61e4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "踏み出す、トライする勇気\n大切ですね😊\nめんどくさいを続けられる人は\n長生きをすると医者が言っていました😌",
+          "article_title": "説明は後付けでいいんだよ。",
+          "note_key": "n1a2d8943a782"
+        },
+        {
+          "key": "nc09cca6642068",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、勝てば官軍負ければ賊軍って言いますね😂\n数字と結果って意外とたいせつなのかもしれませんね😊",
+          "article_title": "説明は後付けでいいんだよ。",
+          "note_key": "n1a2d8943a782"
+        },
+        {
+          "key": "nc6919ec0555e1",
+          "user_name": "keimama",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/223953919/profile_de82aa306e133caf82b4ae253ad0173c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、お早うございます☀️\n「説明は後付けでいい」って、気持ちが楽になりますね。まずはやってみる！うまくいかなくても、そこから学べることがありますよね😊…",
+          "article_title": "説明は後付けでいいんだよ。",
+          "note_key": "n1a2d8943a782"
+        },
+        {
+          "key": "nc9e48cb04be5c",
+          "user_name": "DABOちゃん｜ゴルフ×AI×SNS継続の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335725992/profile_30f15f7d215b056671979fd2749b802f.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "後から都合よく意味をつけるのも才能、で少し肩の力が抜けました！ハイタッチかリトライか、それくらいでいいんですよね",
+          "article_title": "説明は後付けでいいんだよ。",
+          "note_key": "n1a2d8943a782"
+        },
+        {
+          "key": "nca3252046f222",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\nこの時期のバーベキューは確かに寒そうですね😨\n\n車も綺麗になってのんびり出…",
+          "article_title": "余裕を感じるのもいいもんだ。",
+          "note_key": "n79a9d5ca08c0"
+        },
+        {
+          "key": "nc23fd18e64b33",
+          "user_name": "ぺリン🍡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330953224/profile_c3a1c439c1cc329e055368f280e4b8e6.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん\nこんにちは😃\nコメント失礼します🍡✨\n\nホットウイスキーにそのような楽しみ方が🥃✨\n\n冬はアイリッシュコーヒーばかり\nなので今度試してみます✨\n\n",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "nc3974025eca89",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n炭で笑いました🤣\nどんな味なんでしょうか？\n\n想像が出来ないし、喉に詰まり…",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "ncba026fec1239",
+          "user_name": "JAU |  臨床検査技師×医療副業",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334665815/profile_e7737ace4be4af791ef6ab0228fe4ccb.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろ先輩〜✨\n連れてって〜😭💕w\n\nしかも！ウイスキー飲んだグラスでの白湯👏✨\nマジで分かります🙇‍♂️❣️",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "nce25158e342bf",
+          "user_name": "のぞみん｜揺れる乙女、45歳",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241713880/profile_8a57c5b56b96d806314bf279d3435ce1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん♡\n大人遊びを満喫されているお姿、\nカッケーです😌💕\n\nわたしは焼き鳥が精一杯です🤣🤣",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "nc12d06fb1e3e9",
+          "user_name": "志乃",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/314583535/profile_3050c269f8e54d362808cdf76d5e61e4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん🤣\n秋だ！酒だ！で吹きましたw",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "nc32edf7ed44b1",
+          "user_name": "TKS Studio",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/250554960/profile_bd79426a6a164ee31ad2d4aee020620d.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして。\nすごく気になる画像とタイトルでしたので、読ませてもらいました。\n\nすごく楽しく読ませてもらいました。\n勝手ながらフォローもさせてもらいました＾＾…",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "nc9ee8d42cd35b",
+          "user_name": "もも │ 溺愛♥️BL本棚",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/266139150/profile_da08291d48b024f08528edd0fc22198d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん💕\n\nホットウィスキーあったまりそうですね🥃\nいずれ行くBarの為に、よしひろさんの記事で勉強しておかないと～😋\n寿司折り代わりのマックポテト🤣🤣",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "nc63b5df19cda7",
+          "user_name": "noteと遊ぶ あん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336607141/profile_41c526edbd2c9410b781bef700b7a476.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ホットウイスキー美味しそう🥃\n飲んだあとの白湯が飲みたい！！\n\n感想がわかるような、わかんないような\nだけど、その感覚を言葉にする感じは、わかります😌",
+          "article_title": "Sugar and spice and everything nice！",
+          "note_key": "n9d583e4ebe2b"
+        },
+        {
+          "key": "ncd8e27f2080ab",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n物欲も必要ですよね😆\n頑張れるパワーにもなるし😁\n\n私はうまい棒が好きでし…",
+          "article_title": "物欲起源駄菓子屋論",
+          "note_key": "n30239a86703c"
+        },
+        {
+          "key": "ncec5047a51bf6",
+          "user_name": "enyo*えんよう🗝️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240644209/profile_1ac1d8614044bc9c45db88b11d02d8f6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん\nいつもありがとうございますꕤ︎︎\n\n今日まさに、あっちもいいし、こっちも捨てがたい、、となったばかりでした、旅先の出会いで、笑。\nちょっと大切なも…",
+          "article_title": "物欲起源駄菓子屋論",
+          "note_key": "n30239a86703c"
+        },
+        {
+          "key": "nc4f999f6fca69",
+          "user_name": "rika🌷",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/238910767/profile_373a9816961e0c2decd5f9e33be51347.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "最後のガブリチュウ！！！！\nめっちゃ共感✨️\n私も毎回ガブリチュウと、名前忘れたけどコーラ味のタバコのお菓子と、蒲焼くんとフーセンガム買ってました☺️\n\n私った…",
+          "article_title": "物欲起源駄菓子屋論",
+          "note_key": "n30239a86703c"
+        },
+        {
+          "key": "nc71fb186d33cb",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n私、ふるさと納税って利用したことがないんですよね😅\n\nお得なのかどうかとい…",
+          "article_title": "毎年やってくる悩み事……",
+          "note_key": "nfe740bf9063c"
+        },
+        {
+          "key": "ncaae07fb88f3f",
+          "user_name": "ゆきぽ🦥🌿愛のハブ空港✈️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/294171560/profile_d2870fe9e45154270378b4ea22f4fc80.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、ジビエ好きなんですね🐗\n\nカタログ通販みたいで楽しいですよね🥰\n\n私は前にずっと欲しかった食パン型座布団をもらいました。。\n\n自分じゃなかなか買わ…",
+          "article_title": "毎年やってくる悩み事……",
+          "note_key": "nfe740bf9063c"
+        },
+        {
+          "key": "ncff8fa0c3199f",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n適当な日も全然アリですね😆\n\nいつもありがとうございます✨",
+          "article_title": "ちゃんと真面目に……雑にやろう！",
+          "note_key": "n9b8bda625abb"
+        },
+        {
+          "key": "nc87789812b4cb",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、ホントですね🙌\n肩の力を抜いてやってみるくらいが気楽で良いですね～😊",
+          "article_title": "ちゃんと真面目に……雑にやろう！",
+          "note_key": "n9b8bda625abb"
+        },
+        {
+          "key": "nc7af6a6924226",
+          "user_name": "Viola",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152908817/profile_5559a313443730e2c26f44c056f1ba4c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん\nメッセージをいただきありがとうございました(^-^)\nあれから1ヶ月が経ちましたが、肋骨がまだミシミシして、胸の側から背中の方まで痛みます。打った…",
+          "article_title": "やりたくないことの正体",
+          "note_key": "n656a6c2f1085"
+        },
+        {
+          "key": "ncd71ae48371b0",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n今やりたくないことって、あんまりないかもしれないです😁\n\n前はかなりありま…",
+          "article_title": "やりたくないことの正体",
+          "note_key": "n656a6c2f1085"
+        }
+      ]
     }
   ]
 }

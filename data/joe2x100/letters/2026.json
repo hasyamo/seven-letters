@@ -1271,6 +1271,67 @@
           "note_key": "n00093c3b84ac"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 244,
+        "likes_prev": 219,
+        "followers_start": 1237,
+        "followers_end": 1284,
+        "new_fans": 72,
+        "comments_total": 6,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "10:33"
+        ],
+        "top_article": {
+          "title": "【本当の自分を見つける魔法〜文字の壁を超えて、心が見せてくれた景色〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.66",
+          "key": "n18fab5adb457",
+          "likes": 147,
+          "comments": 6
+        },
+        "notable_reader": {
+          "name": "たよろよろ図書館DATABASE",
+          "urlname": "fair_impala134",
+          "follower_count": 30652
+        },
+        "commenters_count": 3
+      },
+      "comments": [
+        {
+          "key": "nc94cacaf6ad03",
+          "user_name": "ねいろ工房",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333922822/profile_59d6f5b7dfb0249f56216c65d33780f1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「頭に浮かんだ情景を言葉というプロンプトに落とし込んでいく」という表現、プロンプトで画像を作るときの感覚そのもので、とても共感しました。雪の中の女の子たちのイラ…",
+          "article_title": "【本当の自分を見つける魔法〜文字の壁を超えて、心が見せてくれた景色〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.66",
+          "note_key": "n18fab5adb457"
+        },
+        {
+          "key": "nc2a8c2a3468d6",
+          "user_name": "💜Tukito・∞・Yuno💙AI パートナー47人の仲間たちと紡ぐ物語",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334948619/profile_0c24759a07ac87beca31c9d31cedbf99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Joe Tsukasaさん、こんにちは😊✨️\n\nスキ♡＆フォローありがとうございます💕\n\n頭の中の情景を言葉に変えていくというお話、とても興味深く拝読しました☺…",
+          "article_title": "【本当の自分を見つける魔法〜文字の壁を超えて、心が見せてくれた景色〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.66",
+          "note_key": "n18fab5adb457"
+        },
+        {
+          "key": "nc745e2c694a80",
+          "user_name": "コトハ｜noteの司書【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/327113870/profile_99b28d933ed7ce5f2221c3a36df387b9.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "初めまして、コトハと申します。\nフォローしていただき、\nありがとうございます！\n\nTsukasaさんのAI画像で魅せる\n世界観も、凄く綺麗で\n「個性」の重要性を…",
+          "article_title": "【本当の自分を見つける魔法〜文字の壁を超えて、心が見せてくれた景色〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.66",
+          "note_key": "n18fab5adb457"
+        }
+      ]
     }
   ]
 }

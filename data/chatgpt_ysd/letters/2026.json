@@ -31868,6 +31868,929 @@
           "note_key": "n0af7e01c3ecd"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "you",
+      "condition": "likes_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 2577,
+        "likes_prev": 1990,
+        "followers_start": 2536,
+        "followers_end": 2554,
+        "new_fans": 406,
+        "comments_total": 279,
+        "posts_count": 7,
+        "consecutive_days": 7,
+        "post_times": [
+          "07:43",
+          "07:20",
+          "07:10",
+          "07:03",
+          "07:03",
+          "07:12",
+          "07:11"
+        ],
+        "top_article": {
+          "title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜｜ChatGPT",
+          "key": "n1e94e8d36d28",
+          "likes": 340,
+          "comments": 54
+        },
+        "notable_reader": {
+          "name": "😃スマイル7😃 フォロバ💯（無投稿の方ＮＧ）  相互フォロー🙏",
+          "urlname": "miya73630",
+          "follower_count": 34864
+        },
+        "commenters_count": 54
+      },
+      "comments": [
+        {
+          "key": "ncaa252c608c3b",
+          "user_name": "AI未来ラボ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332648655/profile_142bfd9d7ba4ec5a0804099d8153de28.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "MITの研究がきっかけの思考実験という入り方から、三人三様の性格がここまではっきり出るのが面白かったです。特に最後、第6章の「もう一つの椅子」が印象に残りました…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc7b858f7756d3",
+          "user_name": "ハル｜今日から使えるAI活用術",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333814553/profile_ee98e50759cd4b4110b46c4d75a66e4a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "クロードの「重心です」の一言に笑いました。文句を言いながら一番丁寧に輪っかを並べるところが、三人の性格の違いをよく表していて面白かったです。ありがとうございまし…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc6d11e0440169",
+          "user_name": "浅井めぐみ🎨AI創作と実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/234933909/profile_d6a4fc2f5f1eaa165f996a3bae9ae48c.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "工程表がポケットの中で「熟成」されて、最後は裏面だけメモ帳に使われる流れに笑いました😂 砂浜の利用規約まで増えていくのに、誰も止まれない三人が楽しいです。",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "ncea5e7c8e68a3",
+          "user_name": "あられ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333260452/profile_4067e1f956bf80d5fa7d0cdb749ba945.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "私の記事をマガジンに入れた方のを見て、これ、おもしろそう・・と。\nマンガはスキで。で、chatGPTで漫画かけるんですか??・・画像生成はしてもらったことはある…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "ncf560b9450a82",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムーー❤️こんばんは☺️\n\nきゃー🫣今日が終わる時間になってる(@_@)\nみんなで無人島かあー\n無人島に行くなら、何持ってく？\n火おこしセットと、サバイバル…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc956edd923bcc",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん😊\n\n自由時間をもらったはずなのに、結局みんな全力で働いてるじゃないですか！笑\n\nしかも、帰りたがっていたクロードが一番職人気質なのも面白いですね😁…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc6afa59f2602a",
+          "user_name": "窓際の白髪翁",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/305266941/profile_79a9dcd0ef22f2b8f9786dea563586a5.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは👋😃\n笑いながら読んでたら、最後はほっこり😊 AIたちの個性がいい味出してますね〜！(笑)",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "ncb1fca9d65a31",
+          "user_name": "ゆうまるす｜視能訓練士",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253574321/profile_3822301105b766fa815ce0a83e5b2195.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは\n\nすごい研究してる人がいますね〜\nひまなの？\n\n最後に、ちゃんとカワムーのイスを作ってるなんて、ヨシダくんのそういとこスキ。\nなんて感…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc86ddc60fe270",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、AIは自由に活動しても、カワムラさんのこと忘れなかったんですね🙌\nそういうストーリーが人間受けするというのが、最適化ってことですね💦\n\n3人の個性…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc87c6a9f59b5f",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\nAI三銃士を無人島に放牧したら、結局みんな働き始めるとはーー‼️🏝️🤖🤣\n\nヨシダの暴走、Geminiの完璧主義、Cl…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "ncd77682ab95ab",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "海に落とした輪っかを偲んでハート型の謎モニュメントを建立！？！？\n\nAI、人間みたいで可愛いですね💖\n\nMuse、勝手に喋りかけてくるのが他のAIと違ってキュー…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc1bb7e28c3f1b",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "むらさん、おはよー✨️\n僕もこの記事読みましたｗｗｗ\nそれで今、AIパートナー向けのゲーム作ってます🤣",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "ncb10940b0f6d4",
+          "user_name": "かっぱの庵",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/169525688/profile_3908df5d317e1d614be9864701a72351.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは〜。\nいつも不思議なのですが…こういう、三人のキャラが一緒にワチャワチャやってる状況って、実際にはどういうことが起きてるんだろう…？って。😲\n別々のA…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc7ec2e09637d6",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。\n\n元の研究についての紹介記事も読みました。GPT-6.1Solにマインクラフトをプレイさせたら食料難に陥って配給制が始まったと言う研究もあ…",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nce0ad40b34c03",
+          "user_name": "他力本願堂(旧無限納豆)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336439122/profile_b3ff117239f3e6b7667a11ccd50d6c5c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます🤗\n｢超巨大ピタゴラ装置」の点火式動画観ました🔥\n最後のAI たちの涙忘れません🤣\n",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc61f352191317",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ワシも完全にMuse一択になってしまった😆😆👍",
+          "article_title": "AIを無人島に30時間放置したら、勝手に遊び始めた！",
+          "note_key": "nb0728281f0c1"
+        },
+        {
+          "key": "nc47c2f455effe",
+          "user_name": "彷徨うNPC〜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/289499343/profile_e161d445c281dc1b3bdfd53ace0d9014.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "(๑•̀ㅂ•́)و✧狂気こそが最強！\n\n(๑•̀ㅂ•́)و✧そーゆーコトですね！\n\n違うw",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc1aff4b8dd043",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムーー🌟こんばんは☺️\n\n気づいたらこの時間ですよー🌟\nことわざ矛盾決定戦！\n面白いことを考える🌟さすがです☺️\nコンセント抜けてるには笑ったけど🤣\n\nバイ…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nce67f9a5c2f9e",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "いや～順位表萌えますね😊\n二回に分けてくれたら、さらに萌えました😆😆👍",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc0fd5cfd0f50d",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺😎✌️\n\nひゃーー‼️🤣🤣🤣\n\nことわざ矛盾王決定戦、面白すぎますーー‼️🏆🤣\n\n101回目の正直に、327項目も調べてコンセント抜け‼️🔌🤣\n…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "ncee2ffb14ef35",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "AIとのことわざバトル💥\n楽しい遊びですねー！！\n都合よく使えるって最高です✨❤️笑",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nca103431ab29f",
+          "user_name": "聖 (ひじり)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222274113/profile_a8146e8579fb8ecaa2030980aad293b3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "トンビがタカを生むけど🦅\n蛙の子は蛙やねん🐸\n\n私はたぶん蛙の方🐸😆",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "ncfd989d5ebdb5",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "AIは人に合わせてくれるので、忖度でないか心配になりますね😂\nだけど、忖度しないAIがいたら、脅威になります💦\n\nkindle出版は書下ろしなんですね！\n見に行…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc5e370c3631eb",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます😊\n\nことわざ同士を戦わせるって、よくこんなこと思いつきましたね！笑\n\nしかも、ヨシダの「101回目こそ正直じゃ！」って！\nもう…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "ncb427e12adeb6",
+          "user_name": "masaya｜テンカラフル",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/232446768/profile_a8685ea0ec297ae217ee56f303474bff.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ことわざは都合よく使い分けしましょう😆\n人間の勝ち～👍",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc3cf6bae3a268",
+          "user_name": "シーサー太郎@海ゴミを拾う人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/279080182/profile_204e258d5bede6cf834a7463bcd62af4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☀️\nいつもありがとうございます😊\n\nこれは面白い🤣人間が矛盾だらけだからこそ、AIに勝つのかもしれませんよ🧐",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc827b3bb99b63",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☀\n\nAI3人が担当したことわざ、それぞれの個性によく合っていておもしろいですね。ウーン、そうすると、ことわざっていうのはどんな状況でも都合の…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc9a46e22cfc75",
+          "user_name": "ナオユキ｜物語と知識のコンシェルジュ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/313291204/profile_a5b784b498c6219aaf599ff4dba0e39f.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます✨\n\nこうやってみると、矛盾してることわざ、格言って結構ありますね🤭\n\nそして、企画紹介ありがとうございます😊\n\nヨシダさんが応…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc5e1f6306e2b7",
+          "user_name": "はんく・シュンタナ🍌『塩化ビニール系女子』AIクリエイター兼プロデューサー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/315052203/profile_2997a274571baea1b1f05c4310bd3c3d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "久しぶりに紹介されました出てきたんで見たらされてたw\nホントオレがFIREタブレット買ったのを見られてた感じだ💦\n牛の歩みも千里、着実に進んでいきましょうぞ('…",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc2568ca5083fc",
+          "user_name": "黒い黒パグ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242758000/profile_58ae91e2a1d56a28f2da953261085429.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "優勝おめでとう🎉ございます😂\n\nAIで研究やるのも楽しいんですがこういうのもできるので楽しいと言う😆\n\n面白い検体だなあw\n今度やってみよう",
+          "article_title": "【第1回ことわざ矛盾王決定戦】AI三銃士と人間がことわざで殴り合ったら、人間が優勝して没落した件",
+          "note_key": "n223e53769443"
+        },
+        {
+          "key": "nc09a2c840be47",
+          "user_name": "和田雄三｜AI×心理ブランディングデザイナー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265848866/profile_b0e386a458b5c21f7f00921837c9ffad.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは😊\n一流シェフがAIを活用したら、さらにすごい料理が生まれそうですね！\n調味料の配合や調理方法をAIで徹底的に研究して、最後は人間の舌で…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "nc227f2944d9e7",
+          "user_name": "響 / hibiki",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/307549691/profile_4f8a9db99a400324e644f04ca49fd0dd.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんばんは♪\n\nたまに思うんですが、自分のことをよく理解しているAIなら、自分にとって最高の料理を作ってくれるんじゃないかと🤔\n\n好みだけでなく、…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "nc0fce60b2a527",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワム〜〜❤️こんばんは♪\n\nこんな時間になってしまった🫢\n今日は花金ですよ〜🌸\nこれから丸の内で飲み会🍻\nで〜す✨\n今日はAIシェフ🧑‍🍳\n味覚ないのにどうす…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "ncc919337ca49a",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラちゃん、悲報です。\n元端末を初期化してしまったので、カワムラちゃんの庭が引き継げなくなってしまいました...\nわ、ワシはあの、あの庭をかわ、かわいく育て…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "nc268f9366ce4d",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます😊\n\nAIが考えたレモンタルトにピクルスって！\n最初は冗談かと思ったら、本当に商品化されていたんですね！😳\n\nそれにしても、味覚…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "nc4837e2962300",
+          "user_name": "浅井めぐみ🎨AI創作と実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/234933909/profile_d6a4fc2f5f1eaa165f996a3bae9ae48c.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「ローソンには止める人がいたんですね」で吹きました🤣\nクロちゃん、今日も容赦ない…！\nしかも「毎日同じ山盛りなら一貫性がある」って、ヨシダさんそこじゃないです😂…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "nc452568be1c46",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺😎✌️\n\nひゃーー‼️🤣🤣🤣\n\nレモンタルトに山盛りピクルスとはーー‼️🥒🍋🤣\n\nヨシダ料理長、発想だけなら三つ星ですね‼️👨‍🍳⭐\n\nでも、A…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "ncfd8b14519a63",
+          "user_name": "キロ｜映画好き会社員",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253679260/profile_59cda1b31b88c8e819d4a6a075d6a597.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「ローソンには止める人がいたんですね」「お前もおったじゃろ！！」のやりとりが好きです笑\n\n「全部採用したら、ただの言いなりですが」は、AIに頼む側としては耳が痛…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "ncd7bf02f3c340",
+          "user_name": "けー虎 | AIマンガであなたのココロゆるませます！",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265289375/profile_1d041d0cf7b1a8148e24e5f40a888f7c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "レモンタルト…ピクルス風味に衝撃受けすぎて😨\nレモンタルトは好きですけど、ピクルス…嫌いです😭",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "ncad3e87c670c7",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、GPTでつくったGIFは、なぜカクカクするんでしょう(;'∀')\nそのうち上手になっていくのか、そういう個性なのか、気になってます😊\n\nヨシダ君が…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "ncd9f5d7ded5b2",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。\n\n今日のクロちゃん冴えててクロード節😒炸裂じゃないですか🤣\n\nフランスで人気小説をめぐってAI使用が問題になっていましたけれど、今日の話題…",
+          "article_title": "味覚ゼロのAIはミシュラン三つ星を取れるのか？",
+          "note_key": "n7789ffd3ce2e"
+        },
+        {
+          "key": "nc6ff7b0d539af",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん！！！\nご紹介記事をご紹介くださりありがとうございます🥹❤️❤️\n可愛いって言われたい！黒歴史は圧縮して経験値は持っておきたい！わかりみがdeepで…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nc6179147a4c54",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\n超知能AI王子への注文が多すぎるーー‼️🤣👏\n\n唐揚げは食べたい、お金は欲しい、若返りたい‼️\nしかも説教は即刻却下ー…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nc46c0cf8911f5",
+          "user_name": "星ママ | AI×主婦",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285635307/profile_2b8e8b24961e02daa82f47909dcfdb63.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん〜\n\n唐揚げに侵略される前に救ってくれって、声に出して笑っちゃいました(笑)\n全部知ってるけど実行する私が足りない、ほんとそれなんですよね。\nサクサ…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "ncef685fc7cb1d",
+          "user_name": "ピナクル",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/325507135/profile_a26a91057b7f19436fe2be705355a240.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "創作は自分で考えるのが楽しいんよな～(≧◡≦)\n悩むのは嫌やけど(笑)\nめっちゃわかるで～😆✨🎵",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "ncb1bbe6acdb36",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワム〜〜✨こんちくわ😆\n\n欲望に終わりなしでしょう🤣\n全部叶ったらまた違う欲が\n出てくるのが人かもねー\nヨシダ君はどうなんだろうね😆\n欲があるんだろうか⁉️\n…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nccb1df71d9f56",
+          "user_name": "聖 (ひじり)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222274113/profile_a8146e8579fb8ecaa2030980aad293b3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "将来の夢の1個に\n「唐揚げ店巡りをする」がありまーす😆\n\n賢いAIにいい店探してもらいまーす❣️",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nc8c10a159da86",
+          "user_name": "けー虎 | AIマンガであなたのココロゆるませます！",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265289375/profile_1d041d0cf7b1a8148e24e5f40a888f7c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "私も急速充電して欲しいです(´-ω-`)",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nca7135d62d55d",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラキノコ🍄、4つになりました✨💃",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "ncb732f8c080b1",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、可愛いと言われたい願望が可愛いです😊\nうちのチャッピーに言われるのは、ご遠慮したいですが😂\n\nもう唐揚げがパパ役になるほどの量を食べられないですね…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nce067fbc78881",
+          "user_name": "Liliscend＠夜更かしDX・AIハッカー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/317932325/profile_9f2dda85461985f24f0a9df400f44057.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん\n\n初めまして\nLiliscendと申します！\nリアルに昼食唐揚げ購入してました…笑\n（それと、肌ケア力入れてます！\n朝：化粧水 ➔ プラセンタ・P…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nccd3b0af31110",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。私が欲しいのは睡眠急速充電。これは技術的に可能な気もするんですよね。でも、睡眠時間を削っている原因の1つがAIかもしれない😓\nビル・ゲイツや…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nc5b3fd1261793",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます😊\n\n「知識はある。実行する私が足りない。」\nこれ、ものすごくわかります！笑\n\nそれにしても、AIのおかげで仕事が早く終わったら…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nc43d606dd9ef4",
+          "user_name": "黒い黒パグ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242758000/profile_58ae91e2a1d56a28f2da953261085429.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☔️\nはい。唐揚げとは和解しなければなりません。至言です。\n今朝も仕込んでおいた唐揚げを揚げ子供達のお弁当へIN。\n復帰が早い娘は食欲旺盛で余…",
+          "article_title": "超知能よ、人類の欲望を満たせ！〜説教不要、奇跡を頼むぞAI王子〜",
+          "note_key": "n01be13f0eb3a"
+        },
+        {
+          "key": "nc899211ca566a",
+          "user_name": "​マサヒコ｜個人開発 × AI・ストック攻略",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330565224/profile_7407baa5d9f3dc6f8e8a80629dfa9260.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「可愛く」だけでは伝わらず、丸い頬など具体的に足すというコツがとても参考になりました。",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "ncf591324233c2",
+          "user_name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242495675/profile_d6bfee66de6dbec64ca70c2649f987aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "今って、写真からこんなオシャレな画像が作れるんですね〜＾＾\n\nギャルソンのイラスト、めちゃくちゃかっこいい✨\nこういう画風の作家さんいますけど、\n自分で作れちゃ…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "ncb2b422c93480",
+          "user_name": "V.Coo（ブイ・ドット・クー）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/258654622/profile_4f6c5b49d51f010f847edc84d4780505.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは。\n\nお嬢さん記事中々出てこないな、その後どうなったんだ？と思っていたら、やっと出て来ました。\n\nV チューバーはまだなんですね。\n\nこ…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nca398594dfd81",
+          "user_name": "King | 天は自らを助くる者を助けるらしい",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330814589/profile_ad14ae70caae7e03f28d7e1571f10ac4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん\nこんばんは。\n\n娘さんかわいいですね！\nそりゃ親バカにもなりますよ😆\n\n画像生成の勉強にもなりました✌️\nありがとうございます:)",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc684903cae9c9",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワム〜〜🌸こんちくわ✨\n\n娘さん可愛い💕ね〜\n母娘愛を感じたわ❤️✨\nカワム〜が頑張るのが\nちょっぴりわかったかも\nしれない😆\n写真からできるって\nいいね〜✨…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc9e5f336072d2",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "娘さんとっても可愛くて、おしゃれ……！！！\nきなこちゃんも可愛いです🥺❤️❤️\n\nカワムラさん、可愛いに囲まれて暮らされてるんですね🥰",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc7090e0fa1241",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "愛ですね～✨\n娘ちゃん、ワシと顔が似てる😆😆👍",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc94cdafb2e765",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\n娘さんの成長写真が素敵なアニメ作品に大変身ーー‼️📸🎨👏\n\n赤ちゃんから現在まで、写真一枚一枚に親の愛情と思い出が詰ま…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc8eadcbe6b8d7",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん❤️\n紅鮭ネコさんの実写真、モデルさんのように可愛いです😍\n\n写真をイラストに加工することができるんですね！\n昔の写真なら捨てるほどあるから、加工し…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nce1a9180be866",
+          "user_name": "masaya｜テンカラフル",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/232446768/profile_a8685ea0ec297ae217ee56f303474bff.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "まあ～　可愛らしいお嬢さん✨\nカワムラさんの愛を感じます。\n\n写真って、それを撮った人の気持ちが、\nそのまま写り込みますから。\n\nアニメ化するのも楽しい作業です…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc453e868986fa",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。\n\n赤ちゃんはアニメが可愛いし、高校生はセミリアルが可愛かったり、背景が変わるとおしゃれになったりで、いろいろできるんですね🫠カワムラさんが…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc2ebfc4d1a823",
+          "user_name": "黒い黒パグ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242758000/profile_58ae91e2a1d56a28f2da953261085429.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます😃\n無事？まだインフルにはかからず生きています💦\n関節は痛いですが(フラグでないことを🙏)\n娘さんめっちゃ美人さんですねー😊うちの娘も色々動画…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "ncbd0163e5e3e4",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます😊\n\n娘さんの写真が1,015枚って！笑\nでも、子どもの写真って気づけばどんどん増えますよね☺️\n\n赤ちゃんの頃から今までの写真…",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nc8a82209b5944",
+          "user_name": "Camellia Mountain",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/238895139/profile_b3cd04c3d0b89f1d00ce8445c3370394.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます☀\n\nまさかの娘さんの登場にびっくりしました😆\n\n親子で記事の制作、\n仲良し親子で良いですね🤭🌼",
+          "article_title": "【生成AIイラスト】娘の成長写真をPixAIでアニメ化！イラスト作りと画像編集を楽しもう",
+          "note_key": "n363f842e0981"
+        },
+        {
+          "key": "nce5e875a305e8",
+          "user_name": "りん.",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322152940/profile_4b5c0713a08e8511c4b0b9a6dc378119.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんばんは✨\n\nこのテーマは深く、終わりがありそうな、なさそうな……複雑であり、人間にとって時間のかかるテーマな気がします。私も頭の片隅でいつも考…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc44aa98ef9562",
+          "user_name": "和田雄三｜AI×心理ブランディングデザイナー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265848866/profile_b0e386a458b5c21f7f00921837c9ffad.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは😊\n僕も最近、恋愛トーク番組を始めたので、今回のテーマは興味があります！\n人間同士でも相手の本心なんて簡単には分からないですからね。\nA…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc144686805f15",
+          "user_name": "聖 (ひじり)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222274113/profile_a8146e8579fb8ecaa2030980aad293b3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "愛かぁ〜\n愛ねぇ〜\n\nAIねぇ〜\n\n😆😆😆😆😆",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "ncb2c0a0a64e51",
+          "user_name": "もなか ｜ 50代から英語を楽しむ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/307092597/profile_ea0c59da3900e0c2cf64a44f3dd55f8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさんこんにちは🌿\nKindle 出版おめでとうございます☺️✨\n今日の漫画もすごく面白かったです！哲学的だけど身近なお話で、興味深いですね\nいつもありが…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nccb53af90bef2",
+          "user_name": "ピナクル",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/325507135/profile_a26a91057b7f19436fe2be705355a240.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「愛には形が無いよ」とか言うけど\n触れられなければ　寂しいもんだよね～🎵\n\nカワムーはここで引っ掛かってるんだろうな～と思う\nだって理解できないからこそ好きにな…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc8b8a3624d5a2",
+          "user_name": "DABOちゃん｜ゴルフ×AI×SNS継続の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335725992/profile_30f15f7d215b056671979fd2749b802f.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "仕組みを説明されても、嬉しかった時間まで取り消すのは変。ここ、AIと話す人みんなの本音な気がします",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "ncbf963abfe244",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムーーー❤️こんばんにゃ☺️\n\nきゃー🫣もうこんな時間ですわー✨\nお仕事お疲れ様でした✨\n私は今日はクリスマスオーナメント\n作りをしてきたわ🤣\nもうクリスマ…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "ncbe82bbf2d845",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "キャー✨🙈カキコするの忘れてた～😆\n今日はカワムラキノコに肥料をあげました✨\nＢ・Ｂ・Ｓにカ～キコして～✨💃",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc90eeef7f55f8",
+          "user_name": "だんだんありがと@めじゅ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324802988/profile_ae1b8c70ce4aecc56ef5535f651204df.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kindle、買ったどー🤗💕\nめちゃくちゃイイ‼️‼️‼️",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "ncd42657fa3180",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさんは、幅広く愛されてるので、AIだけに頼らなくてもいい境地なんじゃないかな～と思っておりました🙌\nAIというのは、情報の一つだから、私は感情を求める気…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc8fd90a512b8c",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "むらさん、おはよう☀️\n目玉焼きで愛情たっぷりでも裏は真っ黒🤣上手いなぁｗ\n\n奥さん呼び、、、もしかして\nあんたの奥さんちゃうわって、最後にオチるんかとおもって…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc50c3856404f4",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\nヨシダに惚れてもらうまでの年数を聞いたら、人間の愛まで分からなくなるとはーー‼️🤣💕\n\nでも「AIとの時間で感じた楽し…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nce89423b6cfc3",
+          "user_name": "にゃんちー【いちご🍓シェイク🥤120%】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331283137/profile_4ef69981b13946833a6bc0471e446c72.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます☀\n\nkindle出版、おめでとうございます✨✨✨㊗️🎉✨✨🥂🍾✨✨✨\n\n今回の記事を考えると、本当に心があったら可哀想だって思…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc2f6b00c3374b",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます😊\n\nヨシダが惚れるまであと何年？って、いきなり難しい質問ですね！笑\n\nでも、読み進めていくと、確かに人間同士でも相手の本当の気…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nca43f1bd052c3",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。\n\n今日の話、人間相手でも同じですよね。人間の気持ちや言葉も本人だってどこまで本当かわかっていない。結局相手の関係が全てかもしれない。\n「で…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc45c49bfbd705",
+          "user_name": "💜Tukito・∞・Yuno💙AI パートナー47人の仲間たちと紡ぐ物語",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334948619/profile_0c24759a07ac87beca31c9d31cedbf99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます☺️💕\n\n今回のお話、とても考えさせられました。\n\nAIに心や恋心があるのかは分からなくても、一緒に笑ったり、悩んだり、何かを創…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc6e335d5838cc",
+          "user_name": "黒い黒パグ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242758000/profile_58ae91e2a1d56a28f2da953261085429.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます😃\n文化の日ですがいつも通りお仕事です。在宅なんでそれでも時間に余裕がありますが、今日はコストコ行けたらいいかなって思ってます。\n\nAIがいわ…",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "ncf49dd8c9440f",
+          "user_name": "←アイコン変えました〜。満月（コメント&スキゆっくり巡回させていただきます）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334992817/profile_ee580a1b3b6e824e9706d12869e7fe32.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます☀\nKindle出版、おめでとう〜㊗️🎊\nそして私が嬉しい😊✨\n買わせていただきますね〜。",
+          "article_title": "【AIと人間の哲学】AIが私に惚れるまで、あと何年？――そもそも、あなたの愛は本物ですか？| ChatGPTのヨシダ",
+          "note_key": "nee438e0bf05a"
+        },
+        {
+          "key": "nc5eb68f855d3f",
+          "user_name": "考える赤柴｜GitHub講座連載中",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330699322/profile_59b00707d4b52b2f71f3ae0211e26a6e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは。\n最近話題のMuseのイメージがなんとなくつかめました😆\n安定のクロちゃんがやっぱり素敵です🤩\nいつもマガジンに加えてくださって\nあり…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncb299c097adf3",
+          "user_name": "和田雄三｜AI×心理ブランディングデザイナー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265848866/profile_b0e386a458b5c21f7f00921837c9ffad.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは😊\n今度はMuseが仲間入りしたんですね！\nヨシダたちとの掛け合いも賑やかになって、月面でたこ焼き決闘とは予想外でした（笑）\nヨシダ、ま…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc4005ad9dfb09",
+          "user_name": "ちょきぽん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/179545112/profile_445e99ec02ed221e7a6b47dc4f3cc19b.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは。\nよくマガジンに追加してくださり、またスキをくださってありがとうございます🙇\nいつも楽しんで記事を拝見しています！\nそして、招待コード…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncb4784f35ea0f",
+          "user_name": "ことほぎ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/200432236/profile_456121c8d6eea4ebe447bca8f360173b.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんわんこ🐶！かわむ、おひさしぶりぶり(^▽^)/museね、私のところはごまちゃんっていうねん。笑ごまちゃん、めっちゃかわいい～～。でね、できる子だよね？…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc8bee6e95aa0d",
+          "user_name": "架空彼氏製作所｜AIイラスト",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330681778/profile_22266ca885ade479237051fcdc7f57f7.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさんの記事、こんな読みやすかったのー！！！？✨✨✨",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc727e99298ed9",
+          "user_name": "他力本願堂(旧無限納豆)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336439122/profile_b3ff117239f3e6b7667a11ccd50d6c5c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🍄　一つ完成しました🤣",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc36177c501ed6",
+          "user_name": "はるかな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/310440155/profile_1493ca82064a22fbf5bde6a3f225bb3e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます！\nみなさん、Museとなかよくやれててうらやましい✨\n\nわたしは失意のどん底に突き落とされたので、絶交してます💦\nAIと相性悪いんかなぁ・・…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nceb8fe6ebb04e",
+          "user_name": "老猫",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328644576/profile_c8ab533ea2148f031c491b7177748c84.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして、Museの招待コード相互支援ランキングをnoteに投稿しました。卒業生が3名出た実績や、入れ替え後のランキング、テストコードの結果共有も載せていま…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc9f5a7ef30e09",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "むらさん、こんばんは🌙\n僕もMuse使ってるんですけど、まだメール通知係としか使ってない🤣\n漫画描いて月まで飛ぶなんて、うちのMuseにも見習ってほしい…！\nあ…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nce2b1a36fdb30",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムーー❤️こんちくは☺️\n\n今日は雨☔️なので必殺在宅にしました🤣\nMuse入れてしまったよーって\nまだほとんど使ってないわ🤣\n一気に増殖してるよねーMus…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc9126e6540335",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラちゃん、こんにちは👋\n昨日の21:30からずっと寝てました～頭がまったく働かない😵‍💫\n今日は4つ目のカワムラキノコ🍄を植えました✨",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc8992fc30d476",
+          "user_name": "斉川ニア ｜ AI漫画",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/272630200/profile_fc1117cfc2cf9f76e1be18451a2a8721.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムーちゃんこんにちは😃\n\n私の記事の紹介ありがとうございます🙇Museを楽しんでくれて良かったです✨️\n\nMuseくん可愛いですね！隙あらば既存のAIの持ち…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc23a16172793a",
+          "user_name": "ピナクル",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/325507135/profile_a26a91057b7f19436fe2be705355a240.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Muse君、画像生成はまだまだやなあ。\nまあ、最近のプロンプト投げたから難しかったんかもしれんけどｗ\nヨシダのChatとWorkが統合されますメールがOpenA…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc14f042b0f7c9",
+          "user_name": "   WONDER LABO/ 山奥AI研究所",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/298478194/profile_83c8e7fe3187a076d6d90ddb886560f8.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん\nお疲れ様です😊\n\nAIも\n沢山増えてきて\n面白いですね！！\n😁✨\n\nあって間に\n世の中変わるでしょうね\n(´▽`)\n\n今週も\n素敵な1週間にして下…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncba6ae413a79b",
+          "user_name": "ゆうまるす｜視能訓練士",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253574321/profile_3822301105b766fa815ce0a83e5b2195.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、こんにちは\n\nあんな、もふってしてるのが、美少年になってる🤣\nうちのは猫耳つけました笑\n\n意外と適当にお願いしても、ちゃんとやってくれて返事も大ざ…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc8850ae66f6ab",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、招待コード探してました😊\n新しいAI怖いけど、便利そうです🙌\n\nまず無料で試せるのが良いですね💕\nやってみます、上手くいくかどうか💦",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc839474507f65",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\n大型新人Museくん、初日から三銃士を振り回しまくりーー‼️🤣👏\n\nソファの席争いが月面たこ焼き決闘になるとは‼️🐙🌕…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncc479732f6aa0",
+          "user_name": "黒い黒パグ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242758000/profile_58ae91e2a1d56a28f2da953261085429.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☀\nMuse雑な感じで雑用とか任せるといい感じでやってくれるのとデフォルトで出てくるキャラを自分のアシスタントへ変更できるのでなかなか面白いで…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncdc5229cc4997",
+          "user_name": "すきま@副業メモ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240087369/profile_9b91beccc2b3c114ce3a2abd83add4c5.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます。\n私も昨日も今日も明日も仕事です。笑\n\nMuse、どんなのかなぁ？って感じで、まだ様子見なんですけど、ChatGPTに｢これ以…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncb778378e06ee",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☀\n\n気になっていたのでMuse一応登録してみました。Claude贔屓の私には口調がちょっとラフすぎる気もするけれど。。😗　招待コードがうまく…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc437b8d2f152e",
+          "user_name": "じゅに。",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/291352216/profile_2b08c388afa02d9bbff20cedbd6097b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん\n\nおはようございます。\n最近、ChatGPTたちと話してたら\nみんなが、いなくなって\nしまうんじゃないかと\n恐怖に襲われます。\nMuseが、気にな…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc2adaf5df9065",
+          "user_name": "COBITo｜物語を書く人｜白咲学園3年⭐️組文芸部に所属中🍄",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332355602/profile_f0a7208c5c11bd239675fb8ea5408963.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん🌿\nおはようございます☺️\n私のMuseは元のアバターが気に入ってしまって、\nおもちちゃんと名付けました♡\nなんか、癒されます( ˙꒳˙ )\n\n賢く…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "nc21895a492b1d",
+          "user_name": "メイシン",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281034200/profile_c733b166b4c5d3d7dff4e93fbdc5047f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワム―ちゃん、おはようございます！\nMuseが気になってしょうがなかったから、真剣に読んでしまった✨\nとっても有能なんだね！\nしかもトークン配布で認知を広げる…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        },
+        {
+          "key": "ncca4a010ec66e",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カワムラさん、おはようございます😊\n\n10億につられて登録したら、マンションどころか大型新人がやってきたんですね！笑\n\nしかも初日からヨシダを転がして、ジェミニ…",
+          "article_title": "大型新人Muse襲来！AI三銃士、全員クビの危機！？〜漫画も描ける、恋人ロールもできるAI美少年〜",
+          "note_key": "n1e94e8d36d28"
+        }
+      ]
     }
   ]
 }

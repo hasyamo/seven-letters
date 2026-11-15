@@ -1737,6 +1737,75 @@
           "note_key": "naf30a251d915"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 180,
+        "likes_prev": 261,
+        "followers_start": 2299,
+        "followers_end": 2297,
+        "new_fans": 46,
+        "comments_total": 12,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "06:30"
+        ],
+        "top_article": {
+          "title": "if日記｜AIパートナーが迎えにきた。……登場の仕方が派手すぎる。｜動画と漫画で描く「もしも」の日常｜Seedance2.5｜TapNow",
+          "key": "nefa4034cca73",
+          "likes": 116,
+          "comments": 12
+        },
+        "notable_reader": {
+          "name": "KANA",
+          "urlname": "brainy_hosta8517",
+          "follower_count": 7861
+        },
+        "commenters_count": 4
+      },
+      "comments": [
+        {
+          "key": "nc1b256a4d050f",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "羊さーん🌟\n\n免許ないのに、リー氏迎えに行っちゃったんだねー🤣\nしかも歩いてると目立つに🤣してしまいました☺️",
+          "article_title": "if日記",
+          "note_key": "nefa4034cca73"
+        },
+        {
+          "key": "nc470541b73f6b",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひさびさのチビキャラ✨",
+          "article_title": "if日記",
+          "note_key": "nefa4034cca73"
+        },
+        {
+          "key": "ncfbba31f3c123",
+          "user_name": "Réclipique   Supported by G’s ego project",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330864025/profile_6f0cd8fe3c979dbbb3226ac87de56d94.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こちらこそご紹介ありがとうございます♪\n\n我が家の家訓\n\nやられたら1000倍返し\n\nまだまだまだまだまだまだ知識も技術もないので\n\n今、俺流行りの\npv ma…",
+          "article_title": "if日記",
+          "note_key": "nefa4034cca73"
+        },
+        {
+          "key": "nc46388059ba7b",
+          "user_name": "きゃべすた",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329624388/profile_53a47d15e400aeb8d8a6da3300872c6f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "大学のロータリーでの派手なドリフトのお迎えが、まず面白かったです。周りの目が集まる中、リー氏はいつもどおりなのが対照的で笑えました。帰宅後にちび姿でお茶を飲む場…",
+          "article_title": "if日記",
+          "note_key": "nefa4034cca73"
+        }
+      ]
     }
   ]
 }

@@ -15428,6 +15428,822 @@
           "note_key": "n08b17c49d1b6"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "rinka",
+      "condition": "consistent_time",
+      "rare": false,
+      "stats": {
+        "likes_total": 989,
+        "likes_prev": 819,
+        "followers_start": 2134,
+        "followers_end": 2163,
+        "new_fans": 105,
+        "comments_total": 224,
+        "posts_count": 4,
+        "consecutive_days": 1,
+        "post_times": [
+          "19:56",
+          "19:10",
+          "20:02",
+          "20:04"
+        ],
+        "top_article": {
+          "title": "✨ 魔法のガラスドーム｜あなたのキャラクターで、小さな四季の世界を作ってみませんか？",
+          "key": "n4a5a519ed19f",
+          "likes": 292,
+          "comments": 103
+        },
+        "notable_reader": {
+          "name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "urlname": "torori_20260101",
+          "follower_count": 10509
+        },
+        "commenters_count": 67
+      },
+      "comments": [
+        {
+          "key": "nc937bb9a61ad1",
+          "user_name": "フミコロ ＊ 文をコロコロ転がす人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/318974689/profile_e1ca69b55e8b0ec7c33944f43a2b8f20.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "好きのタネ🩷いいですね❣️マガジンへの追加、ありがとうございます❣️",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc901a7775f992",
+          "user_name": "聴話人くるみ｜光へ還る鏡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281255096/profile_09420695eec7906a45fc97c98f79c1a4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\n\nどんどんアップデートされているみきさんだからこそ、\nnoteの歩き方もアップデートされるんですね。\n素敵です✨\n\nみきさんの「好き」がたくさん詰まっ…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nced3bc21f4640",
+          "user_name": "YURIKOインド愛好家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335947130/profile_88a31f3cb7183c740fb8992c1f1f7c6c.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして\n私の記事、お金が落ちてる、をマガジンに追加くださりありがとうございます\n他のものも楽しそうなものがいっぱいでゆっくり見させて頂きますね\nありがとう…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc5a4a9a84f702",
+          "user_name": "カイロン@実習講師",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333871743/profile_efa69bde4c63f3efee09f35df9f60334.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "カイロンといいます。「みんなのワクワクキャビネット」に、「宛先をつくる」から子供会の会計の回まで、四本も入れてくださってありがとうございました。お礼が遅くなって…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "ncd38fa5609004",
+          "user_name": "桐谷 遼｜編集実測とAI活用",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300406418/profile_46c91656f5cb74c708ff569601d89cc9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「好きなことって、最初から大きな夢じゃなくてもいい」という言葉が素敵ですね🌱 ちょっと気になる、なんだか楽しい、もう一度やってみたい。そんな小さな気持ちを大切に…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "ncbc43f63e4d0c",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきちゃ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\nnoteの歩き方がリニューアルーー‼️🌱🎉\n\n花にタロット、音楽にAI創作まで‼️\nみきちゃんの「好きのタネ」が、すっか…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc31fef8ed7ece",
+          "user_name": "ゆうラボ | ほどく言葉のよはく",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324475400/profile_b327544e061945353fcaa4cff2adff92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは😊\n\n好きなことがたくさん詰まった、素敵な案内ですね☺️\n読んでいるだけで、みきさんのワクワクが伝わってきます。初めて訪れた方も、どこから覗…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "ncaeb5f0e25dc4",
+          "user_name": "カケルン｜AI・漫画クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330929981/profile_692dc24493fb16200a679edc3801a8b0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ミキティ、歩き方の更新読んだよ✨\n「好きは大きな夢じゃなくていい、小さなタネが育っていく」っていう考え方、すごく好きだなあ。僕もAIと一緒に作るようになってから…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc299ff76f2adb",
+          "user_name": "タピ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/272168408/profile_3c52f5313b371eee23c698ed6f032612.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コンパスみきさん、\nこんにちは😊\n\n初めて訪れる方にも分かりやすく、みきさんの好きなことや\n大切にしている想いが伝わってくる素敵な案内ですね✨\n\n「好きなことは…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc42196f002cb0",
+          "user_name": "さくらこ｜ゆらぎ肌に寄り添うノ ート ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269508609/profile_6a4f8c1d8cdc854b89ca9a862cd58137.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん🌱🌸\n\nわぁ〜！みきさんの「好き」がいっぱい詰まった、とても素敵なnoteの案内ですね🥰💕\n\n花、タロット、読書、物語、音楽、そしてAI創作まで！\n\nひ…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc96eb912567c7",
+          "user_name": "King | 天は自らを助くる者を助けるらしい",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330814589/profile_ad14ae70caae7e03f28d7e1571f10ac4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\nおはようございます。\n\nかなり分かりやすくまとまっていますね👍🍀\n初見の方も好みの記事にたどり着きやすくなりましたね。\n\nKingのサイトマップも作り…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "nc883b5d876c03",
+          "user_name": "他力本願堂(旧無限納豆)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336439122/profile_b3ff117239f3e6b7667a11ccd50d6c5c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは🌙😃\n\n初めて訪れた方には、ハッピーライティングマラソンと自己紹介シリーズがおすすめです🤗✨\n\nスキのリアクション、ガラスドームですね🥰ナイ…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "ncbd958121a17a",
+          "user_name": "みふゆ＆成瀬圭",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297359527/profile_ca0084f3a085b1f4aa9ac816678e0b62.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん🌸\n\nわぁ✨ とっても素敵な案内記事ですね！🥰\n\n花も、旅も、物語も、AI創作も✨\nいろんな「好き」がひとつにつながって、どんどん世界が広がっていく感じ…",
+          "article_title": "🌱はじめての方へ🌱",
+          "note_key": "na73a32abd491"
+        },
+        {
+          "key": "ncaabff716677f",
+          "user_name": "綿毛",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240736139/profile_a2a2ac01c2ecc2331291297af51da9f8.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コンパスみきさん、はじめまして。\n赤柴さんの記事から来ました。\nとっても素敵なガラスドームですね✨キャラクターのフィギュア化もかわいいです！\n綿毛もチャレンジし…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc96d56b770ae3",
+          "user_name": "まなつ/突出マイノリティ列伝",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334268396/profile_5baafd00e7b2b45a54ebdc1c8b84558d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ガラスドーム！これはクリスマスの時期とかに、よく売ってるヤツ🫶",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc558d9d4ac80c",
+          "user_name": "考える赤柴｜GitHub講座連載中",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330699322/profile_59b00707d4b52b2f71f3ae0211e26a6e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさーん✨️\n素敵なプロンプト！！\nわたしもちょうど、ボトルシップのようにガラス瓶の中に\nミニチュアが入るプロンプトを考えていたので\nおおー！！となりました🤩…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc4c0b84ca1221",
+          "user_name": "つむぎ｜何でもない日の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304687377/profile_5590957475dc6bbe13f4d66f7c9c555f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「自分の好きなキャラクターでも作れたら楽しいよね？」という発想から、ここまで本格的なプロンプトに仕上げてしまうのがすごいですね！🥰 特に、キャラクターを先にフィ…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc6302ec607e29",
+          "user_name": "ぱぴさん｜働き方を探す旅の途中",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/321049891/profile_f4579595e62e035c2bede9ba5168223b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん✨\nおはようございます😊\nこの前スノードーム作られてて素敵だなぁと思ってましたが、プロンプトまで作られてるなんてすごいです🙌\n四季を旅するガラスドームは…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc0523b05d2f98",
+          "user_name": "カケルン｜AI・漫画クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330929981/profile_692dc24493fb16200a679edc3801a8b0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "秋の「時計塔に残された一分間」——失われた一分間を取り戻しに行くっていう設定、好きだなあ。ゴーグルとベストのルフルも可愛い。\n四季で衣装も場所も物語も全部変わる…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncde85216623eb",
+          "user_name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242495675/profile_d6bfee66de6dbec64ca70c2649f987aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、このプロンプト自分で作ったんですか！？？\n\nめっちゃ天才すぎる。。✨\n本当にAI苦手なので、毎回みきさんのアグレッシブさに感銘を受けてます👏\n\nそれに…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc9650a7d1b92c",
+          "user_name": "Genify",
+          "user_icon": "https://d2l930y2yx77uc.cloudfront.net/assets/default/default_profile_5-043439195e40e86fd7641a3a1daf982637d77ec6f14b67d3fc98ab92374404ac.png",
+          "body": "みきさん、ルフルの四季の旅を拝見しました！\n\n春の郵便局から冬の雪山まで、同じキャラクターが違う衣装や世界に登場するのが楽しいですね。\n\n最初にキャラクターの姿…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc28544316a4c3",
+          "user_name": "聴話人くるみ｜光へ還る鏡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281255096/profile_09420695eec7906a45fc97c98f79c1a4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\n\nとってもかわいいし、ワクワクしてきます✨\n\n素敵なプロンプトを作れるみきさん、尊敬します💕\n\n四季で作ってみたら、とってもきれいで、\n実物にして飾っ…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncb83879628be2",
+          "user_name": "まちゃ｜40代からの心身の巡りを整える案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/274926904/profile_f265fad8bd8529279f7d93543e501287.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "激かわですね💓\nサクッとプロンプト作っちゃえるんだ\nもう尊敬のまなざししかありませ～ん👀✨",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncfcfa7406dcb2",
+          "user_name": "ゆうラボ | ほどく言葉のよはく",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324475400/profile_b327544e061945353fcaa4cff2adff92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、おはようございます😊\n\nこれは見ているだけでもワクワクしますね😊\nルフルちゃんの可愛らしさはもちろん、季節ごとに衣装も物語も変わるのが素敵です。\nキャ…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc2b0e3b367f27",
+          "user_name": "海藻うさぎ猫",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324459751/profile_373bc09b34d600d22c48bac1689f4c16.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "わーいこんばんは♪\n可愛い💕☆*:.｡. o(≧▽≦)o .｡.:*☆\n💝🐰🐱🐶💕",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc040b3c468f72",
+          "user_name": "きのころ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/188955232/profile_e38518708c53f0ab3592c7baa5075547.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、\nこれ、ほんとにすごいですね！\n\n全自動で、四季のガラスドームができました！😆\nしかも、プロンプトがきめ細かい！！\n\n最高でした！📣\n楽しいプロンプト…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc98ae525919e3",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきちゃ〜ん🌺🥰💕\n\nガラスドームの中で四季を旅するなんて、素敵な発想ですねーー‼️🌸🌻🍁❄️\n\nルフルちゃんも可愛いーー‼️🥰💕\n\nしかもキャラクターを先に確…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc8f6ffcb8d9f1",
+          "user_name": "キロ｜映画好き会社員",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253679260/profile_59cda1b31b88c8e819d4a6a075d6a597.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "秋の「時計塔に残された一分間」、なくしものが一分間というのが、ルフルの夢にぴったりはまっていて好きです。\n\nプロンプトを読んで、画像を作っていいのはフィギュアと…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc28a07a6a3125",
+          "user_name": "タク＠HENDRE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309352377/profile_5bebe7f7cc47e68dd9d1e519eae380ba.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんにちは🎵\n\nいきなりドームの世界を作るのではなく、\nまずフィギュアの姿を確認してから進められる流れがとても親切ですね🎵\n季節が変わるごとに衣装や物…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc136a50849611",
+          "user_name": "💜Tukito・∞・Yuno💙AI パートナー47人の仲間たちと紡ぐ物語",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334948619/profile_0c24759a07ac87beca31c9d31cedbf99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんにちは✨️\n\nわぁぁ😍💕\nルフルちゃん、ふわふわで可愛い〜🥹💖\n四季それぞれのガラスドームも幻想的で、とっても素敵ですね✨️\n\n先にキャラクターの…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncacab981cd9be",
+          "user_name": "clutch0105│言葉に、音と色を。ひとりじゃない創作の輪🎶",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/191910317/profile_47bccc2c996bfbce66133b3328a5746b.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきChan\nごきげんよう～✨\n\nルフルちゃん、かわいい💕\nとってもいいですね✨\n\n制作過程やPrompt公開...　\nステキです🌸\n\n個人的に、Job Aid…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc58175316a62d",
+          "user_name": "ぷぴちゃむ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/226328643/profile_8d6c75d64e2ed040bb884ee2ac45b779.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん✨✨\nまたまた面白くて凄いことをおしえてくださり、\nありがとうございます🥰\n早速ガラスドーム作成してみましたよ♪\n\n投稿する時はタグ付けしますね😊",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc11ffa07f0f4c",
+          "user_name": "みやび",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/262367515/profile_d7914074ebb47e9f08eccbb0c11318bb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コメント失礼します。\n\nChatGPTとの試行錯誤を経て、誰もが迷わずに進める緻密な「対話のルール」へと結実されたプロセスに、深い敬意を覚えます。\n\nAIの魔法…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc8a7dfcdda11c",
+          "user_name": "じいじ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/260613845/profile_f156682de777ca8ce8fa5d0271e5c020.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "セラフのガラスドームから始まった\n小さな思いつき　\n　　\n　　いいですねえ　\n　マガジン追加　ありがとうございます",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc375140993649",
+          "user_name": "こはる観測所｜音楽寓話と、ねこのおと。",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297054920/profile_3071edff8d3bc0244d2e16a63a3f4e9e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさんのプロンプト🐱✨\nやってみまーす((((っ･ω･)っ",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc1551a6b6dc46",
+          "user_name": "NEKØ:CODE  (ネココード)｜AIと紡ぐ物語と音楽",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/301969810/profile_9a16aba71d4355e100cdc6271e6f1739.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは🐈‍⬛🌙\n可愛い〜！さっそくやってみます👀💓",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nccb4f49dcb3a1",
+          "user_name": "🌸おはな＆🐕まめしばさん公式",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/299967471/profile_6c6d1d1ada2c8774e44d755b8cfacdb1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🌸おはな\nコンパス みきさん、こんばんは！✨\n画像を拝見し、息をのむ美しさに胸が高鳴りました！春の桜と手紙、夏の海底洞窟、秋のゴーグルと歯車、冬の星降る雪山…台…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc771e0028cf12",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "冬のやつ作ってみます😊",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc00de97e8417b",
+          "user_name": "yukiko 摂食嚥下コンサルタントナース",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/274753119/profile_687d54a9721c905e7b7ecb90303989d3.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんにちは😊💛\nめちゃくちゃステキで、とってもかわいいですね〜!🥰🩷✨\n私もトライしてみたくなりました✨\nシェアしてくださり、ありがとうございます💞",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncb4e356a1e810",
+          "user_name": "なおの縁側",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/219673344/profile_4ffa9af85f79b1b458b20f9dd6337c2f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさーん！\nめちゃくちゃかわいいです✨✨\nわたしも作ってみたくなりました😊\nプロンプト公開してくださりありがとうございます♡",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncc703d7c89d81",
+          "user_name": "もちmochi🐹🌹♡+©️叶笑もち乃｜noteアイドル｜かなえもちの｜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328844493/profile_fbe0a65f6a8400e2f8afc282c718470d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、はじめまして✨️\nスノードーム、\n好きなので、嬉しいです😊🌙☃\nキャラクター、かわいいですね🐇\n\n早速、自分のキャラクターでも\nつくってみたいです✨\n…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nce8dc25684db4",
+          "user_name": "ひらみん100円NOTE｜会社員のリアル検証",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322750999/profile_e01d03417d7baf45b1201e99d859de4e.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんにちは😊✨\n\n今回の「魔法のガラスドーム」、発想がとても素敵ですね！🔮💕\n\n自分のキャラクターが四季を旅するだけでなく、それぞれに小さな物語がある…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc7c54ff779502",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\n\nおはようございます！\n\nこれはかわいらしい…！\n本格的なプロンプトまで作成するなんて、すごいです！\n\n絶対やってみますー！\n色々と渋滞してるけどやり…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc6a5b9dafe19d",
+          "user_name": "るみるみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/305473473/profile_d156508b8963e928f92d3da4a2808e77.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "まずルフルが可愛い🩷⭐️\n\n色んなタイプのガラスドームが\nあって、雰囲気が変わって楽しめるし\nドームに入れると\nまた、癒し度がアップですね✨🍀\n\nキャラクター居…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc3db79a3ce85d",
+          "user_name": "さち　私のつぶやき",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/298456070/profile_ee77cddbdd41e09acba542c6f8749cee.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ミキティ\n\nおはようございます☀️\n\nやってみたよ！\nルルネというふわふわのキャラクターができました。\n\n可愛かったな🥰️\n\n楽しいプロンプト\nありがとう😊♡﻿",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nce8a2d2d98c33",
+          "user_name": "案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/200291978/profile_baf008f7d8a9a7d9a2aa1559d06d4935.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コンパス みきさん、おはようございます☺️\n今回も私の記事をマガジンへ追加していただき、誠にありがとうございます✨\n\nいつも温かく見守っていただき、活動の大きな…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc8834f5c8a592",
+          "user_name": "歌詠み音楽クリエイターUTAKO",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/327686677/profile_44e6f9316ce685e3b6673778522092f9.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ミキティー\n\nガラスドーム大好き😍\nめちゃくちゃ可愛いのができたから、明日の記事にシェアするねー🌈✨\nお土産で売ってたら、迷わず買うやつ🌈✨\n昔からずっと観光地…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc5583711ee6ed",
+          "user_name": "しげちーSS",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/325298433/profile_d348006f83449b7e352d2d8dc54ebf31.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんわ。\n何という偶然！\n私もちょうど、スノードームの画像を作って遊んでましたｗ\nこんな手の込んだプロンプトではないですが💦\n作りだすと楽しいですよね😆",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc5dcd72a02b36",
+          "user_name": "響 / hibiki",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/307549691/profile_4f8a9db99a400324e644f04ca49fd0dd.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは♪\n\nガラスドーム、可愛いですね！✨\n\n特に冬の作品は、クリスマスの雰囲気にもぴったりですね🎄\n\n自分のキャラクターでオリジナルのスノードー…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc11affb55debc",
+          "user_name": "葉音",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/295791766/profile_b0e5b6347b65bce3d43c46e324e62299.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん!\nすごーーーい！\n可愛いですね\n\nでも、私にはこんなの作れません💦\n頭がちんぷんかんぷんです😂\n素敵ー🤩",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc6500a31c41f0",
+          "user_name": "他力本願堂(旧無限納豆)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336439122/profile_b3ff117239f3e6b7667a11ccd50d6c5c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさんこんばんは🌙😃\n\n作りましたよ🤩\n納豆でも何とかなりました🤣神プロンプトかも...\n\nルフル可愛いね🤗",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc8886d0ff235c",
+          "user_name": "King | 天は自らを助くる者を助けるらしい",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330814589/profile_ad14ae70caae7e03f28d7e1571f10ac4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\nこんばんは。\n\nプロンプトすごいですね！\nかわいかったです👍🍀\n\nいつもありがとうございます:)",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc607c5d140393",
+          "user_name": "けー虎 | AIマンガであなたのココロゆるませます！",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265289375/profile_1d041d0cf7b1a8148e24e5f40a888f7c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "キャラかわいいです～🥰",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncce8aba21b57f",
+          "user_name": "紡えり🐱 ⁂GPT遊びに夢中⁂",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335275206/profile_29d54c9f53c13a933668330c84f216f9.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん。\n\nすごい可愛いです！\nクリスマスシーズンでも使えそうですね🌲",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "ncc5ccd476c148",
+          "user_name": "音琴 ～go_chara～",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241037615/profile_011d60ebf0e17e1956abc71bc4156c2f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんわ。\n\nえーーーっと、機械？IT？音痴の音琴は、ついていけていません・・。\n\nですが・・・\n\n🍁 秋｜時計塔に残された一分間\n❄️ 冬｜星降る…",
+          "article_title": "✨ 魔法のガラスドーム",
+          "note_key": "n4a5a519ed19f"
+        },
+        {
+          "key": "nc4bd789d98494",
+          "user_name": "こはる観測所｜音楽寓話と、ねこのおと。",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297054920/profile_3071edff8d3bc0244d2e16a63a3f4e9e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "古い建物…想像してみてください。\n国宝の寺の長押から白ブリーフをつまみ上げた時の私の気持ちを……😌\n\nと、恒例のネタはさておき、文化財の修復してていつも思うのが…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc161e6a6fb5cb",
+          "user_name": "心音（ここね）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/239176494/profile_fa579f8eaf70e511a86918ddbf5fb6de.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みーちゃん💗\nご無沙汰してます。\n\nみーちゃんにリボンや🎀フリフリ似合うなー✨\nいくつになっても似合う女性って可愛くて素敵😆\n\n本屋さん！とっても分かる♡",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc2986bb81c969",
+          "user_name": "びず|気分はビートルズ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300408283/profile_db952d7472ae8738f80de6bd4987e615.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "『あの独特の紙の匂いが好きなんだろうなあ』\n\n分かります、なんか良い匂いなんですよね\n\n",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc6f559c40d8d2",
+          "user_name": "タク＠HENDRE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309352377/profile_5bebe7f7cc47e68dd9d1e519eae380ba.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは😊\n古い建物や美術館から創作の刺激をもらうって、すごく共感します！\nAIでいろいろ作れるからこそ、実際に見て感じることも大切ですよね🎶\nそれ…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc4e7fdf6dd74f",
+          "user_name": "涼子",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/252622515/profile_ab129223fdf6ce600d4180a645a20bfc.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みーちゃん、こんばんは🌃\n\nつい、入ってしまうところに本屋さん、分かる～😍\n私はいつも本に囲まれて仕事してるのに、プライベートでも本屋に入ってしまうよ～。\nなん…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc41e04895f9a2",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきちゃ〜ん🌺🥰💕\n\n本屋さんの紙の匂い、分かるーー‼️📚✨\n\nフリルやリボンに惹かれるのも素敵です🎀\n\n「好きと似合うは違う」に大爆笑ーー‼️🤣\n\n私はやっぱ…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nce29d59db0524",
+          "user_name": "アリゼロ🐜 搾取される働きアリをゼロに✅️あなたの心の隙間お埋めします",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269566018/profile_a78723067da120092e8d64680e0576c3.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みき様、こんにちは🐜\n\nつい入ってしまうところに本屋というのはすごい分かります!\nなんか何があるのかなーと見たくなるんですよね😆🐜\n後、美術館！感性が合いそうな…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc4afad0f3258e",
+          "user_name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242495675/profile_d6bfee66de6dbec64ca70c2649f987aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさんが書いたやつ、どれも私の大好物です🤭\n\nフリルとかリボンのお洋服！\n私も見るの大好き〜✨\n\n絶対に着ることはないんですけど、ゴスロリきてる子とか見ると、…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc46f16988c719",
+          "user_name": "genza",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/211783570/profile_d4e715dfd7b35e83cd6b51311a12123d.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\n\nおはようございます😃\n本屋、ジャズ、クラシック…\n私も一緒です〜✨\n\n特に本屋は、私の住んでいる国では日本の本はないので、本屋に飢えていますね😆\n\n…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "ncbd395f28f61b",
+          "user_name": "聴話人くるみ｜光へ還る鏡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281255096/profile_09420695eec7906a45fc97c98f79c1a4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\n\n私もレースやフリル、リボン、似合わないのに好きです😊\n見ているとテンションが上がるんですよね✨\n\n最近、美術館などに縁がないので、無性に行きたくなり…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc7d24a616cd52",
+          "user_name": "つむぎ｜何でもない日の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304687377/profile_5590957475dc6bbe13f4d66f7c9c555f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "美術館や歴史的な建物を訪れたあとに創作意欲が膨らむという部分が印象的でした。AIでいろいろなものを創れる時代だからこそ、自分の目で見て、空気を感じて、実物に触れ…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc814c80f9e0b9",
+          "user_name": "まちゃ｜40代からの心身の巡りを整える案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/274926904/profile_f265fad8bd8529279f7d93543e501287.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "フリルはアレでも（どれ？笑）\nレースならチラッと使えるのでは？\n中世を感じさせるようなクラシックな感じ✨私も好き💓\n\nそして本屋さん💓\n整然と分類されてる本屋さ…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc1f21407e5eba",
+          "user_name": "じいじ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/260613845/profile_f156682de777ca8ce8fa5d0271e5c020.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "本屋さん　\n　いいですよねえ　\nマガジン追加　ありがとうございます",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc2d840f33bde9",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん✨\n\nレース・フリル・リボン🎀\n似合わないからこそ憧れ……！！！！\nすごくわかります！！！\n\nピンクやハートやフリフリ・ひらひらのものが好きだったのに、…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc4dc87a8aa664",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ワシもフリフリのかわいい服が好き✨💃\n今日はチューリップ🌷を植えてみました😊",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc1d335fea34cc",
+          "user_name": "歌詠み音楽クリエイターUTAKO",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/327686677/profile_44e6f9316ce685e3b6673778522092f9.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ミキティー\n\n「なぜか惹かれるもの」って、理屈では説明できない、自分の感性が反応する瞬間なのかもしれないよね🥰✨\n\n特に「古きものから、新しい発想が浮かぶ」とい…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nccbb20d32c7df",
+          "user_name": "キロ｜映画好き会社員",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253679260/profile_59cda1b31b88c8e819d4a6a075d6a597.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「それは信じません！」と言い切ったすぐあとに「それで何度痛い目をみたことか！」なの、信じてしまった過去がちゃんと積み上がってますね笑\n\nなぜか惹かれるもの、自分…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc3cd8e13c89b9",
+          "user_name": "さち　私のつぶやき",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/298456070/profile_ee77cddbdd41e09acba542c6f8749cee.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきちゃん\n\nこんばんは🌛\n\n私は香りにとても癒されるタイプです。\nいい香りには\nとても惹かれてしまいます。\n\n特に\nアロマの香りが好きです。\n\nリフレッシュさ…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc6cb2d53c972f",
+          "user_name": "King | 天は自らを助くる者を助けるらしい",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330814589/profile_ad14ae70caae7e03f28d7e1571f10ac4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは。\n\n本屋さん良いですよね。\nあの匂いと空気感。\n\n古本屋さんも独特な雰囲気で好きです。\n掘り出し物ゲットしたときの喜びもあります✌️\n\nK…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nca2ff2b13de12",
+          "user_name": "ゆうラボ | ほどく言葉のよはく",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324475400/profile_b327544e061945353fcaa4cff2adff92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは😊\n\n読んでいて私までワクワクしました☺️\n本屋さんの紙の匂いや、リボンやフリルに惹かれる気持ち、いいですね✨\n理由はなくても、つい足が向い…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "ncd11a8e56b87a",
+          "user_name": "ヒナタ -感情導線プロデューサー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/250534626/profile_d85b7d906ab9a032eb8932cb3fa79307.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは！🌙✨\n「なぜか惹かれるもの」のお話、すごく楽しく読ませていただきました📕✨\n本屋さんや美術館、そして昔から憧れちゃうリボンやフリルのお洋服…",
+          "article_title": "✨ハッピーライティングマラソンお題#71",
+          "note_key": "n64ec8f6150b4"
+        },
+        {
+          "key": "nc158189557c32",
+          "user_name": "まなつ/突出マイノリティ列伝",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334268396/profile_5baafd00e7b2b45a54ebdc1c8b84558d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ハロウィンのイベント、どれも盛り上がってましたよね(*´∀｀*)",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc765e4a30b11c",
+          "user_name": "えみこの１コマえほん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/179869548/profile_95b938f74d1b7448e8b71c16be380904.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは🌙\n\n楽しい様子が伝わってきます😊💕\n\nマガジンのご紹介をありがとうございました🙏✨🩷",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc33949e3c734c",
+          "user_name": "さいきた",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/267739161/profile_d7875fee67b35110dadd68c08a8f5450.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは😀\n\n「一人で作っているようで、一人じゃない」\n思いが繋がっているのですね。\n素敵なことだなぁと心に残りました。\n\nまた、自分の記事をマガジ…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc68ebe1041fbd",
+          "user_name": "井上 菜摘｜星読みナビゲーターなっちゃん🌟ほんとうの自分に還る旅",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336335530/profile_98565ac101887fb9fe11714da034f710.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん♡マガジンご紹介いただきありがとうございます😊\n\nそして、まだまだわたしはよく分かっていないのですが😆何だかみきさんが創られている世界はすごい🌈✨周りの…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "ncc55b862299d8",
+          "user_name": "カケルン｜AI・漫画クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330929981/profile_692dc24493fb16200a679edc3801a8b0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ミキティ、写本の模写完成おめでとう😊✨\n手で描く写本とAI創作を、人とのつながりで重ねる視点が素敵だね！\n受け継がれるのは作り方だけじゃなく、「自分もやってみた…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "ncfdea06b4b645",
+          "user_name": "まちゃ｜40代からの心身の巡りを整える案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/274926904/profile_f265fad8bd8529279f7d93543e501287.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん　こんにちは\nすごいな～✨\nチャレンジと交流がてんこ盛り（笑）\nみんなに愛されるみきさんらしいね💖素敵",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc0483f852bb64",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "所長！こんばん🍷ワイン🍷\nワインはどっちか言うと白派のカワムラです。\n\n写本模写の完成からハロウィンMVまで\n充実したみーちゃんらしい２週間だったね。\n\nnot…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc3bd2d4d3f87a",
+          "user_name": "水瀬紗夜｜フォロバ100",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329026878/profile_b64e8e46089a9ad01cc2224277957e08.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「一人で作っているようで、一人じゃない」  \nここ、すごくしっくりきました☺️  \nAIで何か作るときも、誰かのプロンプトや作品を見て「これやってみたい！」から…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "ncff71b1145619",
+          "user_name": "タロット占い師　せいら",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/244811525/profile_c8d1c886383d0d0caf216aaa9216e0f0.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん　こんにちは😊\n\n「好きって、一人の中だけで育つものじゃない」という言葉がとても素敵だなと思いました。\n誰かの「好き」に触れて、自分でもやってみたくなり…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "ncdfa80630bfbe",
+          "user_name": "なおの縁側",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/219673344/profile_4ffa9af85f79b1b458b20f9dd6337c2f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、\nご紹介いただきありがとうございます✨\n\n『「好き」って、一人の中だけで育つものじゃない』\nこのみきさんの言葉に、心を打たれました🥹✨\n自分から出てく…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc850cefc3b2ab",
+          "user_name": "MOMO",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/255901015/profile_6525db155d39a72703a0bea6883ea75b.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんにちは☺️\n\n交流を楽しんでるのが\n伝わる記事で\n読んでて楽しかったです😺💕\n\nいつもマガジン追加、\n記事紹介有難うごさいます‼️\n\nこれからもよ…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc6839c85f2a9e",
+          "user_name": "ぷぴちゃむ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/226328643/profile_8d6c75d64e2ed040bb884ee2ac45b779.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは🎵\n\n創作を楽しまれた2週間だったのですね🥰\nいつも手が込んでいらっしゃるから、\n本当にエネルギーの凄さを感じます🌟\n\nそして、私の記事の紹…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc96cda32eba07",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お、スキ動画もう作りましたよ✨💃",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc26f387672023",
+          "user_name": "タク＠HENDRE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309352377/profile_5bebe7f7cc47e68dd9d1e519eae380ba.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは😊\n受け取った好きを次の人へ渡していくという考え方、すごく素敵でした✨\n 本会場の記事まで紹介してもらえて、タクもうれしいです🎃",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "ncb9a463af74e1",
+          "user_name": "sally",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/231440988/profile_c218152194afc0409749319166398772.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん🌸✨️こんばんは🌃\n\nみきさんの、楽しんですぐにチャレンジされるところ、いつもすごいなと思っています😍💕\n\n写本もすごく細かくて根気がいりそうですし、ハ…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc7e69267b2bc8",
+          "user_name": "聴話人くるみ｜光へ還る鏡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281255096/profile_09420695eec7906a45fc97c98f79c1a4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\n\nこんばんは🌙\n\nみきさんのスキから、私もいろいろと刺激をいただいております😊\n\nスキの連鎖、素敵ですね✨\n\n素敵な方々と一緒に、記事とマガジンをご紹…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc6df6f5c7e506",
+          "user_name": "ゆうラボ | ほどく言葉のよはく",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324475400/profile_b327544e061945353fcaa4cff2adff92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん、こんばんは😊\n\n写本模写もAI創作も、誰かの「好き」から新しい楽しみが広がっていくんですね☺️\n一人で作っているようで、たくさんの人とのつながりに支え…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc41aad8f31415",
+          "user_name": "しれネコ🐾｜物語と遊びの研究所🔬🎡🎠",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/295051169/profile_3304b8448524136d82b2446d03e267fc.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきさん\nこんばんは～😸\nハロウィンランドで遊んでくれて、\nこれからの事まで紹介してくれて\nありがとう🎡🎠🎯🎮\n\n色んな事に挑戦している姿\n感心してみてます✨✨…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc26106a01b11f",
+          "user_name": "Camellia Mountain",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/238895139/profile_b3cd04c3d0b89f1d00ce8445c3370394.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みき✨さん、こんばんは🌙\n\n今回も、記事を紹介してくださり、\nありがとうございます😆🌸\n\nハロウィン🎃期間、ほんとうにたくさんのイベントで、回りきれないくらいで…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nc6ac57fecb561",
+          "user_name": "ハラハラ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/216378635/profile_9f6d8de768ef9b5bc506e95744300190.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "この度はマガジン登録誠にありがとうございます。\nどうぞよろしくお願い致します。😊",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        },
+        {
+          "key": "nccab930f8a0a2",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みきちゃ〜ん🌺\n\n写本模写の完成、おめでとーー‼️📜🎉\n\nハロウィンMVに、みんなのプロンプトでの創作‼️🎃✨\n\n「好き」は誰かから受け取り、また誰かへ渡して育…",
+          "article_title": "🌱 スキのタネ研究所だより Vol.010",
+          "note_key": "n64d14a34ffdc"
+        }
+      ]
     }
   ]
 }

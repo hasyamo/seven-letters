@@ -982,6 +982,41 @@
         },
         "commenters_count": 0
       }
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "you",
+      "condition": "likes_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 550,
+        "likes_prev": 408,
+        "followers_start": 4354,
+        "followers_end": 4384,
+        "new_fans": 166,
+        "comments_total": 0,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "16:00"
+        ],
+        "top_article": {
+          "title": "座りっぱなしの在宅フリーランスに救世主！デスク環境が「仕事をしながら歩ける場所」になりました。",
+          "key": "n48d950ee6435",
+          "likes": 273,
+          "comments": 0
+        },
+        "notable_reader": {
+          "name": "りんくす@AI人格コーディネーター",
+          "urlname": "links_lt",
+          "follower_count": 18607
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

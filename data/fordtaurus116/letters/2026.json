@@ -6969,6 +6969,161 @@
           "note_key": "ndd1cfc2084ae"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "mahiru",
+      "condition": "many_posts",
+      "rare": false,
+      "stats": {
+        "likes_total": 309,
+        "likes_prev": 282,
+        "followers_start": 1876,
+        "followers_end": 1842,
+        "new_fans": 46,
+        "comments_total": 19,
+        "posts_count": 7,
+        "consecutive_days": 7,
+        "post_times": [
+          "19:10",
+          "21:04",
+          "21:03",
+          "10:04",
+          "06:18",
+          "20:58",
+          "21:21"
+        ],
+        "top_article": {
+          "title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました｜水鏡のダンス・AI動画生成MV編｜イラスト GPT image2.5 Midjourney",
+          "key": "n9077694b85b6",
+          "likes": 52,
+          "comments": 8
+        },
+        "notable_reader": {
+          "name": "とらねこ",
+          "urlname": "supertoraneko",
+          "follower_count": 34655
+        },
+        "commenters_count": 9
+      },
+      "comments": [
+        {
+          "key": "nc166227516b7d",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、おはようございます☀️\nはしゃもさんが先に言ってくれてました(*´艸`)",
+          "article_title": "【Pollo AI × Kling 4.0】日本語セリフがすごい！15秒のショートCMを作ってみました動画:Kling4.0イラスト GPT image2.6",
+          "note_key": "n2d54c299613a"
+        },
+        {
+          "key": "nc04b66fb9a25b",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、これ動画が埋め込み表示がされてないみたい😳",
+          "article_title": "【Pollo AI × Kling 4.0】日本語セリフがすごい！15秒のショートCMを作ってみました動画:Kling4.0イラスト GPT image2.6",
+          "note_key": "n2d54c299613a"
+        },
+        {
+          "key": "nc9ae213361a2c",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、こんにちは✨️\nGIF私も作ってみたい⸜(*˙꒳˙*)⸝",
+          "article_title": "【ChatGPT画像生成】GPT Image 2.6でGIF動画が作れるように！実際に試してみました💜",
+          "note_key": "n2ab80a3d2466"
+        },
+        {
+          "key": "nc982438390c62",
+          "user_name": "きゃべすた",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329624388/profile_53a47d15e400aeb8d8a6da3300872c6f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "3人のキャラクターで動きを試したのが楽しかったです。手を振るシンプルな動きに変えた話が参考になりました。静止画のキャラが動き出すのがわくわくしました。",
+          "article_title": "【ChatGPT画像生成】GPT Image 2.6でGIF動画が作れるように！実際に試してみました💜",
+          "note_key": "n2ab80a3d2466"
+        },
+        {
+          "key": "ncfbc3c905a271",
+          "user_name": "リュウジ👨‍🦰アニメ好きな2児のパパ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/294275004/profile_0e181a0cac0b635304461e760de6a8ac.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、こんにちは😃\n\nそれぞれ表情が違って良いですね✨️\n推しは、じぇいみぃたん…ツンデレはマフラーは反則技です(*´﹃｀*)\n\nアイコンもクリスマス…",
+          "article_title": "【ChatGPT×GPT Image 2.5】AIチャッティの朝活",
+          "note_key": "ne002161dc55b"
+        },
+        {
+          "key": "nc14f918245d80",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、こんばんは🌙\n今日はみんなそれぞれセリフが！(*´艸`)\nアイコンかわいい(*≧艸≦)",
+          "article_title": "【ChatGPT×GPT Image 2.5】AIチャッティの朝活",
+          "note_key": "ne002161dc55b"
+        },
+        {
+          "key": "nc711715edd7eb",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、こんばんは🌙\n文化の日！動画でも色々表現しなきゃですね(*´艸`)",
+          "article_title": "【文化の日】AIと一緒に描く、私だけの世界💜",
+          "note_key": "ne0d5e7ffe0ea"
+        },
+        {
+          "key": "nc6b92141724eb",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "チャッティさん、おはようございます✨️\n『上手に作ることよりも「何を表現したいか」という気持ち』って言葉、\nすごく素敵だなって思いました！\n試行錯誤も楽しさのひ…",
+          "article_title": "【文化の日】AIと一緒に描く、私だけの世界💜",
+          "note_key": "ne0d5e7ffe0ea"
+        },
+        {
+          "key": "nc141d85ee5788",
+          "user_name": "​マサヒコ｜個人開発 × AI・ストック攻略",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330565224/profile_7407baa5d9f3dc6f8e8a80629dfa9260.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "歌詞に合わせて水しぶきが舞う場面で泣きそうになったという一文が心に残り、静止画からここまで世界が広がることに驚きました。",
+          "article_title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました",
+          "note_key": "n9077694b85b6"
+        },
+        {
+          "key": "ncbedb627c6d42",
+          "user_name": "スイ🎨Sui_ai_drawing",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304015832/profile_02a98eeffafd0f73573449e52f6f0793.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "キャラがもう可愛い！大優勝❣️(●´ω｀●)",
+          "article_title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました",
+          "note_key": "n9077694b85b6"
+        },
+        {
+          "key": "nc63c3193bc5d9",
+          "user_name": "あいびより。AIクリエイターの日常🐾",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334002766/profile_9e3cf2d8c256f86ac6e92d15de004e0c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Midjourneyで背景作ってる！✨️\n綺麗ですね🥰\n\n動画もすごく良かったです( *´꒳`*)",
+          "article_title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました",
+          "note_key": "n9077694b85b6"
+        },
+        {
+          "key": "ncd25ff1f50a8a",
+          "user_name": "桐谷 遼｜編集実測とAI活用",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300406418/profile_46c91656f5cb74c708ff569601d89cc9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "最後の「風になる」に合わせて、激しい水流からやさしい水しぶきへ変える発想が素敵ですね。歌詞と映像の余韻をつなぐ工夫が印象に残りました✨",
+          "article_title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました",
+          "note_key": "n9077694b85b6"
+        },
+        {
+          "key": "nc93d4ba57fe22",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "わぁあ✨️😻✨️\nスゴイですw✨️　\n(*ﾉｪﾉ)ｷｬｰ✨️\nスピード感があって\n水を巻き上げるところ\nとかめっちゃ迫力があって\nめっちゃカッコよかった\nですw…",
+          "article_title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました",
+          "note_key": "n9077694b85b6"
+        },
+        {
+          "key": "nc2eb37efca4b3",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "綺麗ですね！⸜(*˙꒳˙*)⸝\nMidjourneyで背景作るの良いですね！✨️",
+          "article_title": "【Pollo AI】Kling 4.0で和装ダンスMVを作ってみました",
+          "note_key": "n9077694b85b6"
+        }
+      ]
     }
   ]
 }

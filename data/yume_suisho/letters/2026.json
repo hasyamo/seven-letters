@@ -7236,6 +7236,493 @@
           "note_key": "n2e33f539e4bd"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 871,
+        "likes_prev": 1078,
+        "followers_start": 5672,
+        "followers_end": 5661,
+        "new_fans": 99,
+        "comments_total": 107,
+        "posts_count": 19,
+        "consecutive_days": 7,
+        "post_times": [
+          "21:00",
+          "20:00",
+          "12:00",
+          "09:00",
+          "21:00",
+          "12:00",
+          "09:00",
+          "21:00",
+          "06:00",
+          "21:00",
+          "21:00",
+          "06:00",
+          "21:00",
+          "06:00",
+          "21:00",
+          "09:00",
+          "21:00",
+          "19:00",
+          "06:00"
+        ],
+        "top_article": {
+          "title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚｜2026年11月6日（金）｜占い・セルフケア｜ChatGPT",
+          "key": "n35ea72bac70b",
+          "likes": 73,
+          "comments": 10
+        },
+        "notable_reader": {
+          "name": "とらねこ",
+          "urlname": "supertoraneko",
+          "follower_count": 34656
+        },
+        "commenters_count": 28
+      },
+      "comments": [
+        {
+          "key": "ncc621bf49f706",
+          "user_name": "カミオロシ！小説連動｜阿久津　音",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331474863/profile_37f0c48901cae4aa45140891ce7728ee.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "拝読しました。\n毎週水曜の夕方、同じ絵本を借りていく女の子と、カウンターの内側から見守る語り手。その繰り返しの積み重ねが、静かに効いている一篇でした。\n「ふね、…",
+          "article_title": "あの子が、はじめて別の本を借りていきました",
+          "note_key": "n8fb2fea03d5b"
+        },
+        {
+          "key": "nc716067323a49",
+          "user_name": "モジホコリ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/315808579/profile_7c1c1972146d450e56189aa15028c074.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "水晶ゆめさん、おはようございます！😊\n\nとても素敵なお話でした！✨\n\n同じ絵本を借り続けていた女の子が、少しずつ成長して、やがて別の本を選ぶ。その姿を見守ってき…",
+          "article_title": "あの子が、はじめて別の本を借りていきました",
+          "note_key": "n8fb2fea03d5b"
+        },
+        {
+          "key": "nc5179174d72c6",
+          "user_name": "庭師ふろんた｜3兄弟パパ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/313715951/profile_c21191869519ca558a8af504dc5309fc.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして！こんにちは！\nふろんたといいます！\n\n同じ絵本でも、読むたびに女の子の感じることが変わっていく様子が素敵でした📖✨\n三人の息子を育てているので、成…",
+          "article_title": "あの子が、はじめて別の本を借りていきました",
+          "note_key": "n8fb2fea03d5b"
+        },
+        {
+          "key": "nca0429159bffb",
+          "user_name": "Pajama de mama*4歳娘ママ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/302879278/profile_680f428bdf06a11c197bae98b43534d2.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん🔮\n\nゆっくりと前に進んでいく女の子と、それを遠くからもしっかり見守りつづける司書さん。\n\n温かいストーリーに、心がぽっと灯りました⛵️💓",
+          "article_title": "あの子が、はじめて別の本を借りていきました",
+          "note_key": "n8fb2fea03d5b"
+        },
+        {
+          "key": "ncab4a987eba5d",
+          "user_name": "つぶあん｜不養生なあずき",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297526381/profile_deb8a909502e6bc5385489922e6eee37.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは。\n素敵なお話を、ありがとうございます。\n\n子どもの頃には、港の気持ちなんて思いもしないものなのでしょうね。\nでも、それでいいのだなと思いました。\n\n…",
+          "article_title": "あの子が、はじめて別の本を借りていきました",
+          "note_key": "n8fb2fea03d5b"
+        },
+        {
+          "key": "nc029aab3c7a2e",
+          "user_name": "きょん(るびぃ)🌸キャラとしくみとゲームづくり",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241331053/profile_4b028e841f3a72e37a1ce8346de4a758.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはゆめ💫\n\n今週も紹介ありがとね～🤗\n私も人気より好きを優先しちゃいます🤭\n\n♆ ^( `꒳´* )^↝",
+          "article_title": "今週のメンバーさん紹介",
+          "note_key": "n185fdcefcd48"
+        },
+        {
+          "key": "ncd47a9b8f28ec",
+          "user_name": "あられ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333260452/profile_4067e1f956bf80d5fa7d0cdb749ba945.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お題を出してる方のメンバーシップになって、次のお題は?・・になっててあまりはいれなくてごめんね。今回、なかなかな記事の紹介で、しっかり紹介されてるなぁ。\n私は、…",
+          "article_title": "今週のメンバーさん紹介",
+          "note_key": "n185fdcefcd48"
+        },
+        {
+          "key": "nc50f6dd9a97f3",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "隙間さんの記事が気になり過ぎて、見てきました🤣\n紹介ありがとうございます✨",
+          "article_title": "今週のメンバーさん紹介",
+          "note_key": "n185fdcefcd48"
+        },
+        {
+          "key": "nc3cf12627ec86",
+          "user_name": "すきま@副業メモ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240087369/profile_9b91beccc2b3c114ce3a2abd83add4c5.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんは。\nご紹介ありがとうございます！\n\nここのところ、不眠不休とまでは言いませんが、とにかく次から次へとやることが湧いて出てくるので笑、のんびり…",
+          "article_title": "今週のメンバーさん紹介",
+          "note_key": "n185fdcefcd48"
+        },
+        {
+          "key": "nc2b3307099771",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはよ☀️\n人の判断、これから先も必要なのか\n代行するAIを立てたら良いのか。\n近い未来気になってます✨",
+          "article_title": "AIエージェントの使い分け、私は「毎日」と「ときどき」で分けました",
+          "note_key": "n3986b7d4b549"
+        },
+        {
+          "key": "nc5594e7bcac76",
+          "user_name": "灯の旅人｜創作と人の心を観測する人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331897520/profile_de11b2b5377809f4b90259e29400e75d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ほへえ、勉強になるなあ。\nありがとうございます♪",
+          "article_title": "AIエージェントの使い分け、私は「毎日」と「ときどき」で分けました",
+          "note_key": "n3986b7d4b549"
+        },
+        {
+          "key": "nc7c2aae774fba",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「自分の世界を、少しだけ広げる」日。\n> 日曜日。週の終わりですね。\n> 夏の守護精霊は、光をたっぷり受けて\n >…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n79e3fedf3bb8"
+        },
+        {
+          "key": "nc378f00181adf",
+          "user_name": "coha👾｜AI×心×創作",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296291341/profile_0a4c6d40ac3f40255c12614f0fb1b9aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "実は3日くらい前に、私もGIFを初めて作ってみたんです。\nツールはメンシプの有料記事で知ったので書けないのですが、動画に腰が上がらなかった私もGIFなら...💡…",
+          "article_title": "Claude CodeとRemotionで、記事の最後のCTAが動くようになりました",
+          "note_key": "n970d6a187ced"
+        },
+        {
+          "key": "nc438152cf6d13",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんにちは✨️\nネオンの狐が、耳を外に開いてあごを尖らせて、やっと狐になったんですね🤭\n猫から狐に少しずつ寄せていく感じが目に浮かびました☺️\n\nゆめ…",
+          "article_title": "Claude CodeとRemotionで、記事の最後のCTAが動くようになりました",
+          "note_key": "n970d6a187ced"
+        },
+        {
+          "key": "ncc1baec0fe925",
+          "user_name": "もちmochi🐹🌹♡+©️叶笑もち乃｜noteアイドル｜かなえもちの｜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328844493/profile_fbe0a65f6a8400e2f8afc282c718470d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめちゃん、ぐっでぃ☆★\nかわいいイラストが、\nこんな感じで動かせるんだね✨️\n\n動画は、あまりつくったことが\nないので、とてもお勉強に\nなります😀✏️✨️\n\n…",
+          "article_title": "Claude CodeとRemotionで、記事の最後のCTAが動くようになりました",
+          "note_key": "n970d6a187ced"
+        },
+        {
+          "key": "ncbdc7122f2b65",
+          "user_name": "星ねこ｜ありのまま、そのまま。初心者さんに安心してもらえるひと。",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322355514/profile_e93e3d8a9cc46a0c74f1d51982cefd4f.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、今回もわかりやすく丁寧な解説をありがとうございます！🥰✨\n\nクッキーを「これ炭？」って言って、「香ばしくした」ところに笑ってしまいました🤣🍪\n\nうまく…",
+          "article_title": "お話を貼るだけで、ほのぼのもバトルも漫画になりました",
+          "note_key": "n1a8d39a32a96"
+        },
+        {
+          "key": "nc6612d970b6db",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんにちは〜⸜(*˙꒳˙*)⸝\nマンガツールで色々試してくれてありがとうございます(​ *´꒳`*​)\nリファレンスとキャラの名前とプロンプトと登場キ…",
+          "article_title": "お話を貼るだけで、ほのぼのもバトルも漫画になりました",
+          "note_key": "n1a8d39a32a96"
+        },
+        {
+          "key": "nce6f81dc428ae",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「しなやかに、季節に合わせる」日。\n> 土曜日。今日は立冬です。 \n> 暦の上では、今日から冬がはじまります。\n>…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "nb601aa453d09"
+        },
+        {
+          "key": "nc995a8dd1f840",
+          "user_name": "coha👾｜AI×心×創作",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296291341/profile_0a4c6d40ac3f40255c12614f0fb1b9aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "喫茶店のおじいさんが、子どもの頃見ていた絵本｢ピノキオ｣のゼペットじいさんに似ていて、掴まれました 笑\n\nイラストの古いディズニーのような、ジブリのような、温か…",
+          "article_title": "Pollo Cinemaはアニメにも使える？ 旅立ちの朝と、魔法の喫茶店を作ってみた【PR】",
+          "note_key": "nba279fbc165f"
+        },
+        {
+          "key": "nc87af94ce7aec",
+          "user_name": "タク＠HENDRE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309352377/profile_5bebe7f7cc47e68dd9d1e519eae380ba.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんは😊\n紅茶の湯気から星が広がる喫茶店、あの発想がいいですね🎶\n旅立ちのラストを作り直したところも共感しました！\n動画って、ほんの数秒の違いで余…",
+          "article_title": "Pollo Cinemaはアニメにも使える？ 旅立ちの朝と、魔法の喫茶店を作ってみた【PR】",
+          "note_key": "nba279fbc165f"
+        },
+        {
+          "key": "nc00503994d361",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんは🌙\n私も今作ってるんですけどcinema凄いですよね(*≧艸≦)\nクオリティが高い！⸜(*˙꒳˙*)⸝",
+          "article_title": "Pollo Cinemaはアニメにも使える？ 旅立ちの朝と、魔法の喫茶店を作ってみた【PR】",
+          "note_key": "nba279fbc165f"
+        },
+        {
+          "key": "ncf5d9694535a1",
+          "user_name": "yoshie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300669621/profile_bf5131016a84c8d4ec941518fe7821ca.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん\n記事の紹介、ありがとうございます。\n\n記事内でご紹介くださっていたイラストのプロンプトを見ながら\n私も同じように作ってみました☺️\n\n「自分にもできた…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n35ea72bac70b"
+        },
+        {
+          "key": "nc87e2e4ba7def",
+          "user_name": "八巻さき｜ネットで始める個人ビジネス実践note",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309739916/profile_8c09b61277a6692ddf964f6004c2c6ea.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん✨\nカードもイラストもすごくかわいいですね！！🥰\nそしてご紹介ありがとうございます♪♪いつも感謝です🙌💓",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n35ea72bac70b"
+        },
+        {
+          "key": "nc9e1110629ad3",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、またまたおはよう✨\n「自分の隠れ家に、帰る」で小学生の時に通学途中に秘密基地を作ってたのを思い出しました🤭\n途中で拾ったどんぐりを秘密基地に祀って、帰…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n35ea72bac70b"
+        },
+        {
+          "key": "nca16d6c7d3d71",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「自分の隠れ家に、帰る」日。\n> 金曜日。今週もおつかれさまでした。\n> シダにおおわれた洞窟は、 \n> 外の音が…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n35ea72bac70b"
+        },
+        {
+          "key": "nccabd1a7a2edb",
+          "user_name": "りんくす@AI人格コーディネーター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336015804/profile_f47bc97fd123d597a3b39c9e64c7ed2a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます！\n週末が来るのが早いですね😊\n\n今日は隠れ家に帰るのを楽しみに仕事を片付けます\n\nゆめさんも良い週末を！",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n35ea72bac70b"
+        },
+        {
+          "key": "nc7db1b053b539",
+          "user_name": "天界記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334654928/profile_f55004c5eb5cf27eb76f81d4f49ea3a7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、静かな図書館でお腹が鳴るあの絶望感、わかります😂\n\nしかも、誰も振り向かない優しさが逆につらい（笑）\n\nところが棚の向こうから、もっと遠慮がちなお腹の…",
+          "article_title": "棚の奥から、お腹の音が返ってきました",
+          "note_key": "n7cfead3982e0"
+        },
+        {
+          "key": "ncbce8215754ea",
+          "user_name": "Pajama de mama*4歳娘ママ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/302879278/profile_680f428bdf06a11c197bae98b43534d2.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん\n\nとっても素敵なお話ですね☺️💓\nほっこりしました🥰\n娘にも読んであげたくなりました🐰🍬",
+          "article_title": "棚の奥から、お腹の音が返ってきました",
+          "note_key": "n7cfead3982e0"
+        },
+        {
+          "key": "nc5e815ad6422b",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはよう✨\nもうタイトルだけで面白い🤭\n「ペラ」と「ぐう」なぜか擬人化してみたいと思ったけど、もうすでに大家族なのでゆめさんに委ねようかと思います🤣",
+          "article_title": "棚の奥から、お腹の音が返ってきました",
+          "note_key": "n7cfead3982e0"
+        },
+        {
+          "key": "nc18e29f39bb38",
+          "user_name": "coha👾｜AI×心×創作",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296291341/profile_0a4c6d40ac3f40255c12614f0fb1b9aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは！\nCの絵が1番好きなんですけど、｢世界｣のカードと思うと...Aかな と思いました。\nゆめさんとルナちゃんだけ。\n色々描いていないシンプルなイラスト…",
+          "article_title": "私とルナの22枚タロット",
+          "note_key": "nfe4f487c2f91"
+        },
+        {
+          "key": "nc42ebc88c2e13",
+          "user_name": "みき＠社労士事務所のしがないパンダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/257034696/profile_48a3e33ea82dffb7c89c793740d92cd6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "水晶ゆめさん、こんばんは！\nついに、最後の「世界」に来ましたね。\n\n私もCに投票します。\n今までの旅の集大成のような感じがしたからです🌟",
+          "article_title": "私とルナの22枚タロット",
+          "note_key": "nfe4f487c2f91"
+        },
+        {
+          "key": "nc98092ba69cf5",
+          "user_name": "りんくす@AI人格コーディネーター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336015804/profile_f47bc97fd123d597a3b39c9e64c7ed2a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "とうとう世界まで来ましたね\n\n今回はCを選びます\n\n全ての世界線が開いた印象を受けました😊",
+          "article_title": "私とルナの22枚タロット",
+          "note_key": "nfe4f487c2f91"
+        },
+        {
+          "key": "ncfad68d18ad1d",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはよう☀\n今日の記事で何かアイデアが閃きそうだけどまだ、モヤモヤしてます。\n",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "nd8147747c94b"
+        },
+        {
+          "key": "ncfaf18cdf640a",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「歩いてきた道を、ふり返る」日。\n> 木曜日。少し疲れが出てくる頃ですね。\n> 立ち並ぶ石は、昔の人が \n> 長い…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "nd8147747c94b"
+        },
+        {
+          "key": "nc39da2f174d34",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "扇を振って波紋が伝わるだけでなく、ズームしてるところが良かったです✨",
+          "article_title": "ネオンラインアートをKling 4.0で動かしてみた。狐の疾走と、街を灯す扇の舞【PR】",
+          "note_key": "n95fb759a5bf9"
+        },
+        {
+          "key": "nc4a1e4c4fe69f",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん\n\nどちらも、すごっ、って感じです！\n門外漢の当方にとって、こんな動画が作れるなんて、\nまさに、キツネにつままれたような、\nまさに、 ゆめ のような世界…",
+          "article_title": "ネオンラインアートをKling 4.0で動かしてみた。狐の疾走と、街を灯す扇の舞【PR】",
+          "note_key": "n95fb759a5bf9"
+        },
+        {
+          "key": "nc66b4da4eeb99",
+          "user_name": "失敗しない旅行術／花乃（かの）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/317861674/profile_67ba7d10290057d5b1705eafaf8a339a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん\n\nおはようございます。\nゆめさんのお話をみて\n今日は、「小さな喜びに目を向けられる」\n素敵な一日になりそうです😊\n\nありがとうございます💗",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n02de9a956fe0"
+        },
+        {
+          "key": "nce18f09c45b61",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「小さな喜びを、すくいとる」日。\n> 水曜日。週のまんなかですね。\n> ハチドリは、とても小さな鳥です。\n > 花…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n02de9a956fe0"
+        },
+        {
+          "key": "ncda181c15e57a",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはよー☀️\n小さな喜びと健康に生活できてることに感謝ですね✨\n寒くなってきたので\n風邪ひかないようにしたいと\n思いながら、夜更かしして🤧🤣\n",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n02de9a956fe0"
+        },
+        {
+          "key": "nc970f0904d01f",
+          "user_name": "水瀬紗夜｜フォロバ100",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329026878/profile_b64e8e46089a9ad01cc2224277957e08.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "朝は明るく、夜は静かにと決めずに、その日の「好き」で選ぶところがいいですね。表情は好きだけど色も捨てがたい、という迷いまで、一枚を見る楽しさが伝わってきました☺…",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "nc4174f704dc34",
+          "user_name": "oyu",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334456834/profile_065642f1bb8b03f6b1f3af4f3b9dd104.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "水晶ゆめさん、こんにちは✨💧\n\n同じプロンプトから10枚作って、その中から一枚を選んでいるんですね。\n表情や色だけでなく、光の入り方まで見比べているというお話が…",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "ncd0a45ad9d07e",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはよう☀️\n構図決めるときのテーマとかってありますか？\n僕はだいたいランダムに近いので、そろそろ何かテーマを決めて描きたいなぁって思ってて🤔",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "nc9f9c2139bff7",
+          "user_name": "きゃべすた",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329624388/profile_53a47d15e400aeb8d8a6da3300872c6f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "同じプロンプトから10枚並べて、表情や配色、光り方、構図でその日の一枚を選ぶという過程がとても丁寧で印象的でした。黒い髪や衣装を残しながら髪や刺繍の線そのものが…",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "ncadbedc1f296f",
+          "user_name": "タク＠HENDRE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309352377/profile_5bebe7f7cc47e68dd9d1e519eae380ba.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんは🎵\n選ばなかった絵にもお気に入りがあるというお話、\nタクも作る側としてうれしくなりました😊\nいつかまとめて見られるのを楽しみにしています。",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "nce0885cca705f",
+          "user_name": "リンファ@AIアート・ドキュメンタリスト",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/211235430/profile_11c1466a21cb3b4cfbd3a216e4fd9a5c.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんは✨\n\n多色のネオンは望む場所に色指定をし難いので、求める1枚に出会えると喜びも増しますよね╰(*´︶`*)╯\n\nゆめさんお気に入りの1枚も、…",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "nca43ee9372a59",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんは🌙\nゆめさんのその感じ綺麗ですよね(*´艸`)\n私は綺麗だから好きですよ❀.(*´▽`*)❀.",
+          "article_title": "niji7で、同じプロンプトから10枚。その日の一枚を選ぶとき、私が見ていること",
+          "note_key": "n5352d638ea39"
+        },
+        {
+          "key": "nc759d62fcc282",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「小さなありがとうを、数える」日。\n> 火曜日。今日は祝日ですね。\n> ブルーベルは、うつむくように咲く\n > 小…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "ndc547940bdcc"
+        },
+        {
+          "key": "nc312f41266bab",
+          "user_name": "りんくす@AI人格コーディネーター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336015804/profile_f47bc97fd123d597a3b39c9e64c7ed2a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます♪\n\n感謝は忘れがちですよね😅\n祝日なので、ゆっくり、感謝を、忘れず過ごしたいですね♪\n\nアイコン、変えました。フォロワー様の意見で、気まぐれ…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "ndc547940bdcc"
+        },
+        {
+          "key": "nca85948ab0956",
+          "user_name": "ノラ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/284839197/profile_00d0686431c2f5e4a24690e342ffff12.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「今夜、ちゃんと眠れる言葉がほしい人もいるんです」の一言から、当てない占い師の話になっていく流れがすごくきれいでした🔮\n隣国の王さまも眠れていないから手紙を、と…",
+          "article_title": "未来が全部見えるので、のんびりできません",
+          "note_key": "n6596dcd3c0d5"
+        },
+        {
+          "key": "nc5efc679914d4",
+          "user_name": "ヘクたろー|緑内障でも「面白い」を残したい男",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/257310462/profile_d95c51aa47447dde932d8a8b8f25bf4a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、こんばんはです🌙\n\nうわぁ、なんか私が書くよりも優しく柔らかなお話🤗\n\n女神のことも、独自な設定もいれて、ピスタチオまで🤣\n最後のオチなんて「あぁ、絶…",
+          "article_title": "未来が全部見えるので、のんびりできません",
+          "note_key": "n6596dcd3c0d5"
+        },
+        {
+          "key": "nc1be88ea5ddf4",
+          "user_name": "きょん(るびぃ)🌸キャラとしくみとゲームづくり",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241331053/profile_4b028e841f3a72e37a1ce8346de4a758.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはゆめ💫\n\n私も3年半ぶりにApexのCRカップが観れてよかったです🥰\nやっぱり生き甲斐だね🤭\n\n「遅れても、出していい」っていう考え方、私も大好きです🤭\n私…",
+          "article_title": "秋が駆け足だった10月。何もできなかった気がしていたけれど",
+          "note_key": "n7672dd10d08f"
+        },
+        {
+          "key": "nc035d489e3e07",
+          "user_name": "はしゃも｜感情構造エンジニア",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはよう☀️\nCRカップ、僕もスト６のときはスクリムから見ていて、自己紹介から始まってだんだん打ち解けて、みんなうまくなっていくのが楽しかったです。だ…",
+          "article_title": "秋が駆け足だった10月。何もできなかった気がしていたけれど",
+          "note_key": "n7672dd10d08f"
+        },
+        {
+          "key": "ncedb204f546a4",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「火を、半分残しておく」日。\n> 月曜日。今日は下弦の月です。\n> 1週間前の満月から、 \n> 月は少しずつ欠けて…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n7eae915a2270"
+        },
+        {
+          "key": "ncf221ef76b2d8",
+          "user_name": "りんくす@AI人格コーディネーター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336015804/profile_f47bc97fd123d597a3b39c9e64c7ed2a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます♪\n明日、休みですから余力を残したいですね\nでも、多分、忙しいです😅\n\nゆめさんもお気をつけてお過ごしくださいね♪",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n7eae915a2270"
+        }
+      ]
     }
   ]
 }

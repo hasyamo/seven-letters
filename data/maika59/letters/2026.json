@@ -2163,6 +2163,84 @@
           "note_key": "nd0a0503021b7"
         }
       ]
+    },
+    {
+      "week": "2026-W45",
+      "period": {
+        "start": "2026-11-02",
+        "end": "2026-11-08"
+      },
+      "sender": "you",
+      "condition": "likes_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 378,
+        "likes_prev": 260,
+        "followers_start": 8075,
+        "followers_end": 8056,
+        "new_fans": 56,
+        "comments_total": 10,
+        "posts_count": 2,
+        "consecutive_days": 1,
+        "post_times": [
+          "07:09",
+          "20:05"
+        ],
+        "top_article": {
+          "title": "『✨売上は、文章力ではなく設計図で決まる。』-売れる仕組みの作り方-｜AIアート｜AIアニメ動画プロンプト｜AIイラスト 　",
+          "key": "nc78bcd1e0a47",
+          "likes": 135,
+          "comments": 2
+        },
+        "notable_reader": {
+          "name": "りんくす@AI人格コーディネーター",
+          "urlname": "links_lt",
+          "follower_count": 18710
+        },
+        "commenters_count": 4
+      },
+      "comments": [
+        {
+          "key": "nc58c3160e3d6f",
+          "user_name": "🍑momo🍑(❛ᴗ❛)♡♡  🥰😎Ⓜ️💕💞💘💓💗🩷💖💝🫰🏻💕🍑",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/194702939/profile_a67e9c07da299a70c07585fda68e36c3.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☺️🍑💕\n\nご紹介⋯ありがとうございます🥰😎🍑💕\nとっても嬉しいです😊🫶🏻😎💕\n\n3D😳💓💓❣️可愛い🩷過ぎます😍💕🥰💕😎💕🍑💕\n\nこちらの画…",
+          "article_title": "『✨ついにTikTokが1Kの壁、突破。』-今、注目が集まる場所。-",
+          "note_key": "n1d223ed0ccb1"
+        },
+        {
+          "key": "nc7c1c3c842e53",
+          "user_name": "yukariyajp / Hiroki Kon",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/280552658/profile_eab77a6fa188f5060fee5c35ce7b2379.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます！\n\nTikTokフォロワー1K(1,000人）突破！は、\n文字通り新世界ですね♬\n\nなにか、新しい局面に入ったように思います♬\n\nいつもあり…",
+          "article_title": "『✨ついにTikTokが1Kの壁、突破。』-今、注目が集まる場所。-",
+          "note_key": "n1d223ed0ccb1"
+        },
+        {
+          "key": "nc1de1e5eed676",
+          "user_name": "仕事屋仁義",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/243219227/profile_f798b218e6965fc017adddf4b71583df.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お疲れ様です。投稿拝見しました。まいかさんおはようございます。1Kおめでとうございます。",
+          "article_title": "『✨ついにTikTokが1Kの壁、突破。』-今、注目が集まる場所。-",
+          "note_key": "n1d223ed0ccb1"
+        },
+        {
+          "key": "nc84a9e506862e",
+          "user_name": "これから嘱託はじめます。",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/262572186/profile_6203044f5de5e02c45aa0a5b53325cf2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "まいかさん…おはようございます🙏\n自分の記事を紹介して頂いて、どうもありがとうございます。",
+          "article_title": "『✨ついにTikTokが1Kの壁、突破。』-今、注目が集まる場所。-",
+          "note_key": "n1d223ed0ccb1"
+        },
+        {
+          "key": "nc5616e2a44d0c",
+          "user_name": "仕事屋仁義",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/243219227/profile_f798b218e6965fc017adddf4b71583df.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お疲れ様です。投稿拝見しました。今回も貴重な教え、勉強になります。ありがとうございます。",
+          "article_title": "『✨売上は、文章力ではなく設計図で決まる。』-売れる仕組みの作り方-",
+          "note_key": "nc78bcd1e0a47"
+        }
+      ]
     }
   ]
 }
