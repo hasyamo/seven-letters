@@ -14631,6 +14631,802 @@
           "note_key": "n65a3779d81ec"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "you",
+      "condition": "likes_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 460,
+        "likes_prev": 378,
+        "followers_start": 812,
+        "followers_end": 834,
+        "new_fans": 63,
+        "comments_total": 95,
+        "posts_count": 8,
+        "consecutive_days": 7,
+        "post_times": [
+          "17:56",
+          "08:00",
+          "08:30",
+          "07:30",
+          "07:30",
+          "07:30",
+          "07:30",
+          "07:30"
+        ],
+        "top_article": {
+          "title": "天然と言われる僕のnoteに、成分表示を付けてみた｜おはようカノジョ #339",
+          "key": "n7f0a50f6601a",
+          "likes": 63,
+          "comments": 25
+        },
+        "notable_reader": {
+          "name": "とある社会人の自己成長記録note📚",
+          "urlname": "kens_reading1",
+          "follower_count": 21480
+        },
+        "commenters_count": 61
+      },
+      "comments": [
+        {
+          "key": "nc38d0da3c81e0",
+          "user_name": "紬は今日も絶好調！？",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/298608239/profile_3d7cf3f4e03c463c8f140cb00cb26368.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん\nこんにちは☀️\n\n素敵なツールですね！\nいろんな方が使っているので、興味を持ちました👍\n\nお借りします🍀\n開発ありがとうございました🙇‍♀️",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc2050514a483a",
+          "user_name": "めりこ｜人生編集クリエイター　人生は、1人で書くにはもったいない|相互フォロー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333230940/profile_324a2ca227805be622c2905e791b959d.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん！多分初めまして。\nわかモンさんの記事から来ました。\nツール使ってみました😁💕\n沢山の方に応援していただいてるんだなということが、サークルでわかって…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncc01a4ff593d0",
+          "user_name": "玉置士朗 | 社会ビジョナリスト",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/255307020/profile_30849868aaa9de999241e7a51406410b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "noteでの繋がりを形にして新しい輪を広げられるの、すごく素敵な試みですね！読者同士が自然と温かく繋がれる場所が増えていく様子を見ているだけで、こちらもワクワク…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nca7e848f17614",
+          "user_name": "あぼ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/316822716/profile_2464cd6ff5ac39a47f3eecdf7f0f4a2d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、はじめまして。\nなつめさんの記事にわたしが乗っててこちらに来ました！\nわたも使ってみたいと思いました。\nありがとうございます😊",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc2b30ebdb1906",
+          "user_name": "ミライダネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/293841458/profile_d534e9f6cf1cf7847eb50f4124a89d92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは☺️\n「note Circle」っていうんですね❣️\nとっても素敵なツールですね🤭\n\n使わせていただきます✨\nはしゃもさんのおへんじ帳や…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc1777c242e34f",
+          "user_name": "Camellia Mountain",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/238895139/profile_b3cd04c3d0b89f1d00ce8445c3370394.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、はじめまして😌\n\nいつも、いろんなかたの記事からお邪魔させていただいていましたが、\nはじめて（のはず）コメントをさせて頂きます😌\n\nいつも言葉では…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncf4ade78622cb",
+          "user_name": "はるまき大臣｜薬剤師",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336794484/profile_81f5b8f235c200dcc884f9d7709baedd.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさんはじめまして！！\n\n他の人がやってて、やりたくなってやってみました！！\n\nすごい！！自分の輪にたくさんいると、感動しました！！🤭\n\n素敵なツールあり…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncf33ee4985d8e",
+          "user_name": "はな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/309833649/profile_d5b8881fad0d9c4386c64c638f77cd9e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん\nはじめまして！\n素敵なツール、使わせていただきます🥹✨\nありがとうございます🙇‍♀️✨",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc9cc5c452ff65",
+          "user_name": "ゆぴか｜働きづらさから在宅ワークを模索中☀︎",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269228813/profile_923261830c097bd9f14b383fffe2b28e.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは。\n\nさっそく使ってみました。\n\nなんだか…\nとってもありがたい気持ちに包まれました…🥹✨\n\n素敵なツールをありがとうございました。",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncb7787468f3f0",
+          "user_name": "てんむす定食",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296917774/profile_4d3f64b700b9ae7e2c850133094eba05.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは！😊🌸\n\nこれは面白いツールですね！😆✨\n\n実は私も現在、スキをくださった方の履歴を一覧化して、新しい順に記事を訪問する活動をしています…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc3c02053b2ca8",
+          "user_name": "ポラフ｜AI副業ログ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/314707652/profile_d88eb2ce3495a91cb9905d85d916cfc7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、初めまして🙂‍↕️\n\nこれはすごいですね！！😳✨\n\nnoteで交流している方々を、こんなふうに一枚の画像にできるなんて面白いです！\n\n普段は通知で…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncffdbfe5efa0d",
+          "user_name": "なつめ ＠ 大人の発達障害",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/291607215/profile_0d34469b2c4a13994a97ca12f0e1715b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、はじめまして！\n「灯り｜小さな灯りと彩りを」さんの記事経由で知りました。すごいツールですね！\nさっそく使ってみました。自分の輪を見るのはなんだか気…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc3146bcca1524",
+          "user_name": "灯り｜小さな灯りと彩りを",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328099341/profile_0d18f667b136b11875fb03454247bc2c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん　はじめまして✨️\nさっそく使わせてもらいました☺️素敵なつながりの輪が見えて嬉しかったです！\nありがとうございます💕",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc8732c5017594",
+          "user_name": "コウ｜理系パパの小さな発見",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/311356440/profile_86fbbed74775a60dcef236860866b51d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "凄いです😊\n意外な方が一番でした👀\n皆にもお知らせしたい。",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nce07c269e2e80",
+          "user_name": "もちmochi🐹🌹♡+©️叶笑もち乃｜noteアイドル｜かなえもちの｜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328844493/profile_fbe0a65f6a8400e2f8afc282c718470d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、素敵なツールをありがとうございます✨️🐹🌹感動しました✨️\nファンの皆さんが、\nかたちに見えて、嬉しいです✨️素晴らしいです🌸",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc2aa305750615",
+          "user_name": "マロ（ひろちorヒロ）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/338804627/profile_b0f47facba1dea2e28710e5041847372.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは(∗˃̶ ᵕ ˂̶∗)\n\n推し庭に興味があって\nこっそり\nフォローしてました\n(///ω///)\n\n\nこの\nみんなの輪も素敵すぎます\n\n",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncab917c6a49d0",
+          "user_name": "Midnight Law@AIイラスト",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329790352/profile_37ed3c396eabd96b350b0165bee9c1a3.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは~♪🌃✨\n\nこれ面白いですね。\n\n自分のだけじゃなく他の人のも見れるんですね~♪🙏🌟🌃",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncb048fe1a429d",
+          "user_name": "えいる（慧依琉）aile｜幻想と癒しの物語を紡ぐ創作活動中",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/277496188/profile_2a5c828907643b7e528b8d1f6d43075d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして。岡本先生の記事から、思わず飛んできました💗\nXでこの存在を知っていましたがnoteでも出来るのが嬉しいです🎵\nありがとうございました🌈✨",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc1d75bc044b6e",
+          "user_name": "弁護士　岡本卓大｜アレテーを求めて～今日もトコトコ（　・ω・）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/316972515/profile_bf2df9f590afa9e3265b4ed1050a2e94.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "すばらしい。紹介させてください（　・ω・）",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncea9cb03f5281",
+          "user_name": "びず|気分はビートルズ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300408283/profile_db952d7472ae8738f80de6bd4987e615.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして。堂安さんの紹介記事から自分でも作らせていただき、サークルに感動しています。ありがとうございます。",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nca35d3822fadf",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "これ、カワムラさんの記事で見ました！\nまたまた面白そうなデータの出し方ですね😊\n\nはしゃもさんのおかげで、水晶ゆめさんの記事を読めました。\nnoteはだんだん広…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc7c8af00426f2",
+          "user_name": "【無名 S note】18日でフォロワー4桁🚨連続『利益化中』48マガ・18共マガ運営 参加73🙆",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/280421627/profile_54172438db482342de0ca9ef8c6395ec.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "個人で楽しむなら良いですが…\n公開クリエイター様が増えてきた時に、輪に入ってないと結構凹みますよね(；・∀・)笑",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc815c986f9c55",
+          "user_name": "やまこん/日々の習慣と気づきを生活の中にとりいれていく/自信なしからのゆっくり成長記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/338931874/profile_5fdcfa533397af89c4fb207f16e38a9d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、はじめまして！😊\n\nSophieさんがDiscordに貼ってくれてるリンクからきました～✨\n\nこんなこともできるのですね👀‼️\nほんとに色々楽しい…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc54f46f69e4f2",
+          "user_name": "海藻うさぎ猫",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324459751/profile_373bc09b34d600d22c48bac1689f4c16.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちはわかモンさんの記事から来ました。\nわくわく💕\n🐰🐱🐶るんるん🎶\nお借りします♪☆*:.｡. o(≧▽≦)o .｡.:*☆",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc7bb53854c8c8",
+          "user_name": "青井透子｜日常の過剰解釈屋",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336668988/profile_1da046400991d3d65286ddf525bcd199.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☀\n\nこれ、自分のアイコンが見やすいか、パッと見て識別しやすいかの確認にもなるなぁと思いながら見てました🌱\n\nアイコンを変えてみたけど、前…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncc4dc4b1bd300",
+          "user_name": "☀️zoo | 猫の師匠ソルとnote初心者ステラの物語 📚　フォロバ100　年内3000人に挑戦中",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/327119494/profile_0687eb79cf4fc048709ff911192b704f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん\nわかモンさんの記事で魅力的に紹介されてたので来ました☺️\n早速、使わせていただきました\nいつも楽しいツールをありがとうございます🫶",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc1bc6b230ec5f",
+          "user_name": "わかモン＠フォロバ100🌈楽しんで伸ばす稼ぐ応援団✨️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328463424/profile_7bf2ac249aa9dc5251e0dd7118647c26.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、本当に素晴らしいツールをありがとうございます！！\n\nあまりにも衝撃的で、興奮のあまり速報記事を書いてしまいました🤣🤣🤣\n\nそして、自分を支えてくだ…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncd8646ebf3508",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん\n使ってみたら、楽しかったです😄\nありがとうございます✨✨",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc812482740a16",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "わぁいッ💕\nミュリン♪さん💕\n輪っかの中にいるw💕\n(∩´∀｀)∩ﾜｰｲ♪💕\nこれはスゴイですねw💕😻💕\nそしてなんやかんやで♪(笑)🤣✨️\nいつもありがとうご…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc1e4f4cda0032",
+          "user_name": "しらたまうさぎ🐰❤️に寄添うKindle作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/318733784/profile_e6e7699dd0800645f18f161eb0201b20.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃも様が天才すぎる😭❤️\n\nわかモン様のところから、飛んできました🐇＝💦\n面白すぎる🐰✨️\n\n定期的に何度も使ってみたいです🎵\n\nいつも神ツールありがとうご…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncc14ce78e0ee1",
+          "user_name": "桃香|可愛いが入口。本音が余韻。",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/339257917/profile_21b9f37c479b0786760d58f2f6d8bd09.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、はじめましてっ🍑\nたけひろさんのnoteからきました🎀\n\nご縁が輪になって見れるツール面白いですね✨️\nぜひ使わせてくださいっ💕",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc2ab3ea8db0a5",
+          "user_name": "名前もと",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297480062/profile_9e9471fa5254701a5d02873ed468b074.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おらんくって、ごめんね🐶💖。\n",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc24e94ec13b4e",
+          "user_name": "ＫＥＮＢＡ７７７",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/316137598/profile_3f46044a485a49971d80c1aef1e7c85f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お初です。ＫＥＮＢＡ７７７です。\nnote Circleいいですね！😊\n早速使わせていただきました。\n繋がりがわかる１枚、最高です👌",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc627accbbe8f7",
+          "user_name": "ふるや｜てくてく",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322488775/profile_5708f4d303e625623cb67e415df52930.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんばんは\n初めまして\nわかモンさんの記事を見て、すっごく気になったので、おじゃしております！\nそして、フォローもさせていただきました！\nよろしく…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc36c0c93220b1",
+          "user_name": "猿の桃研究所｜説明書を読まないAI検証",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/307761498/profile_1c3d1b965a3b4c6a46d1cbb45b80d8b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、note IDを入れるだけで、いつも交流している人たちが一つの輪になるなんて面白いですね！😆💕 紅葉や桜、クリスマスの背景まで選べるなんて、つい季…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc7b1fdcd409df",
+          "user_name": "にゃんきち",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/256178434/profile_8e71e912cc7e2e050df493e53f7e66ef.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん､こんにちは😊\nこよりさんのところからお邪魔しました✨✨\n\n物凄いツールを作られたんですね‼️\nめっちゃ凄い😳😳😳\n\n他のクリエイターさんのところで…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncc9ef20dba071",
+          "user_name": "AI楽曲ノート",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332271477/profile_3aa2d37cd21c3e7b7853a6f356b6d9aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "スキやコメントの通知では一人ずつしか見えないアイコンを、輪にして並べるという発想が素敵ですね。直近30本の反応から作れて無料・ログイン不要なのも嬉しいです。",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc1a7181baacc8",
+          "user_name": "須川元介/情報翻訳家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/238929357/profile_4d487be6cc66654f0df4c1f7e09d7b75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは！\n素敵すぎます✨\n\n早速作ってXで投稿してみました😆ありがとうございます！！\nおへんじ帖も愛用させていただいてます！",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc2433f0d4ba40",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃ君おはようございます☀️\nすごい、これはやってみたいです　\nできるかなと不安が残るけど💦💦\n\nそして、マガジン運営者さんたちがぐるぐるっといそうな気がしま…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncaed6ab596325",
+          "user_name": "だんだんありがと@めじゅ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324802988/profile_ae1b8c70ce4aecc56ef5535f651204df.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、これ、すっごく良いです。\n大好きです、こういうの。\n大切なご縁が見えてくるから、嬉しいです💕\n",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc4af7b84a60dc",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんばんは〜🌙\n今回のツールはこれだけの人達が支えてくれてるのか！って目で見えて嬉しかったです( *°∀°* )\n私が知らない所で応援してくれてる…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncfd60f606f2b9",
+          "user_name": "こより｜暮らしの森の管理人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/229425307/profile_a3384707c471828e25c88cc5f91881ff.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、これ面白かったです🥰\n早速結果ごと公開してみました。ありがとうございました♪",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc68b71d2a1656",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「これは仲の良さの順位じゃない」\n\n道具を配るときに、先にここを書いてあるのが、はしゃもさんだなと思いました☺️\n作った人がどこを気にしているかが、いちばん出る…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "ncba8618f95ba9",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "日和さん\n\nこんばんは～\nいつも来てくれる人たちの名前が見つかって、うれしくなりました！\n\n\nはしゃもさん\n\nお疲れ様です～！\n\n私自分の「note Circl…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc3d803d8d8502",
+          "user_name": "くまのひとみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322273900/profile_309c6f7166937b96119bfacb7d82f46a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさんこんばんは🌙\nわぁ！すごい😍\nおへんじ帳に続き、早速やってみました✨️\nあたたかいCircleになりました🥹\nありがとうございました🍀",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc17ceec9c0583",
+          "user_name": "Liliscend＠夜更かしDX・AIハッカー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/317932325/profile_9f2dda85461985f24f0a9df400f44057.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "note サークル凄いです！\nもう少し交流増えたらやってみたいです！！\n（おへんじ帖使い始めました！\nマガジン関連でコメント埋もれがちだったんですが、かなり便利…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc2e5a415826bf",
+          "user_name": "HONO｜日々を読み解く",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336635702/profile_8d168d0b4e6ce4c3cae9f50b5321947d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "わたしもやってみました✨\n実はよく来てくださってた方もいて、なんだかとっても嬉しくなりました🥰\n\n背景が選べるのも楽しいし、何より楽しくて嬉しくなるツール🧰✨✨…",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc7919b410755a",
+          "user_name": "はるかな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/310440155/profile_1493ca82064a22fbf5bde6a3f225bb3e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "日和さんのもこもこセーターかわいい>᎑<",
+          "article_title": "noteで反応してくれた人たちを、一枚の輪に。無料の「note Circle」を作った",
+          "note_key": "n7cfb035286ee"
+        },
+        {
+          "key": "nc40aaa654c77e",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☺️\n日曜日の朝から、素敵な記事をありがとう✨\n\n曲を作ったあとで、自分がSunoに渡した文章を見直す、という切り口が、とても面白いなと思…",
+          "article_title": "Single Song Builderで作った7曲。SunoのStyleには何が書かれていた？",
+          "note_key": "n869c32b31799"
+        },
+        {
+          "key": "nc933d424defc8",
+          "user_name": "はるかな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/310440155/profile_1493ca82064a22fbf5bde6a3f225bb3e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "歌詞は、ひらがなにするのポイントですよね。\n読みが複数ある場合には有効だと感じてます。\n\n「○○は」の「は」の扱いもむずかしい時があります。",
+          "article_title": "Single Song Builderで作った7曲。SunoのStyleには何が書かれていた？",
+          "note_key": "n869c32b31799"
+        },
+        {
+          "key": "nc11533444d816",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんばんは〜🌙\n記事の分類分け！⸜(*ˊᗜˋ*)⸝\n自分のカテゴリーを知れてアルゴリズム的に自分の分野と内容とタグを分析して伸びやすいのを知れる！…",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "ncb89d557de916",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは🌙\n\n分類を調べて、直して、確かめるところまで進めるのが、\nはしゃもさんらしいなと思いました💫\n\n私のオウムガイの記事は、「時間管理・習…",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "ncbc586d6b5d08",
+          "user_name": "わかモン＠フォロバ100🌈楽しんで伸ばす稼ぐ応援団✨️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328463424/profile_7bf2ac249aa9dc5251e0dd7118647c26.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん✨️\n\nこれ！まさに私も最近、noteのカテゴリ分類について疑問を感じていたので、めちゃくちゃ興味深いです！😳\n\nタイトル・冒頭・タグの見直しで、実…",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "nc029652f8e0cf",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "まひるちゃん、こんにちは😃\n今日のサムネめちゃめちゃいいです。\n今日は土曜出勤で唐揚げ弁当食べてます。\n\nはしゃ君こんにちは\nうん、難しくてよくわからんかったけ…",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "nc7f657cfec606",
+          "user_name": "ねんころ@AIクリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241211839/profile_9a8798f1a773b8b9dffe231238d28a1a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "めちゃくちゃおもしろかったー！！\n\n私の分類が、DIY＞電子工作なの爆笑です🤣🤣",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "nccbe8f5052cbb",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃも先生の分析記事は難しいけど、興味深いです！\n自動的に分類されてるのも知りませんでした💦",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "nc9bf8df47a46d",
+          "user_name": "KITAcore｜キタコレ＠ログプレイヤー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/223627119/profile_d5c267fbb0a27f4c2b86cb89c6ca6a62.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "自分でも改めて整理してみよ！！！\n\nいい知見あざます！",
+          "article_title": "ChatGPTとnote記事の入口を見直したら、「データベース」から「AI」に分類が変わった",
+          "note_key": "na221fedb987b"
+        },
+        {
+          "key": "nc0807ea913ac3",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "私もいつもみんなに何が出来るかな？\n出来てるかな？って考えてます🤔\nはしゃもさんはこういう受け取り方をしているのかぁって思いました( ᎔˘꒳˘᎔)",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "ncdfb3e78ecc49",
+          "user_name": "カモミール",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330249248/profile_71494bfa1bc0a65966d605b85e281d68.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは\n僕はツールきっかけでもありましたが\n考えるきっかけを貰うことが多くて\n刺激にもなりますし楽しさもあります😊\n",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "ncd789a9dfdb0d",
+          "user_name": "わかモン＠フォロバ100🌈楽しんで伸ばす稼ぐ応援団✨️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328463424/profile_7bf2ac249aa9dc5251e0dd7118647c26.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん✨️\n\n「選択肢を知らないからAIに頼めない」という部分、大切ですね🥰\n\n便利な道具だけでなく、自分で作るための知識まで届けるという考え方が素敵です…",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "nc8be4ba91e66d",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんばんは☺️\nどのツールも便利に使わせて\n貰ってます☺️\n500円安いなあーって\n思いながら使ってますよ✨\n観測所は今は違う楽しさもあって大好き…",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "nc1fe5f04e30c1",
+          "user_name": "考える赤柴｜創作と実験の日々の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336803113/profile_b08b59f1e5a42d45f9ed9255426b2979.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは。\nブラウザで動くツールは基本的に無料というコンセプトに、今までもかなりお世話になってきました😊\n今回は凛華さんの記事が読みたかったのと…",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "ncc43292e5c6f9",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☺️\n\n参加する理由をひとつに決めない、という考え方に、ほっとしました。\n\n必要なときに使って、自分の活動に合うかを確かめる参加も、受け止…",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "nc90f77cd8d625",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "るなちゃん、おはようございます☁️\nやっと金曜日ですね、私は明日も会社勤めですけど行ってきます🫶\n\nはしゃ君おはようございます。\nメンシプやってるといろいろ考え…",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "nc71ab1895eae9",
+          "user_name": "KITAcore｜キタコレ＠ログプレイヤー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/223627119/profile_d5c267fbb0a27f4c2b86cb89c6ca6a62.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "メンシプは、ほんとに難しいなぁって思います\n\n記事にあるように、何を提供できるのだろうと考えながら運営しています。\nそして、すごく他のクリエイターさんの参加人数…",
+          "article_title": "メンバーシップで毎月500円。僕は何を渡せているんだろう",
+          "note_key": "n3212e1557556"
+        },
+        {
+          "key": "nc86c57e9325bb",
+          "user_name": "わかモン＠フォロバ100🌈楽しんで伸ばす稼ぐ応援団✨️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328463424/profile_7bf2ac249aa9dc5251e0dd7118647c26.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん✨️\n\n凛華ちゃんと過ごす秋の一日を、15枚の感謝に込めて贈るなんて素敵ですね🥹💕\n\n自分が生み出したキャラクターを誰かが推してくれるって、本当に嬉…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "nc3b58e79ad487",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kenさん、休止しちゃいましたね(´；ω；｀)\n\nでもnote好きだから戻って来るとも書いてありましたね👀\n凛華ちゃん特集凄かったです(*´艸`)\nkenさん大…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "nc4ac863ea2f89",
+          "user_name": "三宅 実｜AIツール検証ノート",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300685685/profile_bf9a5629ab7c1879be0ea97203006f9a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "凛華ちゃんを最初に「推し」と言ってくれたkenさんへ、15枚ものイラストを贈るなんて、なんて温かいプレゼントなんでしょう🥹🌸\n\n11月15日にnoteの活動に区…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "ncf5e2c7746743",
+          "user_name": "ken",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296575487/profile_b68fd00c1aa47de120d43e7c989bb96e.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさーん！\n凛華ちゃーん！！\n\nなんとーーー😭\n凛華ちゃんとの1日デートイラストじゃないですかー😍！\n朝の寝起きから白シャツでドキドキが止まりません！！\n…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "ncbf7d18574bec",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☺️\n\n朝のカーテンの音から、帰ってきた夜の横顔まで、凛華ちゃんと過ごす秋の一日が、やさしく描かれていて、読んでいて心がほどけました✨\n\n…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "nc82e58ae1fd73",
+          "user_name": "みっちぃ|子供と一緒に成長したい2児の父",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269833923/profile_04fd877b5aee0a2e170a306fed39f93d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん\nkenさんの活動休止寂しいですね😭\n\n凛華モリモリと最後の集合写真粋な計らいだと思いました！",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "nc990d2cff20fc",
+          "user_name": "COBITo｜物語を書く人｜白咲学園3年⭐️組文芸部に所属中🍄",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332355602/profile_f0a7208c5c11bd239675fb8ea5408963.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん🌿おはようございます☺️\n\n間違えて針葉樹を隣同士に配列してしまいました🤣\n美女が増えてる🥹✨\nはしゃもさん・澪さん・ジュリさんも並ぶと、より豪勢で…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "nc466d799f9c1c",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "凛華さん💕\nケーキ食べて\nニッコリしてるw✨️\n(*ﾉｪﾉ)ｷｬｰ✨️\n↑\n可愛いw✨️\n(*ﾉｪﾉ)ｷｬｰ✨️\n\n笑った所を見られて\n照れてるw✨️\n(*ﾉｪ…",
+          "article_title": "凛華を最初に「推し」と言ってくれたkenさんへ。15枚のありがとう",
+          "note_key": "n6dd6cedac99d"
+        },
+        {
+          "key": "nc778da7ce508c",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんばんは〜🌙\nPVが見れるようになって私はショックな事が増えたのでたまに覗くぐらいにしてるんですけどはしゃもさんの分析ツールは使いたくなるから毎…",
+          "article_title": "ChatGPTとnoteの32記事を振り返ったら、次の運営方針まで提案された",
+          "note_key": "n406f4b4dcfba"
+        },
+        {
+          "key": "nca2d085da02d2",
+          "user_name": "考える赤柴｜創作と実験の日々の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336803113/profile_b08b59f1e5a42d45f9ed9255426b2979.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは。\nちゃんと毎月振り返っているところがすごいです✨️\n分析のやり方も参考にさせていただきます！\n",
+          "article_title": "ChatGPTとnoteの32記事を振り返ったら、次の運営方針まで提案された",
+          "note_key": "n406f4b4dcfba"
+        },
+        {
+          "key": "nc8f3074c67b87",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは☺️\n\nまたまたすごいものを〜🌟\nめちゃくちゃわかりやすい☺️\nMVも素敵だったし、陽ちゃん可愛いし❤️\n自分でも分析やるけど、\nやっぱ…",
+          "article_title": "ChatGPTとnoteの32記事を振り返ったら、次の運営方針まで提案された",
+          "note_key": "n406f4b4dcfba"
+        },
+        {
+          "key": "ncd6e83cc3938e",
+          "user_name": "あいびより。AIクリエイターの日常🐾",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334002766/profile_9e3cf2d8c256f86ac6e92d15de004e0c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさんこんにちは✨️\n\nMVが分かりやすい🤭\nちゃんと癖になるサビで頭に残ってますꉂ(ˊᗜˋ*)\n\n記事の紹介ありがとうございました！\n確かにゲームの紹介…",
+          "article_title": "ChatGPTとnoteの32記事を振り返ったら、次の運営方針まで提案された",
+          "note_key": "n406f4b4dcfba"
+        },
+        {
+          "key": "nc49e48b29d4ff",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☺️\n\nMVも拝見しました。\n分かりやすい歌詞で、記事の内容がすっと入ってきました😌\n数字を取って、並べて、そのうえで自分が選ぶ、という流…",
+          "article_title": "ChatGPTとnoteの32記事を振り返ったら、次の運営方針まで提案された",
+          "note_key": "n406f4b4dcfba"
+        },
+        {
+          "key": "nc12b6ab51efc9",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんばんは〜🌙\n家康の家臣の1人石川数正についても少し深ぼって見てほしいです❀.(*´▽`*)❀.\n\n陽ちゃんが神々しい( ´‎ࠔ`* )✨️",
+          "article_title": "関ヶ原って、秀吉の下にいた人たちの争いだったの？",
+          "note_key": "nff89341d7bdd"
+        },
+        {
+          "key": "nce4dea845af06",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは🌿\n\nすきまさんの記事を、読んでくださってありがとうございます😌\n\n「秀吉がAIを使ったら」の話を、楽しんでいただけて、私もうれしいです…",
+          "article_title": "関ヶ原って、秀吉の下にいた人たちの争いだったの？",
+          "note_key": "nff89341d7bdd"
+        },
+        {
+          "key": "nc03c6cae872eb",
+          "user_name": "はるかな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/310440155/profile_1493ca82064a22fbf5bde6a3f225bb3e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "家康が固めた基礎が300年持つわけだから、とんでもない切れ者だったと思います。\n下々の者には、統治者が誰かより、毎日の平穏の方が大事なんだから。",
+          "article_title": "関ヶ原って、秀吉の下にいた人たちの争いだったの？",
+          "note_key": "nff89341d7bdd"
+        },
+        {
+          "key": "nc8fea466c5550",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃ君、おはようございます。\nなんと💦マスを植えきったら2枚目が出てきた。\nこれからは1枚目を育てても二枚目に植えてもどっちでもいいって言うことでオッケーです…",
+          "article_title": "関ヶ原って、秀吉の下にいた人たちの争いだったの？",
+          "note_key": "nff89341d7bdd"
+        },
+        {
+          "key": "nc183aefa826c8",
+          "user_name": "ひらみん100円NOTE｜会社員のリアル検証",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322750999/profile_e01d03417d7baf45b1201e99d859de4e.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは😊🌸\n\n今回の「月子先生と陽のやり直し日本史」、とても興味深く読ませていただきました！\n\n関ヶ原の戦いは徳川家康と石田三成の対立というイ…",
+          "article_title": "関ヶ原って、秀吉の下にいた人たちの争いだったの？",
+          "note_key": "nff89341d7bdd"
+        },
+        {
+          "key": "nca8cb988a8001",
+          "user_name": "わかモン＠フォロバ100🌈楽しんで伸ばす稼ぐ応援団✨️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328463424/profile_7bf2ac249aa9dc5251e0dd7118647c26.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん✨️\n\n「ちょっと」は含有量じゃなくて、作り始めるときの掛け声！ここで笑っちゃいました🤣💕\n\n好奇心の予算だけ無制限って、私も身に覚えがありすぎます…",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nc1dfb1e2998af",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331859441/profile_39959ae9da899f868b59a61580d02d8d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "真空パックアニメ絵はしゃもさん可愛いですね(*´艸`)\nでも2個目はしっかりスクイーズでしたね！ꉂ(ˊᗜˋ*)",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nccdc907f3a175",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ちょっと待って⁉️🤣💦\n成分「濃いめ」って💦🤣💦\nやっぱり「しょっぺぇw💦」\nじゃないですかぁw💦🤣💦\nはしゃもさんは「しょっぱい」\nとゆうことでよろしいでしょ…",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "ncc5da231f6589",
+          "user_name": "DABOちゃん｜ゴルフ×AI×SNS継続の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335725992/profile_30f15f7d215b056671979fd2749b802f.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「ちょっと」は含有量じゃなくて掛け声、で吹き出しました！",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nc05ea761e61d4",
+          "user_name": "考える赤柴｜創作と実験の日々の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336803113/profile_b08b59f1e5a42d45f9ed9255426b2979.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさんのスクイーズの真空パック\nめちゃくちゃかわいいです🤩👏\n\n最後の「え？　僕？」がまた良かったです🤣",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nca5356034544a",
+          "user_name": "きっこ 🪶 (🐕 🫧)",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330831197/profile_c5ac9fdb8816ec894dfaf24baa44e841.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ほっこりするぅ。\n\nHONOさんの記事から、“天然”を取り出して、はしゃもさんの天然とつなげて、さらには分析、表示まで行く流れは、正に分析どおり。\n\nそして、や…",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nc84f374cd97f8",
+          "user_name": "HONO｜日々を読み解く",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336635702/profile_8d168d0b4e6ce4c3cae9f50b5321947d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん✨\n\n真空パックが可愛すぎます🤣💕",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nc8ef9582b2c7e",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん\n\nおはようございます。\n成分表示の分析、面白いですね！\n真空パックされてるはしゃもさん、かわいいです！\n私も試してみようかな…？",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "nc8630ccf2c7c1",
+          "user_name": "はるかな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/310440155/profile_1493ca82064a22fbf5bde6a3f225bb3e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "むにむにの方、どっかのゲームセンターにあったら回しますね^^",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "ncb276a82061c4",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890077/profile_e7c863f050817a0dff0c3d26469b4517.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☺️\n\n好奇心と思いつきが詰まったnote、読んでいて楽しかったです🤭\n毎朝の1記事の中に、画像も曲も遊べるものも入っていて、味わう楽しみ…",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        },
+        {
+          "key": "ncdf2032d4c646",
+          "user_name": "みっちぃ|子供と一緒に成長したい2児の父",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269833923/profile_04fd877b5aee0a2e170a306fed39f93d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "今日も楽しまれてますね！\n真空パックの面白すぎます🤣",
+          "article_title": "天然と言われる僕のnoteに、成分表示を付けてみた",
+          "note_key": "n7f0a50f6601a"
+        }
+      ]
     }
   ]
 }

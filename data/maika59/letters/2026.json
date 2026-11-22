@@ -2241,6 +2241,59 @@
           "note_key": "nc78bcd1e0a47"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 282,
+        "likes_prev": 378,
+        "followers_start": 8053,
+        "followers_end": 8053,
+        "new_fans": 33,
+        "comments_total": 9,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "08:04"
+        ],
+        "top_article": {
+          "title": "『✨サムネイルのプロンプトを作成するアプリ。』｜AIアート｜AIアニメ動画プロンプト｜AIイラスト 　",
+          "key": "ne73905be176d",
+          "likes": 107,
+          "comments": 9
+        },
+        "notable_reader": {
+          "name": "西谷",
+          "urlname": "fine_peony671",
+          "follower_count": 10146
+        },
+        "commenters_count": 2
+      },
+      "comments": [
+        {
+          "key": "nc66414c745ebf",
+          "user_name": "yukariyajp / Hiroki Kon",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/280552658/profile_eab77a6fa188f5060fee5c35ce7b2379.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ありがとうございます♬\n\n面白いですね・・・意外なものができたりするので\nちょっと制御できるようになるのに慣れが必要ですね。\n\n夢は広がりますね",
+          "article_title": "『✨サムネイルのプロンプトを作成するアプリ。』",
+          "note_key": "ne73905be176d"
+        },
+        {
+          "key": "nc6fbf7a4fc846",
+          "user_name": "仕事屋仁義",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/243219227/profile_f798b218e6965fc017adddf4b71583df.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お疲れ様です。投稿拝見しました。プロンプトありがとうございました😭",
+          "article_title": "『✨サムネイルのプロンプトを作成するアプリ。』",
+          "note_key": "ne73905be176d"
+        }
+      ]
     }
   ]
 }

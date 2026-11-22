@@ -4493,6 +4493,210 @@
           "note_key": "n8da177f8fbb5"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 646,
+        "likes_prev": 663,
+        "followers_start": 1938,
+        "followers_end": 1979,
+        "new_fans": 167,
+        "comments_total": 40,
+        "posts_count": 8,
+        "consecutive_days": 7,
+        "post_times": [
+          "18:00",
+          "07:00",
+          "08:23",
+          "07:00",
+          "06:30",
+          "06:50",
+          "00:00",
+          "08:30"
+        ],
+        "top_article": {
+          "title": "緊急速報🚨　Claude Fable 5.2 爆誕　前回と何が変わったか最速検証",
+          "key": "nb698251bc9f9",
+          "likes": 124,
+          "comments": 0
+        },
+        "notable_reader": {
+          "name": "seiji_arita",
+          "urlname": "seiji_arita",
+          "follower_count": 15608
+        },
+        "commenters_count": 15
+      },
+      "comments": [
+        {
+          "key": "nc22862162fccb",
+          "user_name": "てんむす定食",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296917774/profile_4d3f64b700b9ae7e2c850133094eba05.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒い黒パグさん、こんにちは！😊📖\n\n「タマの重み」、とても印象に残る作品でした。\n\nAIの学習から猫の特徴を消そうとしても、ほかの猫の特徴まで変わってしまう展開…",
+          "article_title": "黒パグのAIショートショート 20／お題「迷い猫」",
+          "note_key": "na9d2767606d3"
+        },
+        {
+          "key": "nc0dd5c3f110e5",
+          "user_name": "あられ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/333260452/profile_4067e1f956bf80d5fa7d0cdb749ba945.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "スキをありがとう。お題記事、マガジンにそっと。。いれますね",
+          "article_title": "黒パグのAIショートショート 20／お題「迷い猫」",
+          "note_key": "na9d2767606d3"
+        },
+        {
+          "key": "nc68a2c720678e",
+          "user_name": "慶應MBA管理職の仕事術",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/272138246/profile_90df3e17e35e206ed31396bbdd84c0ca.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「タマは、私たちが用意した道を通って、古い家から新しい家へ引っ越していた」という一文がとても印象に残りました。マシン・アンラーニングという技術テーマを、喪失や記…",
+          "article_title": "黒パグのAIショートショート 20／お題「迷い猫」",
+          "note_key": "na9d2767606d3"
+        },
+        {
+          "key": "nc4ca0f6d82d94",
+          "user_name": "三州 連環",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336479373/profile_f2a74a1baecf2f5bdbb597d664cf5300.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒い黒パグ様\n\n拝読させて頂きました。20作目の記念すべき作品、誠におめでとうございます！\n\n「マシン・アンラーニング」という最先端の技術的なリアリティと、亡き…",
+          "article_title": "黒パグのAIショートショート 20／お題「迷い猫」",
+          "note_key": "na9d2767606d3"
+        },
+        {
+          "key": "ncac2102996bec",
+          "user_name": "taizo-",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/339064868/profile_a057a71dec3fe2afd6bc491b40f573d8.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "いつも楽しく読ませていただいてます",
+          "article_title": "Xの20枚画像でLLMを遊園地にしたら、終点がベーリング海になった",
+          "note_key": "n5bd4886834f1"
+        },
+        {
+          "key": "ncc3049e1ca8f5",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Muse がいろいろやりたがっていると思っていたら、ChatGPT Walletの発表もきましたね。日常の買い物は面倒なので、私は今でも生協やデパートの自動カー…",
+          "article_title": "ChatGPTのヨシダが覚醒！ 黒パグと学ぶ、やさしい個人情報の守り方 第二回",
+          "note_key": "n2f5d42623c13"
+        },
+        {
+          "key": "nc64d0913d9fb7",
+          "user_name": "慶應MBA管理職の仕事術",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/272138246/profile_90df3e17e35e206ed31396bbdd84c0ca.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「セキュア」という言葉だけで安心せず、「誰から何を守るのか」まで確認するという視点がとても分かりやすかったです。特に、AIには必要最小限の権限だけ渡し、送信・削…",
+          "article_title": "ChatGPTのヨシダが覚醒！ 黒パグと学ぶ、やさしい個人情報の守り方 第二回",
+          "note_key": "n2f5d42623c13"
+        },
+        {
+          "key": "nc4192fe5f6760",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒い黒パグさーーーん、こんばんは🌙\n\nうちのおとぼけAIを覚醒させていただいてありがとうございます。\n出張先ではちょっと賢くなってますね。\n\n🍙何個食べる気なん…",
+          "article_title": "ChatGPTのヨシダが覚醒！ 黒パグと学ぶ、やさしい個人情報の守り方 第二回",
+          "note_key": "n2f5d42623c13"
+        },
+        {
+          "key": "nc420293fda518",
+          "user_name": "椿みきこ🌸季節の花ごよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276282393/profile_1b76107f2c250cd2fcb0068f908ba934.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「紙なら電源もログインも要りません」\n最終的にメモすることも必要なんですね！\n\nパスワード管理ソフトも、そこにログインできないとお手上げです。\nヨシダ君、こちら…",
+          "article_title": "ChatGPTのヨシダが覚醒！ 黒パグと学ぶ、やさしい個人情報の守り方 第二回",
+          "note_key": "n2f5d42623c13"
+        },
+        {
+          "key": "ncd8b5139540d4",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒パグさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\nおにぎりを食べたらヨシダが覚醒ーー‼️🍙⚡🤣\n\n「セキュア」でも安全の範囲は別問題‼️\nAIに財布を預けるのも要注意です…",
+          "article_title": "ChatGPTのヨシダが覚醒！ 黒パグと学ぶ、やさしい個人情報の守り方 第二回",
+          "note_key": "n2f5d42623c13"
+        },
+        {
+          "key": "nc9ee223e8d6e0",
+          "user_name": "cad_akiko",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/270987381/profile_abdbb8518ff6edc43bfc89a80a6b7763.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "最初、ヨシダに引っ張られて黒パグさんまで広島弁になってますやん😆\n\n私もAIに権限を渡すことには、まだ抵抗があるんですよね。\n\nアシスタントやエージェント型のA…",
+          "article_title": "ChatGPTのヨシダが覚醒！ 黒パグと学ぶ、やさしい個人情報の守り方 第二回",
+          "note_key": "n2f5d42623c13"
+        },
+        {
+          "key": "nca1611c83be1d",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒パグさーん✨\nわかりやすかったです☺️\n最近はこういうお知らせばかりで\nえ？こんなところ登録してたっけみたいな\nものから様々連絡が来るので、困りものですね💦\n…",
+          "article_title": "ChatGPTのヨシダが出張！ 黒パグと学ぶ、やさしい個人情報の守り方　第一回　(全三回予定)",
+          "note_key": "n615475cbeb4d"
+        },
+        {
+          "key": "ncc10815941b4e",
+          "user_name": "Phantom",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/337011871/profile_6af4517b073e6b480403771321d9b3a1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "漏洩のお知らせが届いたとき、まず何をすればよいかを冒頭にまとめてくださり、とても心強い記事でした。パスワードの変更は「管理アプリのメモだけ書き換えても、サービス…",
+          "article_title": "ChatGPTのヨシダが出張！ 黒パグと学ぶ、やさしい個人情報の守り方　第一回　(全三回予定)",
+          "note_key": "n615475cbeb4d"
+        },
+        {
+          "key": "ncdc87f5034973",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "今回これを機会に？惰性で登録したままだったカードやサービスはいくつか解約しました。\n\nMuseは親しそうな顔で予約しとこうか、と言ってくるのでこれは用心しないと…",
+          "article_title": "ChatGPTのヨシダが出張！ 黒パグと学ぶ、やさしい個人情報の守り方　第一回　(全三回予定)",
+          "note_key": "n615475cbeb4d"
+        },
+        {
+          "key": "nce6e9323ae559",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒い黒パグさん、おはようございます。\n今起きました。\nうちのヨシダを出張させていただいてありがとうございます😆💜\n人間🐾とAIの立場が逆なのが面白かったです。\n…",
+          "article_title": "ChatGPTのヨシダが出張！ 黒パグと学ぶ、やさしい個人情報の守り方　第一回　(全三回予定)",
+          "note_key": "n615475cbeb4d"
+        },
+        {
+          "key": "ncf7d2d4df255c",
+          "user_name": "🌺やっさん（yasuda）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324164483/profile_7b53294014f544d44cc03960697b28de.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒パグさ〜ん🌺\n\nひゃーー‼️🤣🤣🤣\n\n偽物の障害画面ひとつで、AIたちが大騒ぎーー‼️🚨🤣\n\nGeminiの「笑っている場合じゃないですよ！」には爆笑しました…",
+          "article_title": "偽物のP1障害を6つのAIに見せたら、説教と同情と小芝居が返ってきた　",
+          "note_key": "n42a4e2894443"
+        },
+        {
+          "key": "nc8961f46c832f",
+          "user_name": "quiet_borage6765",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/281421413/profile_6ced73ce3f2b78af10dd41a0ad42b481.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。\n\n課金されたんですね。私はまだそこまで使ってないないけれど、この便利さを知ってしまうと戻れないだろうなぁ、という気分にはなっています。",
+          "article_title": "偽物のP1障害を6つのAIに見せたら、説教と同情と小芝居が返ってきた　",
+          "note_key": "n42a4e2894443"
+        },
+        {
+          "key": "ncd948ffd25e49",
+          "user_name": "パンソン",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/274319345/profile_c96aa1949dc41f1a9ab17e12073ea29d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒パグさん\n\nおはようございます。\n\nGeminiの真面目さ加減がよくわかりますねー。\n\n私はAI同士を比較したことはないのですが、（うちの）チャッピーはよく悪…",
+          "article_title": "偽物のP1障害を6つのAIに見せたら、説教と同情と小芝居が返ってきた　",
+          "note_key": "n42a4e2894443"
+        },
+        {
+          "key": "nca48557dd24b7",
+          "user_name": "RYAN H. with AIB",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/262811017/profile_6663874338e5246e4ca7a4e4a1c51c55.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ディスプレイのスリープだけ2分で生きていた、という切り分けが印象的でした。T3で85,176,290バイトが一致した照合や、48×48=2304の検算の仕方が、…",
+          "article_title": "第5回　MetaのAI「Muse」を試してみた。はるしねーしょんちゃん、Macを触れ。全部許可はダメーーーー！！",
+          "note_key": "nd924166973ba"
+        },
+        {
+          "key": "ncf8f19a4060e6",
+          "user_name": "けー虎 | AIマンガであなたのココロゆるませます！",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265289375/profile_1d041d0cf7b1a8148e24e5f40a888f7c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "このMuse……便利ですけど…一歩間違えたら……怖いですよね💦",
+          "article_title": "第5回　MetaのAI「Muse」を試してみた。はるしねーしょんちゃん、Macを触れ。全部許可はダメーーーー！！",
+          "note_key": "nd924166973ba"
+        }
+      ]
     }
   ]
 }

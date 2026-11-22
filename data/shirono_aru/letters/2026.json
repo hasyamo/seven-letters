@@ -1017,6 +1017,42 @@
         },
         "commenters_count": 0
       }
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "hiyori",
+      "condition": "followers_up",
+      "rare": true,
+      "stats": {
+        "likes_total": 467,
+        "likes_prev": 550,
+        "followers_start": 4386,
+        "followers_end": 4417,
+        "new_fans": 151,
+        "comments_total": 0,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "16:00"
+        ],
+        "top_article": {
+          "title": "ChatGPTのその先へ！note制作がラクになるAIエージェント「Codex」を初心者向けに解説します",
+          "key": "n22d75a6fc17c",
+          "likes": 219,
+          "comments": 0
+        },
+        "notable_reader": {
+          "name": "りんくす@AI人格コーディネーター",
+          "urlname": "links_lt",
+          "follower_count": 18841
+        },
+        "commenters_count": 0
+      },
+      "rare_no": 8
     }
   ]
 }

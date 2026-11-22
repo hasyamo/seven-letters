@@ -15126,6 +15126,941 @@
           "note_key": "n306efebb9ad8"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "hiyori",
+      "condition": "followers_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 1295,
+        "likes_prev": 1643,
+        "followers_start": 2209,
+        "followers_end": 2238,
+        "new_fans": 189,
+        "comments_total": 176,
+        "posts_count": 3,
+        "consecutive_days": 1,
+        "post_times": [
+          "18:00",
+          "00:00",
+          "18:00"
+        ],
+        "top_article": {
+          "title": "民主主義は民主主義を破壊する！？😆",
+          "key": "nccebc0293bfc",
+          "likes": 347,
+          "comments": 91
+        },
+        "notable_reader": {
+          "name": "影武者コピーライター宮本真愿",
+          "urlname": "5starcopy",
+          "follower_count": 21772
+        },
+        "commenters_count": 64
+      },
+      "comments": [
+        {
+          "key": "nc61675d498cf8",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは。\nいつもありがとうございます。\n記事、マガジンへの追加感謝申し上げます。",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc761656a8a32c",
+          "user_name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242495675/profile_d6bfee66de6dbec64ca70c2649f987aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "めちゃくちゃわかりますよ〜笑\n\nスキの通知、すぐに貯まっちゃいますよね💦\nせめて、１日の上限数500くらいに増やしてくんないかな、と思っちゃいます😭\n\n１日２０…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc91fd2c2124c3",
+          "user_name": "『本当の自分に出会う100の法則』まなび",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/249470009/profile_45cd99b5e01b52738ef63d2120073cf9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさ～ん！\n\nスキ通知が1,000件以上！😳\nそれは本当に嬉しい悲鳴ですね〜！😅\n\n減らしたと思ったら、また増えているなんて（笑）\n\nでも、それだけKin…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncc5e47ac6bba1",
+          "user_name": "桜せりか",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/229144186/profile_07d74c3d5fbdb7107d6053951ac15527.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "King さま🎵\n\nこんばんは🌜\nはじめまして。\n\n大忙しですね。\nでも、人気の証拠で\n本当に嬉しい悲鳴ですね🎵\n\n私の記事をマガジン追加してくださり\nありがと…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncb1113bd1bb9c",
+          "user_name": "きゃんコアラ🐨| 放課後の小さな課外授業",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/288537150/profile_f0f7024a802e450b9e0aadb502d4f8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさま\n\nマガジン追加ありがとうございます。\n通知を一件増やしちゃいましたね。\n今後ともよろしくお願いします🐨",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc64ede224a8ba",
+          "user_name": "げんちゃん｜元美容部員×現役エステティシャン×コスメコンシェルジュ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297719424/profile_842e3e14ae69c73455e59d901a11f42b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "King様\n\nマガジン追加ありがとうございます😘\n素敵なご縁がたくさんあるのは、Kingさんの人柄がそういうご縁を引き寄せているんでしょうね💕",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncf5765efb3f48",
+          "user_name": "Rogers",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/254327635/profile_1adff887ef71ffa855a2f6da783e3c5e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさま、こんばんは。\nRogersページお立ち寄りとマガジンtysm:）\nに追加していただき、心遣いに感謝申し上げます。\n\nスキ通知1,000件越えは圧倒…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nccb3afca9902e",
+          "user_name": "まんまる",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269144961/profile_2ddd16bbb0f86761640576ac43019453.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん、いつも私の記事をマガジンにピックアップしていただき本当に有難う御座います！\n\nスキ通知1000件は凄まじいですね！私もkingさんのようにフォロワ…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc5791aff4ce44",
+          "user_name": "美咲サヤ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285251414/profile_bae91b069531c89747d86f8afb8c6bff.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん、\nスキの数でお忙しい記事を読ませて頂いていたのに、ついスキを押しちゃいました😅\n\nそしたら、kingさんは、前からちゃんと私の記事を探していただき…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc8b93e7a5c95c",
+          "user_name": "ハルテラス",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/321551494/profile_985292db6edc17ce6ffe453535d4297a.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん、はじめまして。\nこの度はマガジンに追加してくださりありがとうございます！とても嬉しいです^ ^今後ともどうぞよろしくおねがいします！\n\nサミュエル…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc9e696ae0cbf1",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは。\nいつもありがとうございます。\n記事、マガジンへの追加感謝申し上げます。\nただ今、スキ制限がかかっています。\nご了承のほど宜しくお願いします。",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc0867ed776e67",
+          "user_name": "きみこのSoulルーム",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/208541487/profile_b8e04433295dbc046967147402b4f003.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん🪐\n\nkingさんの真面目なお人柄が滲み出ていますね🤣\nコン詰めないでいきましょう🥳",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc6473c43b1a39",
+          "user_name": "津田祐希（ゆきてぃ）",
+          "user_icon": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg",
+          "body": "Kingさん\nスキ通知１０００件以上ってすごすぎます✨\n今回は13日系の話ではなく安心できます。。。（笑）\n\nマガジンにも入れて頂きありがとうございました。",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc06373bfa8065",
+          "user_name": "さくらこ｜ゆらぎ肌に寄り添うノ ート ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269508609/profile_6a4f8c1d8cdc854b89ca9a862cd58137.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん👑🍀\n\nわぁ〜！スキ通知が1,000件以上ですか！😳✨\nそれはまさに嬉しい悲鳴ですね🤣\n\n一つひとつの反応に丁寧に応えようとされるKingさんのお気…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc22d4f5e6051c",
+          "user_name": "ゆうラボ | ほどく言葉のよはく",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324475400/profile_b327544e061945353fcaa4cff2adff92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは😊\n\n通知が1,000件以上とは、嬉しい悲鳴ですね😆✨\n読んで、反応して、またつながっていく。その温かい循環が素敵だなと思いました。\n忙…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc24d19dba1607",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "通知が1000件以上！！\n無理せず…！でも、いつもスキありがとうございます💕\nラジオのお知らせもありがとうございます🥰深夜なのでアーカイブで聴けるの嬉しいですね…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nca33ebe80b0e5",
+          "user_name": "カイ | AIドタバタ捜査本部",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/311221816/profile_411ed7bfec812df0d5832295bcdc034a.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\nはじめまして。\n\nこの度は、スキが１０００件もつく方のマガジンに、記事を入れていただいて、驚きました。\n本当にありがとうございます🙇‍♀️\n\n１０…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncfa9707327a18",
+          "user_name": "nagi｜副業・資格・note発信｜家族のために、一歩ずつ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296407414/profile_b69bddd868b40cd668f5192bc2b032d0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "通知1000って恐ろしいですね笑\nさすがです👍\n\n山奥ラジオもありがとうございます🙇‍♀️\nありそうでなかった音楽主体の番組で楽しめました！\nまた来月もよろしく…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncd84a884cba58",
+          "user_name": "水豊",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276207233/profile_51cbc6d87b83bfc771d22ac2045fbe59.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは🌅\n通知1,000件超え、まさに嬉しい悲鳴ですね。減らしたと思っても翌日には増えている――それだけKingさんの所が「返したくなる場所」…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncec482b59ea43",
+          "user_name": "mimi｜生き延びるための静かな考察",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/282211059/profile_18983e058a211095cabe67891fd8784c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、ご紹介ありがとうございます✨\nまさか自分の記事（楽曲）を良記事認定していただけるなんて思っていなかったので、とっても嬉しいです！😭\n忙しい日々の中…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncbdfb4c6f90f4",
+          "user_name": "あいさん💗Iカウンセリングルーム セラピスト／ 臨床心理士×公認心理師｜支援歴16年・2,000名超",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/291954704/profile_fc1fbb946656267139e1f6e56d7d68ed.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは☺️\nメールのスキ通知が1,000件以上とは、まさに嬉しい悲鳴ですね😆 10月後半まで対応されたとのこと、本当にお疲れさまです✨\n\n山奥…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncc3ee6747b16c",
+          "user_name": "桐谷 遼｜編集実測とAI活用",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300406418/profile_46c91656f5cb74c708ff569601d89cc9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、スキ通知が1,000件以上って、もう数字を見ただけでびっくりです🤣💕 しかも、記事を読んでスキを返すと、またスキが返ってくるという無限ループ！（笑…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncdb11a232f4e8",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさーん✨こんにちは☺️\nスキ通知問題わかります💦\n私もだいぶ溜まっております。。。\nすぐにスキ制限になっちゃうしー！！\n（ ｉ _ ｉ ）\nいつもありが…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nccb5be910d800",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは。\nいつもありがとうございます。\n記事、マガジンへの追加感謝申し上げます。",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc65db8639fc10",
+          "user_name": "みやび",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/262367515/profile_d7914074ebb47e9f08eccbb0c11318bb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コメント失礼します。\n\nご多忙な日々の中でも、一つひとつの反応に丁寧に向き合い続けられる誠実なお姿が伝わってきます。\n\nご自身の活動だけでなく、誰かの素敵な記事…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncc7598e2bd640",
+          "user_name": "ココミチ＠ゆきの",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/212559417/profile_9dbf6c222d0c87810aeff185afbd7f95.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは\n\n1,000件超えのスキ通知に\n思わず目を見張りました\n\n終わらない通知の波に\n翌日には増えているというお話\n嬉しい悲鳴という言葉が\n…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc8ac8ff4b94df",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ワシは1,000件たまったらギブアップです😆😆👍",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc1e68664d10ae",
+          "user_name": "   WONDER LABO/ 山奥AI研究所🤝🎪📻🤞🧢🐕 ͗ᴸᴵᴺᴱ💬️୧⍢⃝୨💰 ͗",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/298478194/profile_83c8e7fe3187a076d6d90ddb886560f8.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\nお疲れ様です😊\n\nいつも\n本当に\n告知も兼ねて\nラジオの事に\nルーオレの事\n\nメンシプメンバーの\n紹介にと\n本当にありがとうございます☺️\n\nこれ…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncb4d0fcb7ce46",
+          "user_name": "青空 和平",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296934309/profile_eecaec0d90fa507df761cd8fe3d49328.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\n\n紹介して下さってありがとうございます😊\n\n山奥ラジオっていつ聴いても優しい感じがして良いですねっ💞\n\nオジハルもいつか呼んでもらえたら嬉しいなっ…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc34b01288910b",
+          "user_name": "あまね〘ฅ՞•ﻌ•՞ฅฅ^•ﻌ•^ฅ〙",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331291863/profile_71e7eadaa5f628045baf464848fd8e9b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん✨️\n\nえ、良記事認定!?🫢💕\nありがとうございます🙏😆✨\n\nスキの通知が1,000件って😂凄まじい人気ですね！\n流石です✨️✨✨",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nced28c3a6cacd",
+          "user_name": "ルカ♡きゅん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/278289023/profile_cefe8c5fb8f2336a6e7e27a5cdb04dd6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは、ルカです！🙂\n\n新曲『夢見心地〜』を、\nマガジンに追加頂き、有難うございます！☺️😄\n\n40年前の作品なので、歌も演奏も突っ込み所満載ですが（笑）、…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc1bac67bda9d5",
+          "user_name": "ふわ芯🌸なおるん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/202247034/profile_a49ced715b224763d33923bcfbf6a5f7.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "👑Kingさん👑\n\nスキ1000件通知✨✨\nKingさんの人気、すごいっ😍✨✨\n\nそして今日も私はスキを押す・・・🤗\n\nお忙しい中、マガジンにまで載せてくださり…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc4024990bf5db",
+          "user_name": "カケルン｜AI・漫画クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330929981/profile_692dc24493fb16200a679edc3801a8b0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは。スキ通知1,000件超えは、嬉しい悲鳴そのものですね。読んでスキを押すと返ってくる、その循環が続いている証拠だと思います。10月後半分…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncb9f96bb6580d",
+          "user_name": "天野 雫",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/252856370/profile_866f40df26780c146ef9459cf81a675c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは🌙\n\nスキ通知1000件😳\nさすがです✨️\n\n良記事認定…ありがとうございます😊✨️",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc8818a7f22e5a",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "メールのスキ通知が1,000件以上。\n素晴らしい👍。\n改めてコメント失礼します。\n記事、マガジンへの追加感謝申し上げます。",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc4a021f49768c",
+          "user_name": "和田雄三｜AI×心理ブランディングデザイナー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265848866/profile_b0e386a458b5c21f7f00921837c9ffad.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、スキの通知が1,000件以上とはすごいですね🤣\nそれだけ交流していたら、なかなか追いつかないでしょうね！\nオジハルの紹介もありがとうございます😊\n…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nccdb6809824db",
+          "user_name": "音琴 ～go_chara～",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241037615/profile_011d60ebf0e17e1956abc71bc4156c2f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんわ。\n\n良記事認定！！ありがとうございます(*- -)(*_ _)ペコリ\n嬉しいです＾＾\n\n１日300スキがつく＝処理しきれない＝1,00…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncbf4d56125fde",
+          "user_name": "のぞみん｜揺れる乙女、45歳",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241713880/profile_8a57c5b56b96d806314bf279d3435ce1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん♡\n\nアイコンもかわいいし、その低音ボイスのギャップもとても素敵です✨\n\nお忙しい中、精力的に活動されているお姿に、とても刺激をいただいております😊…",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "ncc11f08963bc2",
+          "user_name": "LOVEちゃん♡｜サンタクラシ🍄",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336635159/profile_d699e2db9b87c5a5a01efe93aa3db87a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "メール通知でひとつひとつ確認していることが凄いです😆✨\n\nラジオ聴きますねー📻💕",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc72dbab7f53eb",
+          "user_name": "Tona / 17",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/339427329/profile_b52e9ccda6fa0eac32785ef347058483.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは☺️\n紹介していただいて、ありがとうございます😢✨✨\nスキ、1000？ですか😳\n私は一桁が通常運転です、、\nすごい、、、😳",
+          "article_title": "嬉しい悲鳴！！！😆",
+          "note_key": "n2107dc056ff4"
+        },
+        {
+          "key": "nc24f7ee6effb2",
+          "user_name": "松風みき",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/280266907/profile_86d734756ec0fe2d4cf5568f3b0b1082.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お久し振りです。\n再開しました。",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc05305d2c5c13",
+          "user_name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242495675/profile_d6bfee66de6dbec64ca70c2649f987aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "普通に、こんなやばい配達人いたら\n恐怖で絶叫する・・笑\n\nでも逆に出会えたらラッキーなのかな＾＾\n\nやっぱりこの漫画シリーズ好きだわ・・笑",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc5bce84f7caf1",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは。\nいつもありがとうございます。\n記事、マガジンへの追加感謝申し上げます。\n今後ともよろしくお願いします🙇",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc5328d35a1ea3",
+          "user_name": "ツムジ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/231588271/profile_d0f51b83720ce83ce2be707571e96762.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "アイスホッケーのマスクをつけた配達員が来る確率もなかなか低そうですね☺️\nいや、そんなやつ普通にやばそうなので、出ない方がいいですね笑",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc6b73a2536c7c",
+          "user_name": "haremithu | 迷う母に言葉を🪷|",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300270354/profile_0b70dd6594b94dad053483ab06b190a5.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "13日の金曜日、懐かしい☺️\n実家にビデオがありました😂\n今回もかっこいい曲ですね✨\n昔の記事にスキ、マガジン追加までありがとうございます😊励みになります✨",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc6ec369cad057",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさーん✨こんにちは😃\n\n昔１３日の金曜日見て怖くて寝れなくなったの\n思い出しました🤣\nきゃー🫣\n曲も１３日の金曜日っぽいわー☺️\n漫画も面白かったです☺…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc3e30c8d554fb",
+          "user_name": "LOVEちゃん♡｜サンタクラシ🍄",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336635159/profile_d699e2db9b87c5a5a01efe93aa3db87a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "平和な漫画でしたね🤗",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc72948dc7c832",
+          "user_name": "美咲サヤ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285251414/profile_bae91b069531c89747d86f8afb8c6bff.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは。\nこの度もマガジンに追加いただきありがとうございます♪\n\n私もようやくマガジンを作りました。\n\nKingさんの記事も載せていただきたく…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc8546f7a515e0",
+          "user_name": "俊",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240830637/profile_6db5e5d63617f16965953d59b8e2933e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ああ、ジェェイソンはチェーンソーじゃないんだった…😧",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc8a8bd5ee7918",
+          "user_name": "ふわ芯🌸なおるん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/202247034/profile_a49ced715b224763d33923bcfbf6a5f7.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "👑Kingさん👑\n\nなつかしぃですね、13日の金曜日✨✨\n金曜日でうれしいけど、ちょっとソワソワするやつ🤗\n\nそして、漫画の「ヤツ」が、怖くなくて\nなんだかかわ…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncee29bb677406",
+          "user_name": "せかいあゆむ（瀬海歩）｜無から有を生み出す",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332707829/profile_963b036b9284341c6f097c35e0e7822d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\n\nこんにちは☕✨\n今の若い世代に１３日の金曜日といっても\nわからずびっくりしました（笑）\nサイケデリックトランスというジャンルを見つけました。\nK…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc78ffd2313937",
+          "user_name": "じゅんのすけ｜人生は何歳からでも変えられる",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322016439/profile_809bde8c434e499111b26413374bf5bb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、おはようございます😊\n\n昨日は13日の金曜日だったんですね💦\n会社を辞めてから曜日の感覚がなくて😅\n\n今回もおもしろかったです😆\n\nヤツがくる♪ヤ…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncbab7c968f161",
+          "user_name": "mimi｜生き延びるための静かな考察",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/282211059/profile_18983e058a211095cabe67891fd8784c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん、こんばんはvv\n13日の金曜日！\nあの懐かしの恐さが甦り、ドキドキしながら読んでしまいましたが、最後のオチに笑ってしまいました🤣　いや、良かった良…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncfe151264a5e0",
+          "user_name": "そらとうみ｜そらぴぃ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/256905642/profile_324cdd57af1b5dd5377849bdce6f1226.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん✨\n\n13日の金曜日ー\nヒェーと思いながら\n曲をきき\n心臓バクバクしながら\n読み進めたら…🤭\n\nなーんだ\n宅配…\n\nでもなんで\nあんなマスクつけてる…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc622cf9358c8a",
+          "user_name": "＋αサチ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890699/profile_6d72f6f39fcec619b18988c3bd4948dd.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\n\n🤣🤣\nそういえば13日の\n金曜日ですね💦\nなんか懐かしいです✨\n\n最後、めっちゃ\n笑いました💦\n\nラッキーじゃない😱\n危険⚠️です\n超危険⚠️で…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncab136fafb275",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "キャー✨🙈そういえば13日の金曜日でしたね😆😆👍",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncc9d2b5021266",
+          "user_name": "げんちゃん｜元美容部員×現役エステティシャン×コスメコンシェルジュ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297719424/profile_842e3e14ae69c73455e59d901a11f42b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "King様\n\nマガジン追加ありがとうございます😊\n挿入曲を聴こうとしましたが、怖くて一秒で止めてしまいました😭\nこれから記事を色々拝見させて頂きたいと思います♪…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nce0db8abae568",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "13日の金曜日って言うだけでどきっとしちゃいますよね🥹\n漫画にするとポップさが増して可愛いです😍曲とのギャップがすごい…！",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc8ab66ed10e65",
+          "user_name": "谷口 香｜仕事で使える動画づくり",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300318652/profile_ab5c1172678fff5bb01a320da75fd669.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "『ミラクルラッキー教団』第8話の公開日が、まさかの13日の金曜日！🤣👻 こういう偶然まで作品の世界観にぴったり重なると、なんだか教団が裏で日程を決めているような…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nccdbf1ec76eef",
+          "user_name": "Rogers",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/254327635/profile_1adff887ef71ffa855a2f6da783e3c5e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさま、こんばんは。\nRogersページお立ち寄りとマガジンtysm:）\nに追加していただき、心より感謝申し上げます。\n\n13日の金曜日と言えば、黒猫かと…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc85c95b2284bf",
+          "user_name": "津田祐希（ゆきてぃ）",
+          "user_icon": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/i1bbf72cee783.jpg",
+          "body": "Kingさん\n何才になっても「13日の金曜日」は、\nいえ、「13日の金曜日」も怖すぎて見られません。\n上記のかわいい王子様入りの漫画ぐらいしか無理です。。。\nひ…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncc89b152158af",
+          "user_name": "つむぎ｜何でもない日の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304687377/profile_5590957475dc6bbe13f4d66f7c9c555f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、ミラクルラッキー教団の集会所が再開されたんですね！おめでとうございます☺️🍀✨ 団員さんも14名になったそうで、少しずつ仲間が集まっているのが嬉し…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc908732772fc4",
+          "user_name": "ルカ♡きゅん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/278289023/profile_cefe8c5fb8f2336a6e7e27a5cdb04dd6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは、\nルカです！🙂\n\n『想い出収納箱』を、\nマガジンに追加頂き、有難うございます！😊\n\n或る、節目の記事でした。\nお取扱い頂けて、光栄です！😊😺✨🍀",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc4c1cc3513b33",
+          "user_name": "埼玉の裏仕事人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331796258/profile_b2085549232035dea517a7c76769bffe.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "そっか！今日は13日の金曜日なんですな！キング殿のおかげでいま気がつきやした！\n\nしかしホッケーマスクの彼はシリーズも多いだけに、作り手は真面目にホラーをやって…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc958eefc61487",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "メンシブ14名は、kingさんの実力と人柄の良さの証ですね。\n素晴らしい👍",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncc1fe10b7f4ca",
+          "user_name": "miya",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/229612327/profile_3ba579ef8fd25f3e9ba02317e471df62.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます！\n\n私も13日の金曜日は毎回彼を思い出します😊\n\n彼も宇宙に行ったり、いろいろな怪物と戦わされたり、\n何度も復活させられたり、かなり頑張って…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc3e191a85b669",
+          "user_name": "みやび",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/262367515/profile_d7914074ebb47e9f08eccbb0c11318bb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コメント失礼します。\nコングラボードの受賞、誠におめでとうございます。\n「13日の金曜日」に合わせたユーモアたっぷりの企画と、漫画や音楽を織り交ぜて世界観を広げ…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc745f33b03137",
+          "user_name": "天野 雫",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/252856370/profile_866f40df26780c146ef9459cf81a675c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます✨️\n\n13日の金曜日😳\n本日いよいよ、やつが…😱💦",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc076f76d41b82",
+          "user_name": "🐰りりぃ｜働く女子の心の声",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/278691815/profile_fcfdb6eabab8f25ba11d66a2fe9fe412.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは✨\n\n13日の金曜日、0:00に記事公開とはさすがです🤣\nたまたま起きていて読めたのでラッキーです😆\n\n漫画、読みました✨\nスーパー量子…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "nc24948cda3d38",
+          "user_name": "カケルン｜AI・漫画クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330929981/profile_692dc24493fb16200a679edc3801a8b0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは。「13日の金曜日」にヤツがくる、タイトルだけでワクワクしました。読み切り漫画が第8話まで続いているのもすごいです。集会所の再開や団員証…",
+          "article_title": "13日の金曜日！ヤツがくる！？読み切り漫画！？ミラクルラッキー教団第８話",
+          "note_key": "nbb581ceb5028"
+        },
+        {
+          "key": "ncb657b547eb8c",
+          "user_name": "ハルテラス",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/321551494/profile_985292db6edc17ce6ffe453535d4297a.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん、おはようございます☀\nいつもマガジンに追加してくださりありがとうございます！！",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncca0a957e7884",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは。\nいつもありがとうございます。\n記事、マガジンへの追加感謝申し上げます。",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nca998ddf5e2fd",
+          "user_name": "Rogers",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/254327635/profile_1adff887ef71ffa855a2f6da783e3c5e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさま、こんにちは。\nRogersページへのお立ち寄りとマガジンtysm:）に追加、\n温かいお心遣いに感謝申し上げます。\n\n難しいはずの政治哲学が、とても…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc2cb91a1bfbed",
+          "user_name": "にゃんこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/271405207/profile_045026d03884432d87060e59ff365c2c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "King様\nまたたびふたたび\nこの場をお借りしてお礼申しあげます。\nこのたびは\n拙稿「庭に猫が、ようさん遊びにくるねん」を\nマガジンにご追加くださりありがとうご…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc88f1ed5e7c2c",
+          "user_name": "にゃんこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/271405207/profile_045026d03884432d87060e59ff365c2c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "King様\nこんにちは\n民の一人一人が\n学び、自分の意見を持ち、\n社会や行政を考える。\nその原点に立ち戻れば\n民が指導者を\n盲信することはない。はずなのだが、、…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nceaf4381a8706",
+          "user_name": "俊",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240830637/profile_6db5e5d63617f16965953d59b8e2933e.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "みんなのハートをつかんだテーマの為に与えられた権限が、他の同意を得てない個人的な願望を達成することもできちゃう！という、重なり合ったところから期待を裏切り始める…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc7177d61b9b2e",
+          "user_name": "mimi｜生き延びるための静かな考察",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/282211059/profile_18983e058a211095cabe67891fd8784c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんはvv\n「合法的であることと、正当性の違い」、また他の話についても、すごく考えさせられてしまいました。\nこういうことを一旦考えると、恥ずか…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc4509a3fa60cc",
+          "user_name": "＋αサチ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330890699/profile_6d72f6f39fcec619b18988c3bd4948dd.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\n\n頭が熱々になりました😅💦",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc971cccef333d",
+          "user_name": "きみこのSoulルーム",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/208541487/profile_b8e04433295dbc046967147402b4f003.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん🍁\n\n民主主義って、何なんでしょうね。\n\n自分がどんな生き方、在り方を望むのかによって、求める政治の形も変わってきますよね。\n\nこれからは、一人の強…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc39b32c068ecc",
+          "user_name": "秋山ユウタ｜預けた人生を取り戻す人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/280763088/profile_25615797d89bfcd9fa455ef7d14bbaea.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは😊✨\n\n今回も、読めば読むほど問いが増えていく記事でした🤣\n\n特に、\n「合法的であることと、正当であることは同じなのか？」\nというところ…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc32ec3c6f9bff",
+          "user_name": "Torori（とろり）🌱 毒親育ちへ「心穏やかな恋」を届ける人【フォロバ100】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/242495675/profile_d6bfee66de6dbec64ca70c2649f987aa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "今日の記事、めっちゃ面白かった🌱\n\nいつものゆるい記事もいいですけど、\nこういう真面目な議論系の記事も心惹かれます＾＾\n\nなかなか政治哲学を考える余裕がないけど…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncee2e8f687c07",
+          "user_name": "『本当の自分に出会う100の法則』まなび",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/249470009/profile_45cd99b5e01b52738ef63d2120073cf9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは😊\n\nいつも記事をマガジンに追加していただき、ありがとうございます！✨\n\n今回もなかなか難しいテーマですね〜！😂\n\n民主主義によって選ば…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc41168a468aec",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは。\nいつもありがとうございます。\n記事、マガジンへの追加感謝申し上げます。",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncd841cee3750d",
+          "user_name": "和田けいた | 「あの頃の青春をもう一度」　リスタートアカデミー教授　兼　全力研究コーチ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/142670336/profile_f746a660c4435f3add490cfb97c7aaac.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\nすごく面白かったです。\n人が作ったものは必ず人の手で壊すことができるというのが持論です。\nモノであれ、コトであれ、憲法であれ、壊せるんだろうなと思…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nca51c55c1a687",
+          "user_name": "きおくのかけら",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/275185500/profile_ee9b4e90a4a95c31ecc31cc2eb8cc09d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん\nおはようございます\n\n朝から難しい記事をありがとうございます😆\n\nいろんな角度から民主主義を考えてみると、結局答えが出せないほど難しいということが…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncfdc42583c0fd",
+          "user_name": "水豊",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/276207233/profile_51cbc6d87b83bfc771d22ac2045fbe59.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、おはようございます🐧\n「民主主義の仕組みそのものが、時に自らを壊す指導者を選んでしまうかもしれないという皮肉と、それに伴う問いの深さにハッとさせら…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nce28b9f2f1b56",
+          "user_name": "じゅんのすけ｜人生は何歳からでも変えられる",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/322016439/profile_809bde8c434e499111b26413374bf5bb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは♪\n\nついに、政界進出！？🤫\nKing総理誕生に一票🤣🤣",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc10d2263d3587",
+          "user_name": "のぞみん｜揺れる乙女、45歳",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241713880/profile_8a57c5b56b96d806314bf279d3435ce1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん♡\nすげーーー！！\n\nKingさんってめっちゃ賢い方ですね✨\n難しい話だけど、なるほどなぁと思いました。\n\n民主主義によって、そうじゃない指導者が選…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncb532302da692",
+          "user_name": "ミュール",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/259621937/profile_d72b11bb59276f4c99122b4214aa0ab7.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさんへ\n面白い視点です。民主主義国は人口が少ない、専制国家は人口が多い、ここにヒントがあると思います。個人の権利を守る安全保障はいずれ分裂に向かいます（…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc47b4ae847c06",
+          "user_name": "和田雄三｜AI×心理ブランディングデザイナー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265848866/profile_b0e386a458b5c21f7f00921837c9ffad.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんにちは😊\n民主主義で選ばれた指導者が、民主主義を壊してしまう可能性があるとは皮肉な話ですね。\n多数決で決まったことが必ずしも正しいとは限らない…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncc775076937de",
+          "user_name": "ルカ♡きゅん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/278289023/profile_cefe8c5fb8f2336a6e7e27a5cdb04dd6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは、ルカです！🙂\n\nショート動画\n『もういいよ』を\nマガジンに追加頂き、有難うございます！☺️\n\nお陰様で、また頑張れそうです！😺🙂✨🍀",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncfb19324ddfb1",
+          "user_name": "巫女みこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297120468/profile_7c0cfbafa35a161a0c2ee4fbd712e4b8.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "とても深く考えさせられました。シュトラウスやゲーデルの視点すごく面白かったです！\n\n読みながら思ったのですが、\n人々が「生活が立ちゆかない」と思った時点でいつ暴…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc421b0a1f3e23",
+          "user_name": "つむぎ｜何でもない日の記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/304687377/profile_5590957475dc6bbe13f4d66f7c9c555f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「民主主義によって、民主主義を破壊する指導者が選ばれる可能性がある」という問題提起、なかなか考えさせられますね。特に、政治への不満が高まると、人々が議論よりも強…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc0d89f0b0c424",
+          "user_name": "石部統久@mototchen",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/219014185/profile_eb50764e38e26f34007a04e1bac31200.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "関連noteです。よかったらどうぞ。\n専制とデモクラシー\nhttps://note.com/mototchen/n/n200eefc8d62e\nデモクラシーは理…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nce2ee6d36aa53",
+          "user_name": "みやび",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/262367515/profile_d7914074ebb47e9f08eccbb0c11318bb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "コメント失礼します。\n「合法的であることと、正当であることは同じなのか」という問いかけに、しっかりと読ませていただきました。\n\n多くの参考文献をしっかりと示しな…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc301ce326561c",
+          "user_name": "ツムジ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/231588271/profile_d0f51b83720ce83ce2be707571e96762.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは！\nいつもありがとうございます😊\n\n前回記事で中身がないと仰ってたところからのギャップがすごい😳\n\n多数決は、早く何かを決めるのにはいい…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncf0ef7a0e835d",
+          "user_name": "コンパス みき✨️好きのタネ🌱‬‪を育てる案内人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253440713/profile_8b36220be6950ce90264f78d2b308c75.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは☺️\n\nなるほどなあーと難しい政治哲学を\nこうして書いてもらえると\n私なんかでも理解できますねー☺️\nさすがKingさんです。\n民主主義…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc3f58036dbb91",
+          "user_name": "つむじが２つ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/196231260/profile_fe42b94fee71f88c08b73583c1f29fe7.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "kingさん\n\nこんばんは🌝\n\n今回も知的好奇心をくすぐられる素晴らしい記事ですね‼️😊\n\n難しい政治哲学を、身近な疑問やユーモアを交えながら、ここまで分かりや…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc39909ca4c4c4",
+          "user_name": "まなつ/突出マイノリティ列伝",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334268396/profile_5baafd00e7b2b45a54ebdc1c8b84558d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "アメリカのトランプ大統領が他国に驚くような関税をかけたりしているのを見ると、やりすぎでは？とか思っちゃいますよね(´Д⊂",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nce372bfe23224",
+          "user_name": "T編集長｜セックスレスの本音編集部 フォロバ99%",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331834300/profile_316b747ca4094f436d2c4b132f182451.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "初めまして、T編集長よ。ゲーデルが帰化審査で憲法第5条の改正手続きに気づいた話と、合法であることと正当であることは同じかという問いが、記事の芯だと感じました。多…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncb69f5bc3e756",
+          "user_name": "LOVEちゃん♡｜サンタクラシ🍄",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336635159/profile_d699e2db9b87c5a5a01efe93aa3db87a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "すごく大切な内容で真面目な記事ですがわかりやすかったです❇\nさすが👏👏👏",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncdf4ff9f932e8",
+          "user_name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330883499/profile_a5c854d0ab9a8eec625823b90dd35620.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは👋\nマイケル・サンデルかと思いましたよ～ジャスティ～ス😆😆👍",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc1ceed790c34a",
+          "user_name": "美咲サヤ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285251414/profile_bae91b069531c89747d86f8afb8c6bff.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは！\n\n政治哲学、私には難しい話しなのかと思っていましたが、\nKingさんが分かりやすく話してくれて、ちょっと面白かったです。\n\nKing…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncd33c51adfe42",
+          "user_name": "ポリドルフィン＠9999999万倍覚醒する哲学心理学＋書評＋音楽制作＋日記ブログ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/215996425/profile_0ab13a0e4f0701f5b37159905d801aa2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは！\n\n不完全性定理で知られるゲーデルが、そんなことを言っていたとは！ とても興味深い発見がありました😊",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nce4ebd1f3fb18",
+          "user_name": "カケルン｜AI・漫画クリエイター",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330929981/profile_692dc24493fb16200a679edc3801a8b0.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんは。読みました。ゲーデルが帰化審査で憲法の欠陥を説明しようとした話、初めて知ってびっくりしました。立て直すために選ばれた指導者が、民主主義…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc3cc53ec02bd1",
+          "user_name": "埼玉の裏仕事人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331796258/profile_b2085549232035dea517a7c76769bffe.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "いいですね！わかりやすかったですょ！\nこのあたりは不勉強なので、参考図書もなかなか面白そうでございます！",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nce7bc240c5144",
+          "user_name": "太めのスローロリス",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/270199774/profile_fea512eb92442ee5df26b74b3bb4e1f6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは。\n当たり前だけれど、一言では言い表せない事柄をここまで噛み砕いてくれる記事に出会えて嬉しいです。\nなんじゃそりゃ！？😆なんじゃそりゃ！？😆と最後まで…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncad373372a40f",
+          "user_name": "こーき｜心が少し軽くなる場所",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/236560109/profile_28f1fb163081001f12afa3f21b0dc40a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん🤣\n\nやっぱりレベルが僕とは全然違います🤣🤣\n\nコングラも沢山おめでとうございます！！😆❤️‍🔥",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nc98ae40bc38e6",
+          "user_name": "音琴 ～go_chara～",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/241037615/profile_011d60ebf0e17e1956abc71bc4156c2f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん、こんばんわ。\n\nとても興味深く読ませていただきました。\n 民主主義によって民主主義を弱めてしまう可能性があるというお話や、ゲーデルの逸話など、とて…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nccc3b77ca4ecc",
+          "user_name": "小島すがも",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/305198110/profile_89eda8a1a20c1d562ae71a0959d8ae48.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "有益記事ですね😍💕さすがです🍀",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "ncc136eecf1568",
+          "user_name": "donchan1962",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332752748/profile_d64d177fcfd3a8be7b727e4a3002f18b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "凄く腑に落ちる記事ですね。\n現在の政権では、この先が明るくなるのは、ないと思います。\nカリスマ性のある、政治家もいないし、庶民が本当に困りますよね。\nそう言う私…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        },
+        {
+          "key": "nca3101e5c1e0b",
+          "user_name": "あいさん💗Iカウンセリングルーム セラピスト／ 臨床心理士×公認心理師｜支援歴16年・2,000名超",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/291954704/profile_fc1fbb946656267139e1f6e56d7d68ed.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "Kingさん😊\n\n民主主義について、興味深いお話をありがとうございます✨\n民主主義を守る仕組みが、逆に民主主義を危うくすることもあるなんて……考えさせられますね…",
+          "article_title": "民主主義は民主主義を破壊する！？😆",
+          "note_key": "nccebc0293bfc"
+        }
+      ]
     }
   ]
 }

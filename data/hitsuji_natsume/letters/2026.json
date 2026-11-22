@@ -1806,6 +1806,35 @@
           "note_key": "nefa4034cca73"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "hiyori",
+      "condition": "followers_up",
+      "rare": true,
+      "stats": {
+        "likes_total": 70,
+        "likes_prev": 180,
+        "followers_start": 2297,
+        "followers_end": 2301,
+        "new_fans": 37,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "みさ｜器で、いつものごはんを少し心地よく",
+          "urlname": "misa_utsuwa3211",
+          "follower_count": 6152
+        },
+        "commenters_count": 0
+      },
+      "rare_no": 10
     }
   ]
 }

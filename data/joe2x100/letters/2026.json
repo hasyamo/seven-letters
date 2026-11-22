@@ -1332,6 +1332,60 @@
           "note_key": "n18fab5adb457"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "hiyori",
+      "condition": "followers_up",
+      "rare": true,
+      "stats": {
+        "likes_total": 248,
+        "likes_prev": 244,
+        "followers_start": 1289,
+        "followers_end": 1332,
+        "new_fans": 62,
+        "comments_total": 4,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "15:28"
+        ],
+        "top_article": {
+          "title": "【創作の世界を科学する魔法〜「キャラクターが勝手に動き出す」不思議をAIと紐解いてみた！〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.67",
+          "key": "n1c9d6244a610",
+          "likes": 93,
+          "comments": 4
+        },
+        "notable_reader": {
+          "name": "lovely plants@note",
+          "urlname": "lovely_plants",
+          "follower_count": 9164
+        },
+        "commenters_count": 2
+      },
+      "comments": [
+        {
+          "key": "ncdc4107798476",
+          "user_name": "ミラの未来視",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/214096337/profile_dda0c70b8035223bc5a419fb6d634439.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "電車で「それ、面白いよね」をぐっと飲み込むところ、笑っちゃいました！１２ヶ月連続投稿、おめでとうございます。",
+          "article_title": "【創作の世界を科学する魔法〜「キャラクターが勝手に動き出す」不思議をAIと紐解いてみた！〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.67",
+          "note_key": "n1c9d6244a610"
+        },
+        {
+          "key": "nc662c44490d25",
+          "user_name": "きゃべすた",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329624388/profile_53a47d15e400aeb8d8a6da3300872c6f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "キャラが勝手に動き出すって、わかる気がします。電車のエピソードから広がっていくのが面白かったです。読書の話も好きです。",
+          "article_title": "【創作の世界を科学する魔法〜「キャラクターが勝手に動き出す」不思議をAIと紐解いてみた！〜】 #AIイラスト #画像生成AI #ChatGPT #Gemini #Notion #Photoshop No.67",
+          "note_key": "n1c9d6244a610"
+        }
+      ],
+      "rare_no": 8
     }
   ]
 }

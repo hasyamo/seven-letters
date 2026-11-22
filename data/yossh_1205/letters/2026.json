@@ -10694,6 +10694,209 @@
           "note_key": "n656a6c2f1085"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 896,
+        "likes_prev": 786,
+        "followers_start": 1512,
+        "followers_end": 1523,
+        "new_fans": 66,
+        "comments_total": 29,
+        "posts_count": 7,
+        "consecutive_days": 7,
+        "post_times": [
+          "22:04",
+          "21:58",
+          "18:44",
+          "18:06",
+          "19:13",
+          "18:45",
+          "19:24"
+        ],
+        "top_article": {
+          "title": "何かを選ぶって、何かを選ばないこと。",
+          "key": "n41a135811299",
+          "likes": 161,
+          "comments": 8
+        },
+        "notable_reader": {
+          "name": "アサ｜感情で考える哲学note",
+          "urlname": "nice_hawk867",
+          "follower_count": 12389
+        },
+        "commenters_count": 11
+      },
+      "comments": [
+        {
+          "key": "nc0278cef10222",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n確かに線引きが難しいですよね😅\n\nそういうことも気軽に言い合える空気感とい…",
+          "article_title": "お裾分けと押し売りのあいだ。",
+          "note_key": "n58f925b53a28"
+        },
+        {
+          "key": "nc5e7b9019b7f6",
+          "user_name": "keimama",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/223953919/profile_de82aa306e133caf82b4ae253ad0173c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、こんにちは(^^)\n幸せのお裾分けと押し売り、本当に紙一重ですね〜私もついついおせっかいを焼いてしまうので、ちょっと振り返ってしまいました。相手の…",
+          "article_title": "お裾分けと押し売りのあいだ。",
+          "note_key": "n58f925b53a28"
+        },
+        {
+          "key": "ncdb7f9d62b261",
+          "user_name": "志乃",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/314583535/profile_3050c269f8e54d362808cdf76d5e61e4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ヲタク界隈でいう\n「ライト層には押し付けない」\nっていう加減ですかね🤭\nついつい、なんでしょうけどねw",
+          "article_title": "お裾分けと押し売りのあいだ。",
+          "note_key": "n58f925b53a28"
+        },
+        {
+          "key": "nc101065866804",
+          "user_name": "enyo*えんよう🗝️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/240644209/profile_1ac1d8614044bc9c45db88b11d02d8f6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん\n\n〉よかったら、あなたもご一緒しません？\n\nという感覚、\nうん、わかりますー！という記事でした😊\n\nいつもお福分け、ありがとうございます🌷",
+          "article_title": "お裾分けと押し売りのあいだ。",
+          "note_key": "n58f925b53a28"
+        },
+        {
+          "key": "ncaff53ecc3827",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n美味しく食べて、しっかり運動頑張ってくださいね😁\n\nいつもありがとうござい…",
+          "article_title": "外食頻度と収支の話",
+          "note_key": "n2a5955f53b81"
+        },
+        {
+          "key": "ncb99bd3789c4e",
+          "user_name": "ハチワレ投資家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/317118594/profile_cc49b63452c75ea29a63780b41cb2af7.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "最近体重が落ちにくくなったので外食を減らしています😢",
+          "article_title": "外食頻度と収支の話",
+          "note_key": "n2a5955f53b81"
+        },
+        {
+          "key": "nc3a2661cca2dd",
+          "user_name": "りこ@一生養生",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330657787/profile_4377688a4fc6356acf0a555c7b85bff3.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます☀\n何気に線で消してあるところが、いちばん気になる発言なのでは？💦\n赤字よりは黒字の方が喜ばしいとはいえ、今黒字にしちゃうと年末年始が⋯⋯😅💦",
+          "article_title": "外食頻度と収支の話",
+          "note_key": "n2a5955f53b81"
+        },
+        {
+          "key": "nccaa86c3f732d",
+          "user_name": "retsu",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331876015/profile_1cb6504b18e0855f72f1a1bf59a44dbe.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、マガジンに掲載ありがとうございます✨\n\n外食、同じく週2回以上です。\nカロリーの収支が合いません😅\n徒歩通勤だけではダメですね。",
+          "article_title": "外食頻度と収支の話",
+          "note_key": "n2a5955f53b81"
+        },
+        {
+          "key": "nc945d33ac30c6",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n始終、ウイスキーの話だったんですね👀\nコーヒーの話かと思って検索してみたら…",
+          "article_title": "フロム・ザ・バレルの夜",
+          "note_key": "ne997fe7514aa"
+        },
+        {
+          "key": "nc91b7027ddee0",
+          "user_name": "太めのスローロリス",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/270199774/profile_fea512eb92442ee5df26b74b3bb4e1f6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは。こちらの記事を読んで、ホットウィスキーってなに？どうやって作るのかしらと、サントリーのサイトを覗きに行きました。🤭\n日本酒と違って、ウィスキーを耐熱…",
+          "article_title": "フロム・ザ・バレルの夜",
+          "note_key": "ne997fe7514aa"
+        },
+        {
+          "key": "nc4539807b5b72",
+          "user_name": "GOGOおじさん",
+          "user_icon": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/ic0567a0e070c.jpg",
+          "body": "ロイヤルサルート〜\nシーバスリーガル12年ですら、抜群のバランスのブレンデッドなのに、どんなに柔らかで芳醇なんだろう〜\n",
+          "article_title": "フロム・ザ・バレルの夜",
+          "note_key": "ne997fe7514aa"
+        },
+        {
+          "key": "ncf8b0b04fbcf7",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\n結局、日々の小さな決断の積み重ねで人生は出来てるんですね😊\n\nいつもありが…",
+          "article_title": "何かを選ぶって、何かを選ばないこと。",
+          "note_key": "n41a135811299"
+        },
+        {
+          "key": "nc4c6640910145",
+          "user_name": "GOGOおじさん",
+          "user_icon": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/ic0567a0e070c.jpg",
+          "body": "なにかを選ぶとはなにかを選ばないこと\nそうですよね、有限の時間のなかで、できることは少ない！\n妄想してるしたいことは、時間軸がバクッてるしね💦",
+          "article_title": "何かを選ぶって、何かを選ばないこと。",
+          "note_key": "n41a135811299"
+        },
+        {
+          "key": "nc646149ee5f69",
+          "user_name": "美咲サヤ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285251414/profile_bae91b069531c89747d86f8afb8c6bff.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "何かを選ぶ＝何かを選ばないこと。\nなるほど‼️\n確かに！\n\nそして、よしひろさんの挑戦、なんかいいですね👍😉\n\nこの度もマガジンに追加していただきありがとうござ…",
+          "article_title": "何かを選ぶって、何かを選ばないこと。",
+          "note_key": "n41a135811299"
+        },
+        {
+          "key": "nc31d17bc1d69d",
+          "user_name": "志乃",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/314583535/profile_3050c269f8e54d362808cdf76d5e61e4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "就寝トライ、最近崩れがちですが\n数年前から夫婦で協力して\n行っています😊\nわたさだけが、寝付きが悪くて\nてっぺん超えてしまいますが\n夫は9時代にお風呂、10時に…",
+          "article_title": "何かを選ぶって、何かを選ばないこと。",
+          "note_key": "n41a135811299"
+        },
+        {
+          "key": "nc2255c76f40de",
+          "user_name": "Viola",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152908817/profile_5559a313443730e2c26f44c056f1ba4c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん\nオランダの記事をマガジンに追加をしていただき、ありがとうございました。\nお礼が遅くなって失礼しました。\n\n眠るのは本当に大切ですよね。眠りの質が良…",
+          "article_title": "気持ちを熟成させるために、早く寝る。",
+          "note_key": "ne92dad618433"
+        },
+        {
+          "key": "nccf6c080d7a47",
+          "user_name": "miyuri",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/230589518/profile_5800c9cb6569b37700033b060c29e255.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、おはようございます！\nマガジンに掲載いただき、ありがとうございます✨\n\nこういう時に限って早く寝れない私です・・・😆\n\nいつもありがとうございます…",
+          "article_title": "気持ちを熟成させるために、早く寝る。",
+          "note_key": "ne92dad618433"
+        },
+        {
+          "key": "nc8a9dfcc95ed8",
+          "user_name": "GOGOおじさん",
+          "user_icon": "https://assets.st-note.com/poc-image/manual/preset_user_image/production/ic0567a0e070c.jpg",
+          "body": "私もそう思います(^^)/",
+          "article_title": "気持ちを熟成させるために、早く寝る。",
+          "note_key": "ne92dad618433"
+        },
+        {
+          "key": "nc2127a5e90858",
+          "user_name": "美咲サヤ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285251414/profile_bae91b069531c89747d86f8afb8c6bff.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、こんにちは！\n\nマガジンに追加掲載ありがとうございました！\n毎回、感謝申し上げます🙇‍♀️",
+          "article_title": "気持ちを熟成させるために、早く寝る。",
+          "note_key": "ne92dad618433"
+        },
+        {
+          "key": "nca1c88ae40bfa",
+          "user_name": "retsu",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331876015/profile_1cb6504b18e0855f72f1a1bf59a44dbe.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よしひろさん、こんばんは😊\n\nマガジンに掲載ありがとうございます\n私はいつも寝不足なので😅\n理想は夜の11時に就寝ですが‥\n\nところで、よしひろさんのサムネイル…",
+          "article_title": "気持ちを熟成させるために、早く寝る。",
+          "note_key": "ne92dad618433"
+        }
+      ]
     }
   ]
 }

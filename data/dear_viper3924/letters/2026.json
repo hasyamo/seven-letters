@@ -9425,6 +9425,711 @@
           "note_key": "n92c0511762a6"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "you",
+      "condition": "likes_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 343,
+        "likes_prev": 242,
+        "followers_start": 1269,
+        "followers_end": 1285,
+        "new_fans": 51,
+        "comments_total": 184,
+        "posts_count": 5,
+        "consecutive_days": 2,
+        "post_times": [
+          "09:00",
+          "06:00",
+          "21:00",
+          "19:00",
+          "21:00"
+        ],
+        "top_article": {
+          "title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "key": "na4cdf917a95b",
+          "likes": 72,
+          "comments": 117
+        },
+        "notable_reader": {
+          "name": "まなつ/突出マイノリティ列伝",
+          "urlname": "tosshutsu_m",
+          "follower_count": 10726
+        },
+        "commenters_count": 59
+      },
+      "comments": [
+        {
+          "key": "ncf4a15360eab8",
+          "user_name": "JAU |  臨床検査技師×医療副業",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336735443/profile_8651c158b8c9f677e5a08f2a92029104.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん〜🥹✨\n\nどんだけ規模デカいんですか！この企画🙄✨w\n\nお忙しい中、こちらの企画にも参加していただき本当にありがとうございました🙇‍♂️💕\n…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncefe11a781e8a",
+          "user_name": "邪魔にゃん👾（向日葵じまにゃん🌻）",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329512640/profile_541da46ea0bc8c1e50f622adbe0bf5f1.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらちゃん、こんばんは！\n邪魔にゃんよ👾✨️\n\nこんなに大きな企画を取りまとめているふらちゃんに、リスペクトしかないわ……🥺🥺🥺💖✨\n本当にすごい❣️\n\nじまに…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc05c8d81e8a11",
+          "user_name": "ゆぴか｜働きづらさから在宅ワークを模索中☀︎",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/269228813/profile_923261830c097bd9f14b383fffe2b28e.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃんさん🙌\n\n文化祭開幕〜🎊\n\n運営、お疲れ様です(´꒳`)っ旦🍵\n\n方向音痴だけど、まわってみます😁\n迷ったらアナウンスお願いします🤣",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncfc47bc9acdf3",
+          "user_name": "🌀 みーちゃんの脳内探検記 〜高次脳機能障害とチャッピーと〜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330822248/profile_3fcd94eb7b76027c6705b804b6483bab.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、文化祭の開幕、おめでとうございます🎉\n\n校舎も土地もねぇ学園が、noteの上に文化祭をこしらえちまった、って、ワクワクしかないです🤣\n迷子になったら、…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncecd11892a467",
+          "user_name": "柴犬ゆる暮らし｜柴ゆる",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/327218964/profile_e4e8eb396380bfbdfd59aa8be4a9af03.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "かあちゃん、文化祭！開催！実行！企画！準備お疲れ様です\nまだまだ、はじまったばかり\nですが、息切れしないようにしなくちゃ！楽しめる企画がいっぱいですね。迷子にな…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncea142f45969b",
+          "user_name": "わかモン＠フォロバ100🌈楽しんで伸ばす稼ぐ応援団✨️",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/328463424/profile_7bf2ac249aa9dc5251e0dd7118647c26.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "文化祭開幕、ついに開催しましたね！！\n\n８つものブースがどれも素敵すぎます🥰\n\n私も思いっきり楽しみます💕",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc71c939075c9c",
+          "user_name": "あずなぶーる｜国際結婚ママの本音と考察💐家事よりnoteが好き♡♡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332309814/profile_18dabc2813ce4bc62d3a9a161a939256.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん\n\n企画、実行お忙しい中引き続きありがとうございます♡\n\nついに開催しましたね。\n\n開幕動画、すごいクオリティーです😳この動画自体ワクワク感…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc05c5e0287e71",
+          "user_name": "月花の雫 ＠動けるようになるための占いを | 人生の夜を照らすお供に～　",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/245061439/profile_d9fc767d436db3f445735f3499e44dea.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、早速お疲れ❤\n\n記事、間に合わなかったけど\n見る専になるか、ちょっとだけ参加になるか\nこれからブースを周ってちょっくら見て来るわ！！",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncd29e6299a9dd",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "きゃw✨️\n(*ﾉｪﾉ)ｷｬｰ✨️\nセイレーン母ちゃん✨️\nめちゃくちゃ美しすぎます✨️\n(∩´∀｀)∩ﾜｰｲ♪✨️\nついに始まりましたねw✨️\n(∩´∀｀)∩…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc0ceb8830c0f1",
+          "user_name": "ヒトタラヲ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/259338086/profile_643e3dbfec7dcc7023d279f9ed9dc5f3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "校舎も土地もねぇ学園…\n言われてみれば確かに…\n当たり前のはずが、すっかり抜けてました😱\n\nいよいよ始まりましたね！\nここから14日間、よろしくお願い申し上げま…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc4c3b3758e66a",
+          "user_name": "あまね〘ฅ՞•ﻌ•՞ฅฅ^•ﻌ•^ฅ〙",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331291863/profile_71e7eadaa5f628045baf464848fd8e9b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん✨\n\nいよいよ始まりましたねぇ🙌😆✨\n\nあまねはスタート前から「アチコチに首をつっこむ＆プロンプトブースへのお迎え」で、わっちゃわちゃになっておりました…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc21d3d2ff5095",
+          "user_name": "ちんぱん🐒耳毛〰(˙👄˙)〰",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296102014/profile_4be1a60b3a4dccce7cf1dbad765c66f9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん🌜🌜\nついに開幕！\n盛り上がっていきましょい！\n\n全ブース記事投稿間にあうのか、自分🤣🤣\n",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc6f8701e64efa",
+          "user_name": "てぼっこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297270197/profile_5866d94cf85f984c3549f9c8d429b640.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、こんばんは😊\n\n㊗️私設タラヲガールズ学園文化祭開幕🎊\n学園長のごあいさつ動画が、ついに日の目を見ましたね🤭💕\n企画＆運営ありがとうござい…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncc7dea17837d3",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん\nお疲れさまです😄\n動画のヒトタラヲさんのお声✨すごっ！✨動画のクオリティーもすごっ！✨\n文化祭はいいですね😄",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncede10ca3f033",
+          "user_name": "いむ | クタクタ日記",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/256511944/profile_21828ea8de139ff3857f2598a71fb6d4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "私設タラヲガールズ学園文化祭開幕おめでとうございます㊗️🎉運営お疲れ様です🙇🏻‍♀️\n\n今日を楽しみに待っていました。学園生ではありませんが、思い切り楽しませて…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc2dbee670faea",
+          "user_name": "ミライダネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/293841458/profile_d534e9f6cf1cf7847eb50f4124a89d92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん❣️\n\n取説のギャラリーに、開会宣言まで😆\nお疲れ様です✨\n\nありがとうございます🥰\n文化祭、盛り上がってますね〜♬\n29日まで、たくさん回って楽しみた…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nc2338532b8bbb",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🤩🤩🤭✨",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "nccc41c6b4a5e9",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん\n\nおはようございます！\n『ふらっと横丁』の募集案内ありがとうございますー！\nまだまだがんばります！\n\nついに開幕ですね。\nいっぱい楽しむぞ…",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncc6a5ec7f1eca",
+          "user_name": "はんく・シュンタナ🍌『塩化ビニール系女子』AIクリエイター兼プロデューサー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/339008741/profile_2f941503695c8de5a0c914969f670fb1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "取説の記事で終わりかと思ったらちゃんと開会宣言あったんだw\n\nいやぁ始まったな。\nなんかこれ終わったら今年も終わりな気がするよ。\n\n\n・・・そのまんなだな💧",
+          "article_title": "文化祭、始まっちまったよ！8つのブース、全部回れる入り口はここだ│ヒトタラヲ│文化祭│私設タラヲガールズ学園│学園祭│イベント",
+          "note_key": "n8d18a9c81b04"
+        },
+        {
+          "key": "ncb1da6426fa5d",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん\n取説ギャラリーで、取り上げてくれてありがとう💕💕\n慎◯ママ　ツナ様がかわいい💕",
+          "article_title": "学園長の取説、集まっちまったよ！同じ人なのに全部違う",
+          "note_key": "n7ead3a85085d"
+        },
+        {
+          "key": "nc317079feb65e",
+          "user_name": "てぼっこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/297270197/profile_5866d94cf85f984c3549f9c8d429b640.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、こんばんは😊\n取説ギャラリーができたんですね💡すごいです✨\n\n取扱説明書、皆さん個性があって面白いですね🤭\n私設タラヲガールズは、こうでな…",
+          "article_title": "学園長の取説、集まっちまったよ！同じ人なのに全部違う",
+          "note_key": "n7ead3a85085d"
+        },
+        {
+          "key": "ncbccef04b2e2e",
+          "user_name": "ヒトタラヲ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/259338086/profile_643e3dbfec7dcc7023d279f9ed9dc5f3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "今の段階でも、取扱説明書が人それぞれ違っておもしろいですね🤭\nしかも、こんなに参加いただけると思っていなかっただけに、ふらちゃんが上手に宣伝してくれるおかげです…",
+          "article_title": "学園長の取説、集まっちまったよ！同じ人なのに全部違う",
+          "note_key": "n7ead3a85085d"
+        },
+        {
+          "key": "nc78717082bf6e",
+          "user_name": "ミライダネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/293841458/profile_d534e9f6cf1cf7847eb50f4124a89d92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん✨\n\n昨日はお疲れ様でした〜☺️\nギャラリーまでできてる(´∀`*) ｽｺﾞｲ👏\n\nありがとうございます💕\nみんな愛が詰まってますね🥰\n",
+          "article_title": "学園長の取説、集まっちまったよ！同じ人なのに全部違う",
+          "note_key": "n7ead3a85085d"
+        },
+        {
+          "key": "nc50c0043f8927",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "😱👏👏",
+          "article_title": "学園長の取説、集まっちまったよ！同じ人なのに全部違う",
+          "note_key": "n7ead3a85085d"
+        },
+        {
+          "key": "nca9b7cfd32764",
+          "user_name": "yayo｜ゆるっと自分を大切にするアラフィフ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/315245311/profile_2c232be7b9db218ac7cd3e1398d0f193.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃんさん\nおはようございます♪\n\nとうとう！今日から！！\n楽しみですね♡\n私も取説、一言ならいけるかな🧐\n期限もあるし考えてみよう😊",
+          "article_title": "学園長の取説、集まっちまったよ！同じ人なのに全部違う",
+          "note_key": "n7ead3a85085d"
+        },
+        {
+          "key": "nc51ff931b6acb",
+          "user_name": "あずなぶーる｜国際結婚ママの本音と考察💐家事よりnoteが好き♡♡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332309814/profile_18dabc2813ce4bc62d3a9a161a939256.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらちゃん、\n\nまさかのツナ様が「俺を見ろ！」に参戦😆🥰\n\n「取説を出せ」のイラストの猫ちゃん（これもツナ様？）の目ヂカラがスキ👁️\n\n取説締め切りまだ間に合う…",
+          "article_title": "吾輩をみよ！絶対君主ツナ、ここに君臨す",
+          "note_key": "n28f7fd596698"
+        },
+        {
+          "key": "nc6fbc6aabae5b",
+          "user_name": "キロ｜映画好き会社員",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/253679260/profile_59cda1b31b88c8e819d4a6a075d6a597.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "「断じてビビってなどおらぬ。」のすぐあとに「あれは戦略的撤退である。」が来るので、ビビっていたのはもう確定ですね笑\n\nしかも玉座に自分で「（段ボールである）」と…",
+          "article_title": "吾輩をみよ！絶対君主ツナ、ここに君臨す",
+          "note_key": "n28f7fd596698"
+        },
+        {
+          "key": "nccbb1bee5cbc0",
+          "user_name": "ぱとのーと",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/311998149/profile_87666d3fce734458b0d2efb69ef20caa.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ツナ様、こんばんは(*´∀｀*)\n\n波乱万丈の世界の君主のありがたいお仕事のお話をありがとうございますm(__)mﾍﾟｺﾘ\n\n叫びの画像も、インパクトがあります…",
+          "article_title": "吾輩をみよ！絶対君主ツナ、ここに君臨す",
+          "note_key": "n28f7fd596698"
+        },
+        {
+          "key": "ncaa0600742523",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "👀👀👀\n\n👁️ 👁️\n   👃\n   👄",
+          "article_title": "吾輩をみよ！絶対君主ツナ、ここに君臨す",
+          "note_key": "n28f7fd596698"
+        },
+        {
+          "key": "nc7a06881907d6",
+          "user_name": "まぐ。/ 公式裏アカウント 【まぐnet。】",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/337706485/profile_44f08c7065581d6effce69cada4abf11.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "さすが母ちゃん、\n”一瞬を救う”👏✨\n\nその一瞬が救われたおかげで、次に進むきっかけになる事もあるだろうし\n\nたかが一瞬\nされど一瞬\n\nその一瞬て本当に大切で濃…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc700776de3351",
+          "user_name": "そらとうみ｜そらぴぃ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/256905642/profile_324cdd57af1b5dd5377849bdce6f1226.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮\nふらつき母ちゃんさん✨\n最終日になってしまった💦\n\n笑っても問題は消えない。それでも、その一瞬だけは楽になれた」という言葉、とても響きました\n\n笑っていられ…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc3332a684fdb8",
+          "user_name": "あいさん💗Iカウンセリングルーム セラピスト／ 臨床心理士×公認心理師｜支援歴16年・2,000名超",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/291954704/profile_fc1fbb946656267139e1f6e56d7d68ed.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮 母ちゃんさん、こんばんは🌸\n「笑っても問題は消えない。それでも、その一瞬だけは楽になれた」という言葉、とても共感しました☺️💗\n笑いの力って素敵ですね✨",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncfcad5868caa4",
+          "user_name": "うんちゃん｜開運実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330799216/profile_2d84b8e2fd1db8c63cbb3aca162a61e2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃんさん🏮\n音痴のセイレーン、楽しくて漫画も動画も面白くて😆❤️\n笑いをありがとうございます！！",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncb171304839a8",
+          "user_name": "🌀 みーちゃんの脳内探検記 〜高次脳機能障害とチャッピーと〜",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330822248/profile_3fcd94eb7b76027c6705b804b6483bab.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、セイレーン姿おつかれさまです🧜‍♀️🏮✨\n\n「歌で沈めて、笑いで救う」ってタイトルからもう強すぎます😂\n\n歌声は壊滅的と言い切っちゃう潔さに、思わず声…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncd91124347597",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん🏮\n\n今、コンプリート目指しています👍\nこの記事で、改めて母ちゃんの「笑い」への熱意を感じました😄\n笑いを生み出せる母ちゃん、すごいです😌",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncca9c44d715a9",
+          "user_name": "サンデコネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336825715/profile_6909f57602fe181580a617d181873e3d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃんさん、こんばんは！😊✨\n\n今回の記事を通じて、母ちゃんさんのことを知ることができて、とても嬉しかったです！\n\nそして、私たちには大きな共通点が一つありま…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncd4646a837cb8",
+          "user_name": "yayo｜ゆるっと自分を大切にするアラフィフ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/315245311/profile_2c232be7b9db218ac7cd3e1398d0f193.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮母ちゃんさん🏮\n\n音痴のセイレーン🤣\nぜひとも聞きたい♪",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc1041f8b3fddc",
+          "user_name": "💡そよのね｜薬剤師のアイデアnote",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/305434683/profile_19dae3a4e1eab79f78623b2e37d5240a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん🏮✨音痴のセイレーンって、設定からして面白すぎます🤣🤣\n「くだらない一瞬のために、時間をかけている」って言葉も響きました😆💓\n笑っても問題は…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc3cfe732d1cd0",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん\n\nおはようございます。\nやっと…ここまで来ました…🤣\n\nまずは灯りをひとつ🏮\n\nここでまさかのセイレーン！\n西洋のもありかって思いました！…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncaf8c24f8cce0",
+          "user_name": "やまこん/日々の習慣と気づきを生活の中にとりいれていく/自信なしからのゆっくり成長記録",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/338931874/profile_5fdcfa533397af89c4fb207f16e38a9d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮ふらつき母ちゃんさん、はじめまして！\n\nセイレーンっていう歌声を生業にして生きている妖怪と、記事のギャップが「新規の方にも突っ込みポイント与えてる～」って笑っ…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc43f5d622553e",
+          "user_name": "紅茶🫖｜ことばの庭",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330582806/profile_d5d137aee400995737fd645be5ce8a44.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、ご無沙汰しております🌛✨\n\nさっそく、一瞬を救っていただきました😆✨ありがとうございますෆ˚*\n\n🏮",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc9611d95d0e9c",
+          "user_name": "あまね〘ฅ՞•ﻌ•՞ฅฅ^•ﻌ•^ฅ〙",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331291863/profile_71e7eadaa5f628045baf464848fd8e9b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん🤣🤣🤣\n\nセイレーンが音痴って🤣ボエエエ～ッて🤣妖怪って言ってドヤ顔するのって🤣\n\nもう…腹抱えて笑わせていただきました🤣🤣🤣🤣🤣\n\n🤣⇦この顔しか使っ…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncde45c6f46d61",
+          "user_name": "ぐれんの　おにぎり@ あなたを人生の主人公にする心理家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324972595/profile_9b7bad4f761e36ff7d4ea9a50cb368d8.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "お初にお目にかかります。🏮　 \n\n妖怪と聞くと、日本のものを想起するので、セイレーンが来た時には、「うわ。やられた！」と少し、面食らいました(笑)。\n\n歌声が壊…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc5e76c3700257",
+          "user_name": "猿の桃研究所｜説明書を読まないAI検証",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/307761498/profile_1c3d1b965a3b4c6a46d1cbb45b80d8b6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃんさん、「笑っても問題は消えない。財布も膨らまない。」という言葉に、思わず頷きました☺️💕 本当にその通りなんですよね。でも、大変なときにくだらないことで…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc92710181ff3a",
+          "user_name": "もも │ 溺愛♥️BL本棚",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/266139150/profile_da08291d48b024f08528edd0fc22198d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん💕\n\n笑いで惑わすセイレーン🎤🎶🏮\n魚まで逃げちゃってますね🤣🤣\n母ちゃんの記事を読むと、いつも笑いと元気をもらってます🙌\nありがとうございます♥️",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nce18592d213ba",
+          "user_name": "👾邪魔ドリ(イロドリの詩)/KSU事務局・コメント荒らしの女神",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336679126/profile_d8039139ef7f2fc00654a0fec61e1b56.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん🥰\n別企画でもめちゃめちゃ忙しいのに、ここでも素敵な記事、はっけぇぇぇん🤣\n\n音痴のセイレーンは、歌声じゃなくて笑いで人を惑わすのね！\n\nいいじゃないで…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncd2c699da355d",
+          "user_name": "長坂　珠子　│ケアマネ×後見人×投資家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/299138903/profile_dec7fdcdfffbd7cf0b0d4eba0561cd8c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらちゃん　🏮\n　音痴のセイレーン、クスッとしました。\n行動力と、人をひっぱる力で虜にして、男女も人外も離さないセイレーン。ふらちゃんらしいです💕　長坂",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc9f3847a602db",
+          "user_name": "NI-KE",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336683653/profile_7c9a20526d79a5fed564f412d0b9fd7b.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "音痴のセイレーン♡\nかわいい❤︎\n笑っちゃった♫\n\nだから、わたしも\n救われました❤︎",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncbc19aee6897d",
+          "user_name": "noteと遊ぶ あん",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336607141/profile_41c526edbd2c9410b781bef700b7a476.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "笑いと楽しいで、これからも引き寄せられていくーー💕",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc95fcd54506cd",
+          "user_name": "HIROMI@",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336606877/profile_df540e3d5c1639f3a0058b5ea8832a1d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、おはようございます😊\n\n美声で惑わせるはずが、音痴のセイレーン🤣\n最初から笑ってしまいました。\n\nでも、読み進めていくと「笑いには本気」と…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nca7c3fb2bc601",
+          "user_name": "ややちこ｜毎日ワクワク、ときどき迷子。それでもめげずにミリ成長",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/338193481/profile_6a6927075bfd5bc9ce4ad5542d823336.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、\nセイレーンって泣き声でしょ？\n爆音量の歌声🤣\n\nさすがです👍\n\nそらぴぃさんのところに行って来まーす🏮",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc0a4269977cc1",
+          "user_name": "丁寧な暮らし/生きやすさ探求家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336724665/profile_c53e7718d31a62fe88ce81e7b2314db0.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん♡\n\nセイレーンといえば、数年前のディズニーのショーが大好きで今でもYouTubeでヘビロテするくらい🤩\n\nで、ですよ？\n\nでも、笑いは届けたい→動画\n…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc8ea442c32ddb",
+          "user_name": "雪詠｜ゆきよみ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334779072/profile_e3a56e49addc0bc16bba9f5cd31e1eb0.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮🏮🏮🏮🏮🏮🏮🏮",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc6bfc052fe841",
+          "user_name": "はるまき大臣｜薬剤師",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336794484/profile_81f5b8f235c200dcc884f9d7709baedd.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃーん！！はじめまして！！🤣🏮✨\n\n今回JAUさんのはからいで、サプライズで急遽参戦した、はるまき大臣と申します！！😆\n\n実は先日「企画ぶん殴り」の…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncee4d709c0ff6",
+          "user_name": "あけみ | note企画×子育て応援",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335124947/profile_65d403de5b930fd0f46e89998ce9597a.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "参加します🏮",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nce0c2289e308c",
+          "user_name": "eirin",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336679371/profile_142531a1d3e45777e4bd7c3a78355cc1.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、こんにちは✨\n\nその一瞬のだけでも楽になれるって、とても心の救いになると思っています！✨\n\n得意と特異、私も「特異」かもとしょんぼりするこ…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nce6569822f0cb",
+          "user_name": "Labo.",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/337165201/profile_8f39bb291069e418971e986f02f93d99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃん、こんにちは🌞\n\n音痴なセイレーン🤣\n船乗りを惑わせましょう🎶\nスキ動画もセイレーン出てきて可愛かったです✌️\n\nお笑いってセンスが無いとむずか…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncf8e352df1973",
+          "user_name": "沙夜-𝕊𝕒𝕪𝕠- 沙夜学園🌠",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/337509074/profile_14b3c3299522efad6a16186b43928c3d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん😋❣️\n\n音痴なセイレーンにまず笑いました🤣💦\n何かとお笑いにもっていってくれる母ちゃんさんは妖怪になっても周りを和ませてくれるいい妖怪かも…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc01e1efd597d5",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "音痴のセイレーン✨️\nめっちゃオモシロイですw✨️\n(*ﾉｪﾉ)ｷｬｰ✨️🏮✨️",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc613bd7735af6",
+          "user_name": "営業fafa | note業界No.1営業マン",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/231018078/profile_b3bbbe00a8972338d5f563a39e002d1b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮\n\n音痴のセイレーンって響きだけですでに面白い🤣笑\n\n妖怪かどうかも怪しいくらい面白い🤣笑\n\n笑いの神様に愛されてますね💕",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc146e8aa69501",
+          "user_name": "和田雄三｜AI×心理ブランディングデザイナー",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/265848866/profile_b0e386a458b5c21f7f00921837c9ffad.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、おはようございます😊\n音痴のセイレーン、名前からしてインパクトありますね🤣\n笑っても問題は消えないけど、その一瞬だけは楽になれますよね✨\n…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc10ede6cb5ed4",
+          "user_name": "ちろるとちょこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/324925567/profile_89135a93eb84b4b546459ddbd1b7fc70.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮\nおはようございます😃\nちろる🐕\n音痴のセイレーン！？！\n最恐……！！！\n\nちょこ🐶\n動画面白かったあ！！！",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc5ebb86d8172f",
+          "user_name": "空手家パパ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330704987/profile_95f56e311789ecebc72d3fd6d59912e5.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん、おはようございます😃\nぼえええに笑いました😆\n攻撃力があるなー\n\n🏮",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc8c922e2b1af7",
+          "user_name": "あずなぶーる｜国際結婚ママの本音と考察💐家事よりnoteが好き♡♡",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332309814/profile_18dabc2813ce4bc62d3a9a161a939256.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮この記事シンプルにとても好き！\n\nふらちゃんの人柄、大事にしたいことが表れてる。笑いに見せかけた感動の記事なんだけど、、🥹\n\n「歌声は凶器」→同志です。音感が…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc2472680c7923",
+          "user_name": "JAU |  臨床検査技師×医療副業",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336735443/profile_8651c158b8c9f677e5a08f2a92029104.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん〜❤️\n\n歌ってましたか🤭💕？w\n\nマジで最初、妖怪になる時に、\n「音痴のセイレーン」って聞いた時はめちゃくちゃ笑っちゃいましたよ🤣✨w\n\n…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc735562b422ab",
+          "user_name": "蛍",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336016962/profile_7653d7fa06685f99fdbad4d3cfa596e6.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮　お久しぶりです。只今　迷子中",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc6d4304b7041f",
+          "user_name": "HONO｜日々を読み解く",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336635702/profile_8d168d0b4e6ce4c3cae9f50b5321947d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは✨\n\n笑いに本気なのがとっても素敵です🤣💕",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc6a1ac31530e4",
+          "user_name": "ちんぱん🐒耳毛〰(˙👄˙)〰",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296102014/profile_4be1a60b3a4dccce7cf1dbad765c66f9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮🏮🏮\n母ちゃん、こちゃさんの金魚の糞です🤣\n\nさすが母ちゃん！\n自分も笑いで人をおびき寄せたい🤣🤣",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "ncb1d48a9ac4fc",
+          "user_name": "こたや｜KOTAYA",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/285571277/profile_b1668dd03052745f7c30a1c858135b3d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮\n母ちゃん、セイレーンに化けといて「歌で人を呼ぶ才能はないらしい」は出オチすぎるｗ\n\n笑いに本気で「どこで吹き出してもらうか」まで考えてるの、さすが母ちゃん👏",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc4d4f1ec1df0b",
+          "user_name": "さくさく|共感から育てるnote収益化サポート",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/298700609/profile_543a5121facf52e5362d6e3ed9f53e39.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🏮母ちゃんさん♡\n\n笑いで人を引き寄せたい✨️\n\nそのお言葉から温かさを感じます😊✨️✨️\n美声にみんな、うっとりですね🤭笑！\n\nわくわくをありがとうございます…",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc544b7539b7eb",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "😎👏👏",
+          "article_title": "【百輝夜行】音痴のセイレーン／歌で沈めて、笑いで救う。│歌声│強み│本音│ものづくり│エンタメ",
+          "note_key": "na4cdf917a95b"
+        },
+        {
+          "key": "nc87d86f358625",
+          "user_name": "めぐみお｜ボクっ娘バニーガール",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/332256430/profile_ac218d21f96f6f01e2bac284e017c8a0.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "やってみました😂\n総合恋愛戦闘力79、SSR、平和条約・自分だけ譲歩型……\nむむむ",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc92a61acf9de5",
+          "user_name": "ヒトタラヲ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/259338086/profile_643e3dbfec7dcc7023d279f9ed9dc5f3.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "これからサッカー見るのに忙しいのに…\nなんておもしろい記事を書いてくれるんだ😡\nおかげで全部読んじゃったじゃないか😂",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc145d87231c8e",
+          "user_name": "ミライダネ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/293841458/profile_d534e9f6cf1cf7847eb50f4124a89d92.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん、面白そうなプロンプト🤭\n\nchat GPTで、78点SSRでした✨\n他のでも試してみようかな⁈笑",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "ncd550d16c827a",
+          "user_name": "ちんぱん🐒耳毛〰(˙👄˙)〰",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296102014/profile_4be1a60b3a4dccce7cf1dbad765c66f9.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "挿絵の母ちゃんの顔🤣🤣🤣",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc0b2b9f2a23ba",
+          "user_name": "碧乃さくら",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336601263/profile_b1d1b90773d33934fb2be3716ecd45ae.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "恋愛戦闘能力❣️ありそうで今まで見かけたことなかったですね！\n\nChatGTPではなんと82点。Museは79点。どちらもSSR出ました😳\n\n『愛情は一途にフル…",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "ncd7a4ac6fc706",
+          "user_name": "三宅 実｜AIツール検証ノート",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/300685685/profile_bf9a5629ab7c1879be0ea97203006f9a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ChatGPTでは61点のSR、Geminiでは59点のRって、たった2点で降格させられるのが面白すぎます🤣 しかも「初対面では即フレンド、恋愛では送信待ち」と…",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc9ce1933ddfe6",
+          "user_name": "今日の献立",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/317019429/profile_62718a9a95bb936b9f84cbe991decba6.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "診断カードを見て、\nおお！まさに「ふらつき母ちゃんっぽい」と妙に納得してしまったのは\n私だけでしょうか笑(´∀｀*)ｳﾌﾌ\n\nめっちゃオープンで、めっちゃ奥手。…",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc91cbd8995931",
+          "user_name": "sophie",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329361578/profile_f0a07cd9a0f920a45ef562b4dcfe3863.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ふらつき母ちゃんさん\n\n試してみましたー！66点！\nすごくめんどくさい人になりました🤣\n\n記事にできるかわからないので、\n後ほどDMでカードお見せしますー！",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc3f787e9cc7d6",
+          "user_name": "まるよか│胸なし女の日常実験",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん\nプロンプトやってみたら、母ちゃんより戦闘力低かったよー🤣🤣\n\nいつか、記事にしますねー♪♪",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "ncecd77b937327",
+          "user_name": "Marie | まりーの小さな⚙️歯車⚙️ラボ🔬",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/336600628/profile_eb798e6d5f6943cb2264775fd732d6d9.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "https://marie-card-f2afbd1f1aa2.marie222.chatgpt.site/marie-love-card.png\n\nえへへ🤭",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nc7c0dac6f47d3",
+          "user_name": "あまね〘ฅ՞•ﻌ•՞ฅฅ^•ﻌ•^ฅ〙",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331291863/profile_71e7eadaa5f628045baf464848fd8e9b.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "母ちゃん…あまねはあと1点でSSRだったのに…(　`ᾥ´　)ｸｯ 笑\n\nブースへのご参加ありがとうございます🙌😆\nお迎えさせていただきますね💕",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        },
+        {
+          "key": "nce259e60bcf4b",
+          "user_name": "こあく まこ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329017660/profile_4fd8125d92f12dcc176ec81e7905a26f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🤣🥳🥳…🙇‍♀️笑\n🥰🥰😘\n",
+          "article_title": "恋愛戦闘力、AIを替えたら降格したんだが🤣│恋愛診断",
+          "note_key": "ne3b0ee63b3fd"
+        }
+      ]
     }
   ]
 }

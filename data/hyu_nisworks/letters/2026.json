@@ -2803,6 +2803,119 @@
           "note_key": "n27978289d853"
         }
       ]
+    },
+    {
+      "week": "2026-W46",
+      "period": {
+        "start": "2026-11-09",
+        "end": "2026-11-15"
+      },
+      "sender": "you",
+      "condition": "likes_up",
+      "rare": false,
+      "stats": {
+        "likes_total": 202,
+        "likes_prev": 168,
+        "followers_start": 786,
+        "followers_end": 810,
+        "new_fans": 68,
+        "comments_total": 19,
+        "posts_count": 5,
+        "consecutive_days": 3,
+        "post_times": [
+          "18:47",
+          "14:20",
+          "12:37",
+          "07:32",
+          "21:14"
+        ],
+        "top_article": {
+          "title": "noteを8ヶ月続けて気づいた、数字にならない「本当の実績」",
+          "key": "n14f4e4636d49",
+          "likes": 48,
+          "comments": 8
+        },
+        "notable_reader": {
+          "name": "屋良治臣（やらぽん）｜ビジネスリブート・ラボ",
+          "urlname": "yarapon2",
+          "follower_count": 4480
+        },
+        "commenters_count": 8
+      },
+      "comments": [
+        {
+          "key": "nc51f77db49d4d",
+          "user_name": "カナミン｜AIと迷いながら、進む人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296376936/profile_37b12f6fe5760f42120d108ec45fea1c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん、フォロワー800人達成おめでとうございます🎉\n\nピコかわいい💓\n動いてますね～\n\nこんなこともAIでサクッとできちゃうんだから、進化がスゴいです🥰",
+          "article_title": "フォロワー800人感謝！AI×Godotで挑む新作ゲーム『CROSSROADS』の現在地",
+          "note_key": "n91703c46407f"
+        },
+        {
+          "key": "nc5ea642f7a283",
+          "user_name": "カナミン｜AIと迷いながら、進む人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/296376936/profile_37b12f6fe5760f42120d108ec45fea1c.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん、おはようございます✨\n8ヶ月の振り返り、読ませていただきました。\n\n私は、ひゅーさんの記事が好きです💓\nAI初心者にも分かりやすく書いているし、何よ…",
+          "article_title": "noteを8ヶ月続けて気づいた、数字にならない「本当の実績」",
+          "note_key": "n14f4e4636d49"
+        },
+        {
+          "key": "nc2f0ab169b090",
+          "user_name": "フクロウ_note / 夢追い人",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334571783/profile_b514f69e3ac94521aaa58bf3ca4ed43d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "初めまして。\n僕はnote🔰です😌\n続ける秘訣があれば教えて欲しいですq",
+          "article_title": "noteを8ヶ月続けて気づいた、数字にならない「本当の実績」",
+          "note_key": "n14f4e4636d49"
+        },
+        {
+          "key": "ncf5e25219d48e",
+          "user_name": "ナオユキ｜物語と知識のコンシェルジュ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/313291204/profile_a5b784b498c6219aaf599ff4dba0e39f.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "継続は力なり\n尊敬します🙂‍↕️",
+          "article_title": "noteを8ヶ月続けて気づいた、数字にならない「本当の実績」",
+          "note_key": "n14f4e4636d49"
+        },
+        {
+          "key": "nce4e25afcf8f5",
+          "user_name": "ラギヲ｜とりあえず試す実験室",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/331290527/profile_2e0212f3ba8b09c2b62e0203f534c292.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "8ヶ月で約200本、書き続けた先に残ったものを書き出す視点が素敵でした。私もnoteをきっかけにできたことを一度書き出して、続ける意味をあらためて確認してみます…",
+          "article_title": "noteを8ヶ月続けて気づいた、数字にならない「本当の実績」",
+          "note_key": "n14f4e4636d49"
+        },
+        {
+          "key": "nc2a9ab8b4ecd1",
+          "user_name": "柚木 凛",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334217638/profile_ddb2505e6084d4404e08b1f8ca68bcf7.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん、ご紹介ありがとうございます😊\nNo.130で取り上げていただき、とても励みになりました。\n実験の内容まで丁寧に読み取ってくださって、感謝の気持ちでい…",
+          "article_title": "hitoyume＠未経験からWebライターに さん！フォロワー数1,000名達成おめでとうございます！",
+          "note_key": "n8a1248e59ba5"
+        },
+        {
+          "key": "nca6f7f2f605cf",
+          "user_name": "hitoyume＠未経験からWebライターに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/335251005/profile_a8fc9a28f08bd3dcab8ec8f91f5d3669.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん、紹介していただき、ありがとうございます🥹\n\n1000人達成という一つの区切りでも、\nマガジンに加入したときも記事にしていただき、\nそれに、スキをたく…",
+          "article_title": "hitoyume＠未経験からWebライターに さん！フォロワー数1,000名達成おめでとうございます！",
+          "note_key": "n8a1248e59ba5"
+        },
+        {
+          "key": "nc11d571ea4dbf",
+          "user_name": "オネエBAR🍸💋泣いてる暇があったら、あたしのnoteお読みなさい💋",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/334088489/profile_8aee5595f9b527a1fcc7a1b1841c1ed0.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさぁぁぁん💋❤️\n\nちょっとあなた！！何してくださってるのよぉぉ🤣❤️\n\nアタシびっくりしちゃったじゃないの！！\n\n世の中にこんなことしてくださる方がいる…",
+          "article_title": "hitoyume＠未経験からWebライターに さん！フォロワー数1,000名達成おめでとうございます！",
+          "note_key": "n8a1248e59ba5"
+        },
+        {
+          "key": "nc8f0f51beeb3d",
+          "user_name": "クリストファー セレジェイラス｜キリスト教×園芸文化｜人と植物の関わりをクリスチャンの視点で",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/268304876/profile_d83a847ef6854a1eeafd4748bfab82fd.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ひゅーさん、こんにちは。\nさっそく、Web拝見させていただきました。すごくわかりやすいですね、勉強になります！",
+          "article_title": "【３行日記×トピック】一旦、形から入るひと",
+          "note_key": "n8e31a973f547"
+        }
+      ]
     }
   ]
 }
