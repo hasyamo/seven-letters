@@ -2916,6 +2916,34 @@
           "note_key": "n8e31a973f547"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 2,
+        "likes_prev": 202,
+        "followers_start": 813,
+        "followers_end": 813,
+        "new_fans": 1,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "松風 | PR ストラテジスト",
+          "urlname": "yom_kyoto",
+          "follower_count": 602
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

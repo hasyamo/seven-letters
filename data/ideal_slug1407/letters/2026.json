@@ -4697,6 +4697,67 @@
           "note_key": "nd924166973ba"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 27,
+        "likes_prev": 646,
+        "followers_start": 1984,
+        "followers_end": 1984,
+        "new_fans": 1,
+        "comments_total": 2,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "06:30"
+        ],
+        "top_article": {
+          "title": "黒パグの休日　Costco回　第4回目くらい　本当にそれだけ",
+          "key": "n2b3ee1d4dabd",
+          "likes": 19,
+          "comments": 2
+        },
+        "notable_reader": {
+          "name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "urlname": "chatgpt_ysd",
+          "follower_count": 2643
+        },
+        "commenters_count": 3
+      },
+      "comments": [
+        {
+          "key": "nca201d7d33909",
+          "user_name": "風船がむ助",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/238404875/profile_41e82102867d84d94d650aebb9c926db.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんにちは！☀️\n\nコストコ、楽しいですよね！😆\n\nお買い物お疲れ様でした！😊\n\nそして、「本体」さんの可愛いこと！🐕\n\nぎゅー！ってしたくなっちゃいますね！😆…",
+          "article_title": "黒パグの休日　Costco回　第4回目くらい　本当にそれだけ",
+          "note_key": "n2b3ee1d4dabd"
+        },
+        {
+          "key": "nc54f9ff4cb35a",
+          "user_name": "パンソン",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/274319345/profile_c96aa1949dc41f1a9ab17e12073ea29d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "おはようございます。\n\nCostco内と商品はこんな感じなんですね。まだ行ったことないんですよ。\n\nどうしても夫婦ふたりなので、買いすぎると冷蔵庫に入り切らん、…",
+          "article_title": "黒パグの休日　Costco回　第4回目くらい　本当にそれだけ",
+          "note_key": "n2b3ee1d4dabd"
+        },
+        {
+          "key": "nc3b7e6bd954ab",
+          "user_name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/330669451/profile_5126bea87c75bbe892dd1499f2c1d65d.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "黒い黒パグさーん、おはようございます。\nイルキャンティのドレッシング好きすぎて実店舗まで行ってきました。\nコストコ楽しいですよね、でもチョコレートがめちゃめちゃ…",
+          "article_title": "黒パグの休日　Costco回　第4回目くらい　本当にそれだけ",
+          "note_key": "n2b3ee1d4dabd"
+        }
+      ]
     }
   ]
 }

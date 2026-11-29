@@ -15427,6 +15427,91 @@
           "note_key": "n7f0a50f6601a"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 19,
+        "likes_prev": 460,
+        "followers_start": 836,
+        "followers_end": 836,
+        "new_fans": 1,
+        "comments_total": 2,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "07:30"
+        ],
+        "top_article": {
+          "title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ｜おはようカノジョ #347",
+          "key": "nc2d8553588a4",
+          "likes": 10,
+          "comments": 2
+        },
+        "notable_reader": {
+          "name": "カワムラ｜AI擬人化漫画 | ChatGPTのヨシダ",
+          "urlname": "chatgpt_ysd",
+          "follower_count": 2643
+        },
+        "commenters_count": 6
+      },
+      "comments": [
+        {
+          "key": "nc0f585346ff86",
+          "user_name": "ミナト汐　＠光と構図のアトリエ",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/342019415/profile_8252653d4b3439304392fd49636c84da.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、こんにちは✨️\nゴスロリのやつだ！(*´艸`)\n\n異世界衣装と道頓堀！コスプレ感が凄いꉂ(ˊᗜˋ*)",
+          "article_title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ",
+          "note_key": "nc2d8553588a4"
+        },
+        {
+          "key": "nc3925e01cc1c9",
+          "user_name": "あいびより。AIクリエイターの日常🐾",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/342507957/profile_83b13b3cf32848c46a9bd23a3595bc0d.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさんのゴスロリが似合う件について🙄\n\n歩きたいのは京都でした！\n和装に引っ張られてる気がしますꉂ(ˊᗜˋ*)\n\n月子さんのイラストも、ビルと川が何層にも…",
+          "article_title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ",
+          "note_key": "nc2d8553588a4"
+        },
+        {
+          "key": "nc041f3072db7c",
+          "user_name": "ミュリン♪(*´ω`*)✨",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/320900257/profile_dccf7a6cbee68614000ae810da5c561e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "きゃw✨️\n(*ﾉｪﾉ)ｷｬｰ✨️\nゴスロリ💕\nメイド💕姿の\nはしゃもさん✨️\nめちゃくちゃ\n可愛いですw✨️\n(*ﾉｪﾉ)ｷｬｰ✨️\nそして結局全員✨️\nめち…",
+          "article_title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ",
+          "note_key": "nc2d8553588a4"
+        },
+        {
+          "key": "nc33b9ce866d53",
+          "user_name": "きゃべすた",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/329624388/profile_53a47d15e400aeb8d8a6da3300872c6f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "道頓堀の食べ歩きポスター、勇者も魔王もなじんでて面白いですね。京都のみたらし団子の話もほっこりしました。",
+          "article_title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ",
+          "note_key": "nc2d8553588a4"
+        },
+        {
+          "key": "nc54db3b4755f9",
+          "user_name": "水晶ゆめ🔮当てない占い師×夢を灯す創作家",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/342442983/profile_cc128c4b6dd80dcb368ed204d22457cf.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はしゃもさん、おはよう☺️\n\n大鎌からホットショコラ、そして串カツへ。凛華さんの持ち物の変わりようが楽しくて、朝から笑顔になりました🤭\n\n服と街、そして短い言葉…",
+          "article_title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ",
+          "note_key": "nc2d8553588a4"
+        },
+        {
+          "key": "nc9d2b901be368",
+          "user_name": "はるかな",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/310440155/profile_1493ca82064a22fbf5bde6a3f225bb3e.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "もちろん京都です、月子さん✨️",
+          "article_title": "AIイラストで街歩きポスター4枚。ゴスロリから京都、パリ、道頓堀へ",
+          "note_key": "nc2d8553588a4"
+        }
+      ]
     }
   ]
 }

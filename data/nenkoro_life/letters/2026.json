@@ -7297,6 +7297,34 @@
           "note_key": "nf23e24f07e03"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 7,
+        "likes_prev": 490,
+        "followers_start": 2136,
+        "followers_end": 2136,
+        "new_fans": 1,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "裕斗＠現役採用担当",
+          "urlname": "just_agapan3512",
+          "follower_count": 941
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

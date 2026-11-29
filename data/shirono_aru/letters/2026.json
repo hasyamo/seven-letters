@@ -1053,6 +1053,34 @@
         "commenters_count": 0
       },
       "rare_no": 8
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 4,
+        "likes_prev": 467,
+        "followers_start": 4419,
+        "followers_end": 4419,
+        "new_fans": 1,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "寄藤　淳",
+          "urlname": "brave_ixora6196",
+          "follower_count": 3925
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

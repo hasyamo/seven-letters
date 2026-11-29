@@ -16061,6 +16061,34 @@
           "note_key": "nccebc0293bfc"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 19,
+        "likes_prev": 1295,
+        "followers_start": 2241,
+        "followers_end": 2241,
+        "new_fans": 3,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "山中サトシ│詩と小説の世界│元公務員クリエイター",
+          "urlname": "fancy_nerine2305",
+          "follower_count": 6326
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

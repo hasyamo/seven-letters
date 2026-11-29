@@ -10897,6 +10897,34 @@
           "note_key": "ne92dad618433"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 26,
+        "likes_prev": 896,
+        "followers_start": 1523,
+        "followers_end": 1523,
+        "new_fans": 3,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "ひいろ",
+          "urlname": "hiiro_archive153",
+          "follower_count": 4055
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

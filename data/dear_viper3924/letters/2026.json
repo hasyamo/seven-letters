@@ -10130,6 +10130,34 @@
           "note_key": "ne3b0ee63b3fd"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 2,
+        "likes_prev": 343,
+        "followers_start": 1283,
+        "followers_end": 1283,
+        "new_fans": 0,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "ホーヒーフ🌼無職一家のママ🌼",
+          "urlname": "ho_hi_fu",
+          "follower_count": 547
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

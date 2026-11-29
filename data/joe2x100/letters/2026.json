@@ -1386,6 +1386,34 @@
         }
       ],
       "rare_no": 8
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 4,
+        "likes_prev": 248,
+        "followers_start": 1334,
+        "followers_end": 1334,
+        "new_fans": 0,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "緑どんぐり",
+          "urlname": "green_donguri",
+          "follower_count": 2228
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

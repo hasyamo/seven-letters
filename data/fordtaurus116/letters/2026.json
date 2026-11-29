@@ -7303,6 +7303,34 @@
           "note_key": "n26ecef34f8e8"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 2,
+        "likes_prev": 248,
+        "followers_start": 1848,
+        "followers_end": 1848,
+        "new_fans": 1,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "ひらみん100円NOTE｜会社員のリアル検証",
+          "urlname": "hiramin_worknote",
+          "follower_count": 1056
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

@@ -7250,6 +7250,34 @@
           "note_key": "na5d0a02cb987"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 2,
+        "likes_prev": 372,
+        "followers_start": 973,
+        "followers_end": 973,
+        "new_fans": 0,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "ニコ",
+          "urlname": "vivid_orchid3415",
+          "follower_count": 1522
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }

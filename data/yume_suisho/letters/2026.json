@@ -8169,6 +8169,51 @@
           "note_key": "na42ca1eb45a1"
         }
       ]
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 32,
+        "likes_prev": 846,
+        "followers_start": 5687,
+        "followers_end": 5687,
+        "new_fans": 2,
+        "comments_total": 1,
+        "posts_count": 1,
+        "consecutive_days": 1,
+        "post_times": [
+          "06:00"
+        ],
+        "top_article": {
+          "title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚｜2026年11月16日（月）｜占い・セルフケア｜ChatGPT",
+          "key": "n4a8dcbbce699",
+          "likes": 25,
+          "comments": 1
+        },
+        "notable_reader": {
+          "name": "中野英仁",
+          "urlname": "hidehito_n",
+          "follower_count": 4805
+        },
+        "commenters_count": 1
+      },
+      "comments": [
+        {
+          "key": "ncf4165cf961b6",
+          "user_name": "誠実に、ひたむきに",
+          "user_icon": "https://assets.st-note.com/production/uploads/images/152724174/profile_98183ca16d5acb574801ed7b4358a8f2.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゆめさん、おはようございます。\n\n > 今日は「ひとつだけ、新しく知る」日。\n> 月曜日。新しい週のはじまりですね。\n> 風のスピリットは、 \n> 遠くの知らせ…",
+          "article_title": "【朝活オラクルカード】水晶ゆめが届ける、今日の心を整える一枚",
+          "note_key": "n4a8dcbbce699"
+        }
+      ]
     }
   ]
 }

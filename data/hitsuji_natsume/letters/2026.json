@@ -1835,6 +1835,30 @@
         "commenters_count": 0
       },
       "rare_no": 10
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 0,
+        "likes_prev": 70,
+        "followers_start": 2301,
+        "followers_end": 2301,
+        "new_fans": 0,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": null,
+        "commenters_count": 0
+      }
     }
   ]
 }

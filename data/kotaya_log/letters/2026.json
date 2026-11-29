@@ -12161,6 +12161,34 @@
         }
       ],
       "rare_no": 3
+    },
+    {
+      "week": "2026-W47",
+      "period": {
+        "start": "2026-11-16",
+        "end": "2026-11-22"
+      },
+      "sender": "runa",
+      "condition": "new_fans",
+      "rare": false,
+      "stats": {
+        "likes_total": 36,
+        "likes_prev": 958,
+        "followers_start": 4223,
+        "followers_end": 4223,
+        "new_fans": 13,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": {
+          "name": "りんくす@AI人格コーディネーター",
+          "urlname": "links_lt",
+          "follower_count": 18958
+        },
+        "commenters_count": 0
+      }
     }
   ]
 }
