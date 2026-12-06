@@ -33983,6 +33983,30 @@
           "note_key": "n0ad56322f59a"
         }
       ]
+    },
+    {
+      "week": "2026-W48",
+      "period": {
+        "start": "2026-11-23",
+        "end": "2026-11-29"
+      },
+      "sender": "shizuku",
+      "condition": "quiet",
+      "rare": false,
+      "stats": {
+        "likes_total": 0,
+        "likes_prev": 110,
+        "followers_start": 2643,
+        "followers_end": 2643,
+        "new_fans": 0,
+        "comments_total": 0,
+        "posts_count": 0,
+        "consecutive_days": 0,
+        "post_times": [],
+        "top_article": null,
+        "notable_reader": null,
+        "commenters_count": 0
+      }
     }
   ]
 }
